@@ -130,9 +130,11 @@ a { color: inherit; }
     display: flex;
     gap: 18px;
     flex-wrap: wrap;
-    padding-top: 18px;
-    padding-bottom: 4px;
+    row-gap: 6px;
+    padding-top: 2px;
+    padding-bottom: 12px;
 }
+.groupnav:empty { display: none; }
 .groupnav a {
     font-family: var(--font-ui);
     font-size: 0.72rem;
@@ -152,7 +154,7 @@ main { padding-top: 8px; padding-bottom: 48px; }
 
 .loading, .empty-all { color: var(--dim-text); padding: 48px 0; }
 
-.group { margin-top: 28px; scroll-margin-top: 150px; }
+.group { margin-top: 28px; scroll-margin-top: calc(var(--head-h, 190px) + 12px); }
 .group-title {
     font-family: var(--font-ui);
     font-weight: 600;
@@ -238,12 +240,12 @@ main { padding-top: 8px; padding-bottom: 48px; }
 
 .card-empty { color: #444; font-size: 0.8rem; padding: 18px 0 10px; }
 
-.card-foot { margin-top: auto; padding-top: 8px; font-size: 0.68rem; color: #444; }
+.card-picks { margin-top: auto; padding-top: 10px; font-size: 0.72rem; color: #555; line-height: 1.5; }
+.card-picks a { color: #888; text-decoration: none; transition: color 0.15s; }
+.card-picks a:hover { color: #ccc; }
+.card-picks + .card-foot { margin-top: 0; }
 
-.tool { padding: 8px 0; border-top: 1px solid #141414; display: flex; flex-direction: column; gap: 4px; }
-.tool:first-child { border-top: none; }
-.tool-name { font-weight: 500; font-size: 0.9rem; text-decoration: none; transition: color 0.15s; }
-.tool-name:hover { color: #bbb; }
+.card-foot { margin-top: auto; padding-top: 8px; font-size: 0.68rem; color: #444; }
 
 /* ---------- footer ---------- */
 .footer { border-top: 1px solid var(--border-color); background: var(--surface-1); }

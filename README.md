@@ -11,12 +11,12 @@ Live: https://cyberhirsch.github.io/Aipex/
 3. Add open/licence/VRAM facts for new models in `data/models.json`, and name variants in `data/aliases.json`.
 4. Run `python scripts/build.py` to write `data/aipex.json`.
 
-## Tools & apps
+## Earlier picks
 
-The hand-curated tools list of the original 2024-25 site (Firebase) lives in `data/catalog.json`, converted from the raw export in `data/firebase/` by `python scripts/import_firebase.py`. Edit `data/catalog.json` directly to add or change tools.
+The models from the hand-curated list of the original 2024-25 site (Firebase) live in `data/catalog.json`, each with an Aipex category id. They show unranked as "Earlier picks" in their category card. Tools, apps and platforms from that list were dropped on 2026-11-14. Edit `data/catalog.json` directly to add or change entries.
 
 ## Score
 
-Within one source category, a score becomes 100 × 2^(−(leader − score) / (leader − 15th place)): the leader is 100, the 15th place 50 (lower-is-better metrics measured the other way). A model's score is the mean over all sources that rank it; in categories with several sources it is pulled down toward 50 by half a board's weight, so a leader on every board beats a leader on one.
+Within one source category, a score becomes 100 Ã— 2^(âˆ’(leader âˆ’ score) / (leader âˆ’ 15th place)): the leader is 100, the 15th place 50 (lower-is-better metrics measured the other way). A model's score is the mean over all sources that rank it; in categories with several sources it is pulled down toward 50 by half a board's weight, so a leader on every board beats a leader on one.
 
 Static site: `index.html`, `style.css`, `app.js`, `data/aipex.json`, `data/catalog.json`. No build step for the page itself.

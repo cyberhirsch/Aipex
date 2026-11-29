@@ -38,6 +38,14 @@
         </li>`;
     }
 
+    // models from the hand-curated 2024-25 list, shown unranked under their category
+    const picks = (cat) => (catalog ? catalog.models.filter((p) => p.category === cat.id && (state.open !== 'open' || p.open)) : []);
+    function picksHtml(cat) {
+        const list = state.vram > 0 ? [] : picks(cat);
+        if (!list.length) return '';
+        return `<p class="card-picks" title="From the original Aipex list, 2024-25; not ranked">Earlier picks: ${list.map((p) => `<a href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.name)}</a>`).join(', ')}</p>`;
+    }
+
     function cardHtml(cat, top) {
         const srcs = [...new Set(cat.models.flatMap((m) => m.sources.map((s) => s.id)))];
         const body = top.length
@@ -46,6 +54,7 @@
         return `<article class="card" id="${slug(cat.id)}">
             <div class="card-head"><h3 class="card-title">${esc(cat.name)}</h3><span class="card-meta">${cat.models.length} ranked</span></div>
             ${body}
+            ${picksHtml(cat)}
             <div class="card-foot">${srcs.map((id) => esc(data.sourceNames[id] || id)).join(' · ')}</div>
         </article>`;
     }
@@ -56,15 +65,14 @@
         const filtered = state.open !== 'all' || state.vram > 0;
         let hidden = 0;
         for (const cat of data.categories) {
-            const hit = !q || cat.name.toLowerCase().includes(q) || cat.group.toLowerCase().includes(q) || cat.models.some((m) => m.name.toLowerCase().includes(q) || (m.org || '').toLowerCase().includes(q));
+            const hit = !q || cat.name.toLowerCase().includes(q) || cat.group.toLowerCase().includes(q) || cat.models.some((m) => m.name.toLowerCase().includes(q) || (m.org || '').toLowerCase().includes(q)) || picks(cat).some((p) => p.name.toLowerCase().includes(q));
             if (!hit) continue;
             const top = cat.models.filter(passes).slice(0, 3);
             if (!top.length && filtered) { hidden++; continue; }   // a filter is on: drop categories it empties
             if (!groups.has(cat.group)) groups.set(cat.group, []);
             groups.get(cat.group).push({ cat, top });
         }
-        const tools = toolsHtml(q);
-        if (!groups.size && !tools.html) { $('#board').innerHTML = `<p class="empty-all">Nothing matches${hidden ? ` (${hidden} categories hidden by the filter)` : ''}.</p>`; $('#groupNav').innerHTML = ''; return; }
+        if (!groups.size) { $('#board').innerHTML = `<p class="empty-all">Nothing matches${hidden ? ` (${hidden} categories hidden by the filter)` : ''}.</p>`; $('#groupNav').innerHTML = ''; return; }
         let html = '';
         let nav = '';
         for (const [group, items] of groups) {
@@ -74,35 +82,9 @@
             nav += `<a href="#${id}">${esc(group)}<b>${items.length}</b></a>`;
             html += `<section class="group" id="${id}"><h2 class="group-title">${esc(group)}<span>${items.length} ${items.length === 1 ? 'category' : 'categories'}</span></h2><div class="grid">${items.map((x) => cardHtml(x.cat, x.top)).join('')}</div></section>`;
         }
-        if (tools.html) { html += tools.html; nav += `<a href="#tools">Tools &amp; apps<b>${tools.count}</b></a>`; }
         if (hidden) html += `<p class="hidden-note">${hidden} ${hidden === 1 ? 'category has' : 'categories have'} no ranked model that matches the filter.</p>`;
         $('#board').innerHTML = html;
         $('#groupNav').innerHTML = nav;
-    }
-
-    // the hand-curated tools list carried over from the 2024-25 Firebase site
-    function toolsHtml(q) {
-        if (!catalog || state.vram > 0) return { html: '', count: 0 };
-        const match = (t) => (state.open !== 'open' || t.open) && (!q || t.name.toLowerCase().includes(q)
-            || t.categories.some((c) => c.toLowerCase().includes(q)) || t.tags.some((g) => g.toLowerCase().includes(q)));
-        const byCat = new Map();
-        let count = 0;
-        for (const t of catalog.tools) {
-            if (!match(t)) continue;
-            count++;
-            for (const c of (t.categories.length ? t.categories : ['Other'])) {
-                if (!byCat.has(c)) byCat.set(c, []);
-                byCat.get(c).push(t);
-            }
-        }
-        if (!count) return { html: '', count: 0 };
-        const row = (t) => `<li class="tool">
-            <a class="tool-name" href="${esc(t.link)}" target="_blank" rel="noopener">${esc(t.name)}</a>
-            <span class="tags">${t.editorChoice ? '<span class="tag open">Editor&rsquo;s choice</span>' : ''}<span class="tag${t.open ? ' open' : ''}">${esc(t.license || '')}</span>${t.tags.slice(0, 6).map((g) => `<span class="tag">${esc(g)}</span>`).join('')}${t.tags.length > 6 ? `<span class="tag" title="${esc(t.tags.slice(6).join(', '))}">+${t.tags.length - 6}</span>` : ''}</span>
-        </li>`;
-        const cards = [...byCat.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([c, list]) =>
-            `<article class="card"><div class="card-head"><h3 class="card-title">${esc(c)}</h3><span class="card-meta">${list.length}</span></div><ul class="rows tools">${list.map(row).join('')}</ul></article>`).join('');
-        return { count, html: `<section class="group" id="tools"><h2 class="group-title">Tools &amp; apps<span>Curated list from the original Aipex, 2024–25</span></h2><div class="grid">${cards}</div></section>` };
     }
 
     function bindSeg(id, key, attr) {
@@ -132,9 +114,12 @@
         document.querySelectorAll('#vramSeg button').forEach((b) => b.classList.toggle('active', Number(b.dataset.vram) === state.vram));
     }
 
+    // anchor jumps land below the sticky header, whatever its height
+    new ResizeObserver(([e]) => document.documentElement.style.setProperty('--head-h', e.target.offsetHeight + 'px')).observe($('.topbar'));
+
     bindSeg('#licenceSeg', 'open', 'open');
     bindSeg('#vramSeg', 'vram', 'vram');
-    window.addEventListener('hashchange', () => { if (data && !/^#(g-|tools)/.test(location.hash)) { state.open = 'all'; state.vram = 0; loadHash(); render(); } });
+    window.addEventListener('hashchange', () => { if (data && !/^#g-/.test(location.hash)) { state.open = 'all'; state.vram = 0; loadHash(); render(); } });
     $('#search').addEventListener('input', (e) => { state.q = e.target.value; render(); });
 
     fetch('data/catalog.json', { cache: 'no-cache' }).then((r) => r.json()).then((c) => { catalog = c; if (data) render(); }).catch(() => {});
