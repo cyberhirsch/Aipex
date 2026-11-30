@@ -3,5 +3,9 @@
  "elevenlabs/scribe_v2": "Scribe v2",
  "HiDream-O1-Video-1.0": "HiDream-O1-Video",
  "Gemini Omni Flash 1.1": "Gemini Omni 1.1 Flash",
- "gemini-omni-flash": "Gemini Omni Flash"
+ "gemini-omni-flash": "Gemini Omni Flash",
+ "Scribe v3, ElevenLabs": "Scribe v3",
+ "zoom/scribe_v2.1_pro": "Zoom Scribe V2.1 Pro",
+ "SOV-Transcribe-1, Salesforce": "SOV-Transcribe-1",
+ "salesforce-sovereign-intelligence/SOV-Transcribe-1": "SOV-Transcribe-1"
 }
