@@ -236,6 +236,11 @@
    "group": "Image editing"
   },
   {
+   "id": "matting",
+   "name": "Image matting (hair, fur, glass)",
+   "group": "Image editing"
+  },
+  {
    "id": "t2v",
    "name": "Text to video",
    "group": "Video"
@@ -308,6 +313,11 @@
   {
    "id": "depth",
    "name": "Depth from a single image",
+   "group": "3D"
+  },
+  {
+   "id": "mocap",
+   "name": "Motion capture from video",
    "group": "3D"
   },
   {
@@ -452,6 +462,7 @@
   "Top3D :: Geometry": "geo3d",
   "Top3D :: Low Poly": "lowpoly",
   "Top3D :: Segmentation": "seg3d",
-  "Top3D :: Smart UV": null
+  "Top3D :: Smart UV": null,
+  "PixelMatte paper, Table 1 :: Trimap image matting (mean SAD, 4 test sets)": "matting"
  }
 }

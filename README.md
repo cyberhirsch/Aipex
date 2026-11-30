@@ -11,9 +11,9 @@ Live: https://cyberhirsch.github.io/Aipex/
 3. Add open/licence/VRAM facts for new models in `data/models.json`, and name variants in `data/aliases.json`.
 4. Run `python scripts/build.py` to write `data/aipex.json`.
 
-## Earlier picks
+## Picks
 
-The models from the hand-curated list of the original 2024-25 site (Firebase) live in `data/catalog.json`, each with an Aipex category id. They show unranked as "Earlier picks" in their category card. Tools, apps and platforms from that list were dropped on 2026-11-14. Edit `data/catalog.json` directly to add or change entries.
+Hand-picked models and apps live in `data/catalog.json`, each with an Aipex category id. They show unranked as "Picks" in their category card. A category that has picks but no leaderboard yet (e.g. motion capture from video) is still shown. Most entries come from the original 2024-25 site (Firebase); its tools and platforms were dropped on 2026-11-14. Edit `data/catalog.json` directly to add or change entries.
 
 ## Score
 

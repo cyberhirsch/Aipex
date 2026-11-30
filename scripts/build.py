@@ -218,6 +218,8 @@ def main():
                     rec["sources"][sid] = {"id": sid, "raw": e["score"], "metric": cat.get("metric", ""), "norm": round(n, 1)}
 
     n_sources = {cid: len({sid for r in recs.values() for sid in r["sources"]}) for cid, recs in per_cat.items()}
+    # a category with hand-picked models but no leaderboard yet is still shown, with the picks only
+    picked = {m.get("category") for m in load("catalog.json", {}).get("models", [])}
     out_cats = []
     for c in cats_cfg["categories"]:
         recs = []
@@ -241,7 +243,7 @@ def main():
             })
         # mean favours models seen by several boards; break ties by source count
         recs.sort(key=lambda m: (m["score"], len(m["sources"])), reverse=True)
-        if recs:
+        if recs or c["id"] in picked:
             out_cats.append({"id": c["id"], "name": c["name"], "group": c["group"], "models": keep_models(recs)})
 
     out = {

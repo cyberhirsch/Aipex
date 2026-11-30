@@ -1,0 +1,106 @@
+{
+ "sources": [
+  {
+   "source": "PixelMatte paper, Table 1",
+   "url": "https://arxiv.org/html/2611.34929",
+   "categories": [
+    {
+     "category": "Trimap image matting (mean SAD, 4 test sets)",
+     "url": "https://arxiv.org/html/2611.34929",
+     "metric": "mean SAD, P3M-500-NP/AM-2K/AIM-500/RenderMatte-2K, published trimaps",
+     "higher_is_better": false,
+     "data_date": "2026-11-26",
+     "entries": [
+      {
+       "model": "PixelMatte HiDream-8B",
+       "org": "LLLab, UC San Diego",
+       "score": 6.15,
+       "rank": 1,
+       "license": "Apache-2.0"
+      },
+      {
+       "model": "PixelMatte PRX-7B",
+       "org": "LLLab, UC San Diego",
+       "score": 6.38,
+       "rank": 2,
+       "license": "Apache-2.0"
+      },
+      {
+       "model": "RenderMatte",
+       "org": null,
+       "score": 7.47,
+       "rank": 3
+      },
+      {
+       "model": "DiffMatte",
+       "org": null,
+       "score": 8.72,
+       "rank": 4
+      },
+      {
+       "model": "ViTMatte",
+       "org": null,
+       "score": 9.28,
+       "rank": 5
+      },
+      {
+       "model": "GCA Matting",
+       "org": null,
+       "score": 11.07,
+       "rank": 6
+      },
+      {
+       "model": "MatteFormer",
+       "org": null,
+       "score": 13.0,
+       "rank": 7
+      },
+      {
+       "model": "IndexNet",
+       "org": null,
+       "score": 13.4,
+       "rank": 8
+      },
+      {
+       "model": "Edit2Perceive",
+       "org": null,
+       "score": 20.1,
+       "rank": 9
+      },
+      {
+       "model": "SDMatte",
+       "org": null,
+       "score": 23.35,
+       "rank": 10
+      },
+      {
+       "model": "DIM",
+       "org": null,
+       "score": 38.02,
+       "rank": 11
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "open_models": [
+  {
+   "model": "PixelMatte HiDream-8B",
+   "license": "Apache-2.0",
+   "hf_id": "WhiteYC/PixelMatte",
+   "vram_gb": {
+    "fp8": 10
+   },
+   "vram_note": "8B pixel-space DiT at FP8, one forward pass; estimate"
+  },
+  {
+   "model": "PixelMatte PRX-7B",
+   "license": "Apache-2.0",
+   "vram_gb": {
+    "fp8": 9
+   },
+   "vram_note": "7B pixel-space DiT at FP8, one forward pass; estimate"
+  }
+ ]
+}

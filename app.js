@@ -38,21 +38,21 @@
         </li>`;
     }
 
-    // models from the hand-curated 2024-25 list, shown unranked under their category
+    // hand-picked models and apps from data/catalog.json, shown unranked under their category
     const picks = (cat) => (catalog ? catalog.models.filter((p) => p.category === cat.id && (state.open !== 'open' || p.open)) : []);
     function picksHtml(cat) {
         const list = state.vram > 0 ? [] : picks(cat);
         if (!list.length) return '';
-        return `<p class="card-picks" title="From the original Aipex list, 2024-25; not ranked">Earlier picks: ${list.map((p) => `<a href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.name)}</a>`).join(', ')}</p>`;
+        return `<p class="card-picks" title="Hand-picked, not ranked on any leaderboard">Picks:${list.map((p) => `<a href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.name)}</a>`).join(', ')}</p>`;
     }
 
     function cardHtml(cat, top) {
         const srcs = [...new Set(cat.models.flatMap((m) => m.sources.map((s) => s.id)))];
         const body = top.length
             ? `<ol class="rows">${top.map(rowHtml).join('')}</ol>`
-            : `<p class="card-empty">${state.vram ? `No ranked open model fits in ${state.vram} GB.` : 'No ranked open-weight model in this category.'}</p>`;
+            : `<p class="card-empty">${!cat.models.length ? 'No leaderboard for this category yet.' : state.vram ? `No ranked open model fits in ${state.vram} GB.` : 'No ranked open-weight model in this category.'}</p>`;
         return `<article class="card" id="${slug(cat.id)}">
-            <div class="card-head"><h3 class="card-title">${esc(cat.name)}</h3><span class="card-meta">${cat.models.length} ranked</span></div>
+            <div class="card-head"><h3 class="card-title">${esc(cat.name)}</h3><span class="card-meta">${cat.models.length ? `${cat.models.length} ranked` : 'unranked'}</span></div>
             ${body}
             ${picksHtml(cat)}
             <div class="card-foot">${srcs.map((id) => esc(data.sourceNames[id] || id)).join(' · ')}</div>
@@ -68,7 +68,7 @@
             const hit = !q || cat.name.toLowerCase().includes(q) || cat.group.toLowerCase().includes(q) || cat.models.some((m) => m.name.toLowerCase().includes(q) || (m.org || '').toLowerCase().includes(q)) || picks(cat).some((p) => p.name.toLowerCase().includes(q));
             if (!hit) continue;
             const top = cat.models.filter(passes).slice(0, 3);
-            if (!top.length && filtered) { hidden++; continue; }   // a filter is on: drop categories it empties
+            if (!top.length && filtered && !picksHtml(cat)) { hidden++; continue; }   // a filter is on: drop categories it empties
             if (!groups.has(cat.group)) groups.set(cat.group, []);
             groups.get(cat.group).push({ cat, top });
         }

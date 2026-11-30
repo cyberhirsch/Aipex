@@ -238,6 +238,13 @@
    "license": "Open Source",
    "open": true,
    "link": "https://kopperx.github.io/RelayVSR/"
+  },
+  {
+   "name": "RGB MoCap",
+   "category": "mocap",
+   "license": "MIT",
+   "open": true,
+   "link": "https://github.com/toyxyz/toyxyz_RGBMocap"
   }
  ]
 }
