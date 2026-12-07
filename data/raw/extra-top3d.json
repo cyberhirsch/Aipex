@@ -7,192 +7,200 @@
     {
      "category": "Textured (overall quality)",
      "url": "https://www.top3d.ai/leaderboard",
-     "metric": "Elo (blind pairwise votes, season Nov 2026, start 1000)",
+     "metric": "Elo (blind pairwise votes, season Dec 2026, start 1000)",
      "higher_is_better": true,
-     "data_date": "2026-11-30",
+     "data_date": "2026-12-07",
      "entries": [
       {
        "rank": 1,
-       "model": "Tripo AI v3.1",
+       "model": "Tripo H3.5 (Preview)",
        "org": "Tripo AI",
-       "score": 1130,
-       "votes": 639,
+       "score": 1076,
+       "votes": 127,
        "license": "proprietary"
       },
       {
        "rank": 2,
-       "model": "Hi3D v3.0",
-       "org": "Hitem3D",
-       "score": 1120,
-       "votes": 693,
+       "model": "Tripo AI v3.1",
+       "org": "Tripo AI",
+       "score": 1070,
+       "votes": 137,
        "license": "proprietary"
       },
       {
        "rank": 3,
-       "model": "Meshy 7.1",
+       "model": "Meshy 7",
        "org": "Meshy",
-       "score": 1104,
-       "votes": 496,
+       "score": 1059,
+       "votes": 137,
        "license": "proprietary"
       },
       {
        "rank": 4,
-       "model": "Hunyuan 3D v3.1",
-       "org": "Tencent",
-       "score": 1095,
-       "votes": 725,
+       "model": "Meshy 7.5",
+       "org": "Meshy",
+       "score": 1055,
+       "votes": 111,
        "license": "proprietary"
       },
       {
        "rank": 5,
-       "model": "Meshy 7",
-       "org": "Meshy",
-       "score": 1066,
-       "votes": 782,
+       "model": "Hunyuan 3D v3.6",
+       "org": "Tencent",
+       "score": 1037,
+       "votes": 87,
        "license": "proprietary"
       },
       {
        "rank": 6,
-       "model": "Seed3D v2.0",
-       "org": "ByteDance Seed",
-       "score": 1064,
-       "votes": 1315,
+       "model": "Hunyuan 3D v3.1",
+       "org": "Tencent",
+       "score": 1036,
+       "votes": 136,
        "license": "proprietary"
       },
       {
        "rank": 7,
-       "model": "Lychee Gen 2",
-       "org": "Lychee",
-       "score": 1058,
-       "votes": 705,
+       "model": "Meshy 7.1",
+       "org": "Meshy",
+       "score": 1034,
+       "votes": 127,
        "license": "proprietary"
       },
       {
        "rank": 8,
-       "model": "Tripo H3.5 (Preview)",
-       "org": "Tripo AI",
-       "score": 1058,
-       "votes": 79,
+       "model": "Hi3D v3.0",
+       "org": "Hitem3D",
+       "score": 1032,
+       "votes": 141,
        "license": "proprietary"
       },
       {
        "rank": 9,
-       "model": "YVO3D 2.5",
-       "org": "YVO3D",
-       "score": 1057,
-       "votes": 420,
+       "model": "Meshy 6",
+       "org": "Meshy",
+       "score": 1032,
+       "votes": 148,
        "license": "proprietary"
       },
       {
        "rank": 10,
-       "model": "Meshy 7.5",
-       "org": "Meshy",
-       "score": 1019,
-       "votes": 1,
+       "model": "YVO3D 2.5",
+       "org": "YVO3D",
+       "score": 1029,
+       "votes": 115,
        "license": "proprietary"
       },
       {
        "rank": 11,
-       "model": "Alpha3D 5",
-       "org": "Alpha3D",
-       "score": 1017,
-       "votes": 676,
+       "model": "Seed3D v2.0",
+       "org": "ByteDance Seed",
+       "score": 1027,
+       "votes": 127,
        "license": "proprietary"
       },
       {
        "rank": 12,
-       "model": "VARCO 3D 2.0",
-       "org": "NC AI",
-       "score": 1006,
-       "votes": 770,
+       "model": "Lychee Gen 2",
+       "org": "Lychee",
+       "score": 1025,
+       "votes": 142,
        "license": "proprietary"
       },
       {
        "rank": 13,
-       "model": "Rodin Gen 2.5",
-       "org": "Hyper3D",
-       "score": 996,
-       "votes": 653,
+       "model": "VARCO 3D 2.0",
+       "org": "NC AI",
+       "score": 1021,
+       "votes": 133,
        "license": "proprietary"
       },
       {
        "rank": 14,
-       "model": "Hi3D v2.0",
-       "org": "Hitem3D",
-       "score": 994,
-       "votes": 651,
+       "model": "Alpha3D 5",
+       "org": "Alpha3D",
+       "score": 998,
+       "votes": 149,
        "license": "proprietary"
       },
       {
        "rank": 15,
-       "model": "N4D-2.5",
-       "org": "Neural4D",
-       "score": 991,
-       "votes": 591,
+       "model": "Triverse 3.0",
+       "org": "Triverse",
+       "score": 987,
+       "votes": 153,
        "license": "proprietary"
       },
       {
        "rank": 16,
-       "model": "Hi3D v2.1",
-       "org": "Hitem3D",
-       "score": 984,
-       "votes": 608,
+       "model": "N4D-2.5",
+       "org": "Neural4D",
+       "score": 978,
+       "votes": 149,
        "license": "proprietary"
       },
       {
        "rank": 17,
-       "model": "Sloyd AI v3",
-       "org": "Sloyd",
-       "score": 980,
-       "votes": 573,
+       "model": "Hi3D v2.1",
+       "org": "Hitem3D",
+       "score": 973,
+       "votes": 155,
        "license": "proprietary"
       },
       {
        "rank": 18,
-       "model": "Meshy 6",
-       "org": "Meshy",
-       "score": 972,
-       "votes": 699,
+       "model": "Rodin Gen 2.5",
+       "org": "Hyper3D",
+       "score": 971,
+       "votes": 132,
        "license": "proprietary"
       },
       {
        "rank": 19,
-       "model": "Triverse 3.0",
-       "org": "Triverse",
-       "score": 960,
-       "votes": 765,
+       "model": "Hi3D v2.0",
+       "org": "Hitem3D",
+       "score": 959,
+       "votes": 155,
        "license": "proprietary"
       },
       {
        "rank": 20,
-       "model": "TRELLIS.2",
-       "org": "Microsoft",
-       "score": 900,
-       "votes": 623,
-       "license": "MIT"
+       "model": "Sloyd AI v3",
+       "org": "Sloyd",
+       "score": 955,
+       "votes": 158,
+       "license": "proprietary"
       },
       {
        "rank": 21,
        "model": "Pixal3D",
        "org": null,
-       "score": 888,
-       "votes": 657,
+       "score": 939,
+       "votes": 144,
        "license": "open source"
       },
       {
        "rank": 22,
-       "model": "Wonder3D",
-       "org": "Autodesk",
-       "score": 857,
-       "votes": 573,
-       "license": "proprietary"
+       "model": "TRELLIS.2",
+       "org": "Microsoft",
+       "score": 908,
+       "votes": 134,
+       "license": "MIT"
       },
       {
        "rank": 23,
+       "model": "Wonder3D",
+       "org": "Autodesk",
+       "score": 904,
+       "votes": 150,
+       "license": "proprietary"
+      },
+      {
+       "rank": 24,
        "model": "SAM 3D",
        "org": "Meta",
-       "score": 734,
-       "votes": 716,
+       "score": 886,
+       "votes": 147,
        "license": "SAM License"
       }
      ]
@@ -200,192 +208,200 @@
     {
      "category": "Geometry",
      "url": "https://www.top3d.ai/leaderboard?type=geometry",
-     "metric": "Elo (blind pairwise votes, season Nov 2026, start 1000)",
+     "metric": "Elo (blind pairwise votes, season Dec 2026, start 1000)",
      "higher_is_better": true,
-     "data_date": "2026-11-30",
+     "data_date": "2026-12-07",
      "entries": [
       {
        "rank": 1,
-       "model": "Tripo AI v3.1",
+       "model": "Tripo H3.5 (Preview)",
        "org": "Tripo AI",
-       "score": 1133,
-       "votes": 639,
+       "score": 1092,
+       "votes": 127,
        "license": "proprietary"
       },
       {
        "rank": 2,
-       "model": "Lychee Gen 2",
-       "org": "Lychee",
-       "score": 1101,
-       "votes": 705,
+       "model": "Hunyuan 3D v3.6",
+       "org": "Tencent",
+       "score": 1087,
+       "votes": 87,
        "license": "proprietary"
       },
       {
        "rank": 3,
-       "model": "Meshy 7",
+       "model": "Meshy 7.5",
        "org": "Meshy",
-       "score": 1081,
-       "votes": 782,
+       "score": 1080,
+       "votes": 111,
        "license": "proprietary"
       },
       {
        "rank": 4,
-       "model": "Meshy 7.1",
-       "org": "Meshy",
-       "score": 1080,
-       "votes": 496,
+       "model": "Tripo AI v3.1",
+       "org": "Tripo AI",
+       "score": 1067,
+       "votes": 137,
        "license": "proprietary"
       },
       {
        "rank": 5,
-       "model": "YVO3D 2.5",
-       "org": "YVO3D",
-       "score": 1078,
-       "votes": 420,
+       "model": "Lychee Gen 2",
+       "org": "Lychee",
+       "score": 1067,
+       "votes": 142,
        "license": "proprietary"
       },
       {
        "rank": 6,
-       "model": "Hi3D v3.0",
-       "org": "Hitem3D",
-       "score": 1062,
-       "votes": 693,
+       "model": "YVO3D 2.5",
+       "org": "YVO3D",
+       "score": 1065,
+       "votes": 115,
        "license": "proprietary"
       },
       {
        "rank": 7,
-       "model": "Hunyuan 3D v3.1",
-       "org": "Tencent",
-       "score": 1057,
-       "votes": 725,
+       "model": "Hi3D v3.0",
+       "org": "Hitem3D",
+       "score": 1055,
+       "votes": 141,
        "license": "proprietary"
       },
       {
        "rank": 8,
-       "model": "Tripo H3.5 (Preview)",
-       "org": "Tripo AI",
-       "score": 1042,
-       "votes": 79,
+       "model": "Hunyuan 3D v3.1",
+       "org": "Tencent",
+       "score": 1049,
+       "votes": 136,
        "license": "proprietary"
       },
       {
        "rank": 9,
-       "model": "Sloyd AI v3",
-       "org": "Sloyd",
-       "score": 1033,
-       "votes": 573,
+       "model": "Meshy 7",
+       "org": "Meshy",
+       "score": 1047,
+       "votes": 137,
        "license": "proprietary"
       },
       {
        "rank": 10,
-       "model": "Alpha3D 5",
-       "org": "Alpha3D",
-       "score": 1032,
-       "votes": 676,
+       "model": "Meshy 7.1",
+       "org": "Meshy",
+       "score": 1036,
+       "votes": 127,
        "license": "proprietary"
       },
       {
        "rank": 11,
-       "model": "Seed3D v2.0",
-       "org": "ByteDance Seed",
-       "score": 1007,
-       "votes": 1315,
+       "model": "Hi3D v2.1",
+       "org": "Hitem3D",
+       "score": 1012,
+       "votes": 155,
        "license": "proprietary"
       },
       {
        "rank": 12,
-       "model": "Rodin Gen 2.5",
-       "org": "Hyper3D",
-       "score": 1006,
-       "votes": 653,
+       "model": "Sloyd AI v3",
+       "org": "Sloyd",
+       "score": 1007,
+       "votes": 158,
        "license": "proprietary"
       },
       {
        "rank": 13,
-       "model": "Meshy 7.5",
-       "org": "Meshy",
-       "score": 1000,
-       "votes": 1,
+       "model": "N4D-2.5",
+       "org": "Neural4D",
+       "score": 1004,
+       "votes": 149,
        "license": "proprietary"
       },
       {
        "rank": 14,
-       "model": "Hi3D v2.1",
-       "org": "Hitem3D",
-       "score": 998,
-       "votes": 608,
+       "model": "Seed3D v2.0",
+       "org": "ByteDance Seed",
+       "score": 1001,
+       "votes": 127,
        "license": "proprietary"
       },
       {
        "rank": 15,
-       "model": "Hi3D v2.0",
-       "org": "Hitem3D",
-       "score": 990,
-       "votes": 651,
+       "model": "Alpha3D 5",
+       "org": "Alpha3D",
+       "score": 988,
+       "votes": 149,
        "license": "proprietary"
       },
       {
        "rank": 16,
        "model": "Meshy 6",
        "org": "Meshy",
-       "score": 979,
-       "votes": 699,
+       "score": 977,
+       "votes": 148,
        "license": "proprietary"
       },
       {
        "rank": 17,
-       "model": "N4D-2.5",
-       "org": "Neural4D",
-       "score": 971,
-       "votes": 591,
-       "license": "proprietary"
+       "model": "Pixal3D",
+       "org": null,
+       "score": 972,
+       "votes": 144,
+       "license": "open source"
       },
       {
        "rank": 18,
-       "model": "Triverse 3.0",
-       "org": "Triverse",
+       "model": "Hi3D v2.0",
+       "org": "Hitem3D",
        "score": 948,
-       "votes": 765,
+       "votes": 155,
        "license": "proprietary"
       },
       {
        "rank": 19,
-       "model": "Pixal3D",
-       "org": null,
+       "model": "Triverse 3.0",
+       "org": "Triverse",
        "score": 948,
-       "votes": 657,
-       "license": "open source"
+       "votes": 153,
+       "license": "proprietary"
       },
       {
        "rank": 20,
-       "model": "TRELLIS.2",
-       "org": "Microsoft",
-       "score": 941,
-       "votes": 623,
-       "license": "MIT"
+       "model": "Rodin Gen 2.5",
+       "org": "Hyper3D",
+       "score": 945,
+       "votes": 132,
+       "license": "proprietary"
       },
       {
        "rank": 21,
        "model": "VARCO 3D 2.0",
        "org": "NC AI",
-       "score": 924,
-       "votes": 770,
+       "score": 929,
+       "votes": 133,
        "license": "proprietary"
       },
       {
        "rank": 22,
-       "model": "Wonder3D",
-       "org": "Autodesk",
-       "score": 847,
-       "votes": 573,
-       "license": "proprietary"
+       "model": "TRELLIS.2",
+       "org": "Microsoft",
+       "score": 917,
+       "votes": 134,
+       "license": "MIT"
       },
       {
        "rank": 23,
+       "model": "Wonder3D",
+       "org": "Autodesk",
+       "score": 888,
+       "votes": 150,
+       "license": "proprietary"
+      },
+      {
+       "rank": 24,
        "model": "SAM 3D",
        "org": "Meta",
-       "score": 809,
-       "votes": 716,
+       "score": 865,
+       "votes": 147,
        "license": "SAM License"
       }
      ]
@@ -393,24 +409,24 @@
     {
      "category": "Low Poly",
      "url": "https://www.top3d.ai/leaderboard?type=low-poly",
-     "metric": "Elo (blind pairwise votes, season Nov 2026, start 1000)",
+     "metric": "Elo (blind pairwise votes, season Dec 2026, start 1000)",
      "higher_is_better": true,
-     "data_date": "2026-11-30",
+     "data_date": "2026-12-07",
      "entries": [
       {
        "rank": 1,
-       "model": "Tripo P2.0",
+       "model": "Tripo P1.0",
        "org": "Tripo AI",
-       "score": 1114,
-       "votes": 257,
+       "score": 1063,
+       "votes": 94,
        "license": "proprietary"
       },
       {
        "rank": 2,
-       "model": "Tripo P1.0",
+       "model": "Tripo P2.0",
        "org": "Tripo AI",
-       "score": 1082,
-       "votes": 355,
+       "score": 1052,
+       "votes": 73,
        "license": "proprietary"
       },
       {
@@ -418,63 +434,63 @@
        "model": "Meshy T2",
        "org": "Meshy",
        "score": 1047,
-       "votes": 337,
+       "votes": 94,
        "license": "proprietary"
       },
       {
        "rank": 4,
-       "model": "Hyper3D Rodin Gen-2.5",
-       "org": "Hyper3D",
-       "score": 1037,
-       "votes": 237,
+       "model": "YVO3D 2.5",
+       "org": "YVO3D",
+       "score": 1045,
+       "votes": 77,
        "license": "proprietary"
       },
       {
        "rank": 5,
-       "model": "YVO3D 2.5",
-       "org": "YVO3D",
-       "score": 1036,
-       "votes": 315,
+       "model": "Hunyuan 3D Retopo",
+       "org": "Tencent",
+       "score": 1003,
+       "votes": 87,
        "license": "proprietary"
       },
       {
        "rank": 6,
-       "model": "Hunyuan 3D Retopo",
-       "org": "Tencent",
-       "score": 979,
-       "votes": 342,
+       "model": "Tripo 3.1 Retopo",
+       "org": "Tripo AI",
+       "score": 1001,
+       "votes": 98,
        "license": "proprietary"
       },
       {
        "rank": 7,
        "model": "Alpha3D 5",
        "org": "Alpha3D",
-       "score": 948,
-       "votes": 375,
+       "score": 975,
+       "votes": 93,
        "license": "proprietary"
       },
       {
        "rank": 8,
-       "model": "Tripo 3.1 Retopo",
-       "org": "Tripo AI",
-       "score": 944,
-       "votes": 371,
+       "model": "Hyper3D Rodin Gen-2.5",
+       "org": "Hyper3D",
+       "score": 975,
+       "votes": 60,
        "license": "proprietary"
       },
       {
        "rank": 9,
-       "model": "N4D-2.5 Retopo",
-       "org": "Neural4D",
-       "score": 923,
-       "votes": 394,
+       "model": "Triverse 3.0 Artist Mesh",
+       "org": "Triverse",
+       "score": 913,
+       "votes": 92,
        "license": "proprietary"
       },
       {
        "rank": 10,
-       "model": "Triverse 3.0 Artist Mesh",
-       "org": "Triverse",
-       "score": 901,
-       "votes": 355,
+       "model": "N4D-2.5 Retopo",
+       "org": "Neural4D",
+       "score": 912,
+       "votes": 108,
        "license": "proprietary"
       }
      ]
@@ -482,64 +498,64 @@
     {
      "category": "Segmentation",
      "url": "https://www.top3d.ai/leaderboard?type=segmentation",
-     "metric": "Elo (blind pairwise votes, season Nov 2026, start 1000)",
+     "metric": "Elo (blind pairwise votes, season Dec 2026, start 1000)",
      "higher_is_better": true,
-     "data_date": "2026-11-30",
+     "data_date": "2026-12-07",
      "entries": [
       {
        "rank": 1,
        "model": "Tripo Segmentation v2.1",
        "org": "Tripo AI",
-       "score": 1124,
-       "votes": 177,
+       "score": 1054,
+       "votes": 32,
        "license": "proprietary"
       },
       {
        "rank": 2,
        "model": "Hunyuan 3D v3.1 Part Splitter",
        "org": "Tencent",
-       "score": 1084,
-       "votes": 198,
+       "score": 1038,
+       "votes": 37,
        "license": "proprietary"
       },
       {
        "rank": 3,
-       "model": "Meshy 6 Auto Split",
-       "org": "Meshy",
-       "score": 1036,
-       "votes": 207,
+       "model": "Alpha3D 5",
+       "org": "Alpha3D",
+       "score": 1020,
+       "votes": 42,
        "license": "proprietary"
       },
       {
        "rank": 4,
-       "model": "Alpha3D 5",
-       "org": "Alpha3D",
-       "score": 974,
-       "votes": 166,
+       "model": "Meshy 6 Auto Split",
+       "org": "Meshy",
+       "score": 1007,
+       "votes": 35,
        "license": "proprietary"
       },
       {
        "rank": 5,
-       "model": "Hi3D 2.1 Split to print",
-       "org": "Hitem3D",
-       "score": 970,
-       "votes": 152,
-       "license": "proprietary"
-      },
-      {
-       "rank": 6,
        "model": "Roblox CubePart",
        "org": "Roblox",
-       "score": 953,
-       "votes": 205,
+       "score": 996,
+       "votes": 42,
        "license": "open source"
       },
       {
-       "rank": 7,
+       "rank": 6,
        "model": "Rodin Gen-2.5",
        "org": "Hyper3D",
-       "score": 875,
-       "votes": 219,
+       "score": 954,
+       "votes": 47,
+       "license": "proprietary"
+      },
+      {
+       "rank": 7,
+       "model": "Hi3D 2.1 Split to print",
+       "org": "Hitem3D",
+       "score": 925,
+       "votes": 39,
        "license": "proprietary"
       }
      ]
@@ -547,24 +563,24 @@
     {
      "category": "Smart UV",
      "url": "https://www.top3d.ai/leaderboard?type=smart-uv",
-     "metric": "Elo (blind pairwise votes, season Nov 2026, start 1000)",
+     "metric": "Elo (blind pairwise votes, season Dec 2026, start 1000)",
      "higher_is_better": true,
-     "data_date": "2026-11-30",
+     "data_date": "2026-12-07",
      "entries": [
       {
        "rank": 1,
        "model": "Tripo Smart UV",
        "org": "Tripo AI",
-       "score": 1060,
-       "votes": 212,
+       "score": 1043,
+       "votes": 23,
        "license": "proprietary"
       },
       {
        "rank": 2,
        "model": "Hunyuan Semantic UV",
        "org": "Tencent",
-       "score": 940,
-       "votes": 212,
+       "score": 957,
+       "votes": 23,
        "license": "proprietary"
       }
      ]

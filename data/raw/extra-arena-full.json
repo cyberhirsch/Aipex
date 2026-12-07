@@ -3,7 +3,7 @@
   {
    "source": "Arena (arena.ai)",
    "url": "https://arena.ai/leaderboard",
-   "retrieved": "2026-11-30",
+   "retrieved": "2026-12-07",
    "note": "Full leaderboards from the official lmarena-ai/leaderboard-dataset on Hugging Face (split 'latest', style-control subsets for Text and Vision, matching the site's default view); display names cross-checked against the live arena.ai pages.",
    "categories": [
     {
@@ -22953,87 +22953,87 @@
      "url": "https://arena.ai/leaderboard/code/webdev",
      "metric": "Arena score (Elo)",
      "higher_is_better": true,
-     "data_date": "2026-11-23",
-     "hf_publish_date": "2026-11-23",
+     "data_date": "2026-12-04",
+     "hf_publish_date": "2026-12-04",
      "entries": [
       {
        "rank": 1,
-       "model": "Claude Fable 5.2 (xHigh)",
+       "model": "Claude Opus 5.5 (Max)",
        "org": "Anthropic",
-       "score": 1822,
-       "votes": 2159,
+       "score": 1818,
+       "votes": 5737,
        "license": "Proprietary"
       },
       {
        "rank": 2,
-       "model": "Claude Opus 5.5 (Max)",
+       "model": "Claude Fable 5.2 (xHigh)",
        "org": "Anthropic",
-       "score": 1820,
-       "votes": 5121,
+       "score": 1818,
+       "votes": 2712,
        "license": "Proprietary"
       },
       {
        "rank": 3,
        "model": "Claude Sonnet 5.5 (xHigh)",
        "org": "Anthropic",
-       "score": 1773,
-       "votes": 6973,
+       "score": 1772,
+       "votes": 7715,
        "license": "Proprietary"
       },
       {
        "rank": 4,
-       "model": "Gemini 4 Carbon (High)",
-       "org": "Google",
-       "score": 1769,
-       "votes": 2091,
+       "model": "GPT-6.2 Astra (Max)",
+       "org": "OpenAI",
+       "score": 1771,
+       "votes": 3167,
        "license": "Proprietary"
       },
       {
        "rank": 5,
-       "model": "Gemini 4 Neon (xHigh)",
-       "org": "Google",
-       "score": 1765,
-       "votes": 2308,
+       "model": "GPT-6 Astra (Max)",
+       "org": "OpenAI",
+       "score": 1763,
+       "votes": 10294,
        "license": "Proprietary"
       },
       {
        "rank": 6,
-       "model": "GPT-6 Astra (Max)",
-       "org": "OpenAI",
-       "score": 1764,
-       "votes": 9541,
+       "model": "Gemini 4 Carbon (High)",
+       "org": "Google",
+       "score": 1759,
+       "votes": 3931,
        "license": "Proprietary"
       },
       {
        "rank": 7,
-       "model": "GPT-6.2 Astra (Max)",
-       "org": "OpenAI",
-       "score": 1761,
-       "votes": 2170,
+       "model": "Gemini 4 Neon (xHigh)",
+       "org": "Google",
+       "score": 1759,
+       "votes": 3678,
        "license": "Proprietary"
       },
       {
        "rank": 8,
        "model": "GPT-6.2 Sol (Max)",
        "org": "OpenAI",
-       "score": 1755,
-       "votes": 2336,
+       "score": 1752,
+       "votes": 3230,
        "license": "Proprietary"
       },
       {
        "rank": 9,
        "model": "Qwen4-Max (xHigh)",
        "org": "Alibaba",
-       "score": 1752,
-       "votes": 1794,
+       "score": 1749,
+       "votes": 2002,
        "license": "Proprietary"
       },
       {
        "rank": 10,
        "model": "GPT-6.1 Sol (Max)",
        "org": "OpenAI",
-       "score": 1745,
-       "votes": 6737,
+       "score": 1747,
+       "votes": 7341,
        "license": "Proprietary"
       },
       {
@@ -23041,7 +23041,7 @@
        "model": "Claude Fable 5.1 (Max)",
        "org": "Anthropic",
        "score": 1742,
-       "votes": 10805,
+       "votes": 11391,
        "license": "Proprietary"
       },
       {
@@ -23049,15 +23049,15 @@
        "model": "Muse Wonder Full (Max)",
        "org": "Meta",
        "score": 1724,
-       "votes": 2049,
+       "votes": 2019,
        "license": "Proprietary"
       },
       {
        "rank": 13,
        "model": "Claude Sonnet 5.5 (High)",
        "org": "Anthropic",
-       "score": 1715,
-       "votes": 9129,
+       "score": 1713,
+       "votes": 9812,
        "license": "Proprietary"
       },
       {
@@ -23065,7 +23065,7 @@
        "model": "Gemini 4 Hydrogen (xHigh)",
        "org": "Google",
        "score": 1701,
-       "votes": 2012,
+       "votes": 3358,
        "license": "Proprietary"
       },
       {
@@ -23073,47 +23073,47 @@
        "model": "Claude Opus 5 (Max)",
        "org": "Anthropic",
        "score": 1692,
-       "votes": 19435,
+       "votes": 19298,
        "license": "Proprietary"
       },
       {
        "rank": 16,
-       "model": "GPT-6.1 Terra (Max)",
-       "org": "OpenAI",
-       "score": 1686,
-       "votes": 5462,
+       "model": "GLM-5.4 (Max)",
+       "org": "Z.ai",
+       "score": 1691,
+       "votes": 1601,
        "license": "Proprietary"
       },
       {
        "rank": 17,
-       "model": "Kimi K3.1 Pro (Max)",
-       "org": "Moonshot",
-       "score": 1683,
-       "votes": 6207,
-       "license": "Kimi K3.1 Pro License"
+       "model": "GPT-6.1 Terra (Max)",
+       "org": "OpenAI",
+       "score": 1691,
+       "votes": 6282,
+       "license": "Proprietary"
       },
       {
        "rank": 18,
        "model": "Gemini 4 Argon (High)",
        "org": "Google",
-       "score": 1682,
-       "votes": 6227,
+       "score": 1681,
+       "votes": 7076,
        "license": "Proprietary"
       },
       {
        "rank": 19,
-       "model": "GPT-6 Sol (Max)",
-       "org": "OpenAI",
-       "score": 1675,
-       "votes": 8574,
-       "license": "Proprietary"
+       "model": "Kimi K3.1 Pro (Max)",
+       "org": "Moonshot",
+       "score": 1681,
+       "votes": 6921,
+       "license": "Kimi K3.1 Pro License"
       },
       {
        "rank": 20,
-       "model": "Qwen3.8-Max (0902)",
-       "org": "Alibaba",
-       "score": 1673,
-       "votes": 26061,
+       "model": "GPT-6 Sol (Max)",
+       "org": "OpenAI",
+       "score": 1674,
+       "votes": 9279,
        "license": "Proprietary"
       },
       {
@@ -23121,659 +23121,683 @@
        "model": "Qwen3.8-Max",
        "org": "Alibaba",
        "score": 1671,
-       "votes": 3351,
+       "votes": 3334,
        "license": "Proprietary"
       },
       {
        "rank": 22,
-       "model": "DeepSeek-V4.1-Flash-20261017 (Max)",
-       "org": "DeepSeek",
-       "score": 1659,
-       "votes": 18638,
-       "license": "MIT"
-      },
-      {
-       "rank": 23,
-       "model": "Kimi K3 (Max)",
-       "org": "Moonshot",
-       "score": 1658,
-       "votes": 23561,
-       "license": "Kimi K3 license"
-      },
-      {
-       "rank": 24,
-       "model": "Claude Opus 5 (High)",
-       "org": "Anthropic",
-       "score": 1656,
-       "votes": 26727,
+       "model": "Qwen3.8-Max (0902)",
+       "org": "Alibaba",
+       "score": 1670,
+       "votes": 28489,
        "license": "Proprietary"
       },
       {
+       "rank": 23,
+       "model": "DeepSeek-V4.1-Flash-20261017 (Max)",
+       "org": "DeepSeek",
+       "score": 1660,
+       "votes": 21418,
+       "license": "MIT"
+      },
+      {
+       "rank": 24,
+       "model": "Kimi K3 (Max)",
+       "org": "Moonshot",
+       "score": 1660,
+       "votes": 24131,
+       "license": "Kimi K3 license"
+      },
+      {
        "rank": 25,
-       "model": "Muse Spark 1.3 (Max)",
-       "org": "Meta",
-       "score": 1652,
-       "votes": 13627,
+       "model": "Hy4",
+       "org": "Tencent",
+       "score": 1657,
+       "votes": 5012,
        "license": "Proprietary"
       },
       {
        "rank": 26,
-       "model": "Hy4",
-       "org": "Tencent",
-       "score": 1650,
-       "votes": 2909,
+       "model": "Claude Opus 5 (High)",
+       "org": "Anthropic",
+       "score": 1656,
+       "votes": 26544,
        "license": "Proprietary"
       },
       {
        "rank": 27,
-       "model": "Muse Wonder (Max)",
+       "model": "Muse Spark 1.3 (Max)",
        "org": "Meta",
-       "score": 1646,
-       "votes": 6833,
+       "score": 1651,
+       "votes": 14450,
        "license": "Proprietary"
       },
       {
        "rank": 28,
-       "model": "Inkling 2 Small",
-       "org": "Thinky",
-       "score": 1642,
-       "votes": 1214,
-       "license": "Apache 2.0"
+       "model": "Muse Wonder (Max)",
+       "org": "Meta",
+       "score": 1644,
+       "votes": 7659,
+       "license": "Proprietary"
       },
       {
        "rank": 29,
        "model": "Grok 4.7 (xHigh)",
        "org": "SpaceXAI",
-       "score": 1639,
-       "votes": 9526,
+       "score": 1641,
+       "votes": 10240,
        "license": "Proprietary"
       },
       {
        "rank": 30,
-       "model": "MiMo-V2.6-Flash",
-       "org": "Xiaomi",
-       "score": 1637,
-       "votes": 10215,
-       "license": "MIT"
-      },
-      {
-       "rank": 31,
-       "model": "Hy4 preview",
-       "org": "Tencent",
-       "score": 1631,
-       "votes": 4562,
+       "model": "Inkling 2 Small",
+       "org": "Thinky",
+       "score": 1640,
+       "votes": 1231,
        "license": "Apache 2.0"
       },
       {
+       "rank": 31,
+       "model": "MiMo-V2.6-Flash",
+       "org": "Xiaomi",
+       "score": 1638,
+       "votes": 10979,
+       "license": "MIT"
+      },
+      {
        "rank": 32,
-       "model": "Qwen3.8-Flash-Next",
-       "org": "Alibaba",
-       "score": 1626,
-       "votes": 12662,
-       "license": "qwen-community-1.0"
+       "model": "Hy4 preview",
+       "org": "Tencent",
+       "score": 1631,
+       "votes": 4523,
+       "license": "Apache 2.0"
       },
       {
        "rank": 33,
-       "model": "Claude Fable 5 (High)",
-       "org": "Anthropic",
-       "score": 1626,
-       "votes": 16844,
-       "license": "Proprietary"
+       "model": "Qwen3.8-Flash-Next",
+       "org": "Alibaba",
+       "score": 1625,
+       "votes": 13404,
+       "license": "qwen-community-1.0"
       },
       {
        "rank": 34,
-       "model": "GLM-5.3 (Max)",
-       "org": "Z.ai",
-       "score": 1623,
-       "votes": 13948,
-       "license": "MIT"
+       "model": "Claude Fable 5 (High)",
+       "org": "Anthropic",
+       "score": 1625,
+       "votes": 16711,
+       "license": "Proprietary"
       },
       {
        "rank": 35,
        "model": "MiMo-V2.6-Pro",
        "org": "Xiaomi",
-       "score": 1622,
-       "votes": 10521,
+       "score": 1624,
+       "votes": 11403,
        "license": "MIT"
       },
       {
        "rank": 36,
-       "model": "DeepSeek-V4.1-Flash-20260910 (Max)",
-       "org": "DeepSeek",
-       "score": 1621,
-       "votes": 3359,
+       "model": "GLM-5.3 (Max)",
+       "org": "Z.ai",
+       "score": 1623,
+       "votes": 14735,
        "license": "MIT"
       },
       {
        "rank": 37,
        "model": "Muse Spark 1.3 (xHigh)",
        "org": "Meta",
-       "score": 1620,
-       "votes": 13127,
+       "score": 1619,
+       "votes": 13972,
        "license": "Proprietary"
       },
       {
        "rank": 38,
        "model": "Grok 4.6 (High)",
        "org": "SpaceXAI",
-       "score": 1618,
-       "votes": 12088,
+       "score": 1619,
+       "votes": 12002,
        "license": "Proprietary"
       },
       {
        "rank": 39,
-       "model": "GPT-5.6 Sol (xHigh, Codex Harness)",
-       "org": "OpenAI",
-       "score": 1616,
-       "votes": 18750,
-       "license": "Proprietary"
+       "model": "Ergo",
+       "org": "Amazon",
+       "score": 1617,
+       "votes": 1152,
+       "license": "Amazon Ergo Open-Weights License"
       },
       {
        "rank": 40,
-       "model": "GLM-5.3-Flash",
-       "org": "Z.ai",
-       "score": 1611,
-       "votes": 25005,
-       "license": "MIT"
+       "model": "GPT-5.6 Sol (xHigh, Codex Harness)",
+       "org": "OpenAI",
+       "score": 1616,
+       "votes": 18615,
+       "license": "Proprietary"
       },
       {
        "rank": 41,
-       "model": "U2 Flash",
-       "org": "Unisound",
-       "score": 1609,
-       "votes": 1493,
-       "license": "Proprietary"
+       "model": "Ernie 5.5 Flash Preview",
+       "org": "Baidu",
+       "score": 1613,
+       "votes": 1374,
+       "license": "Apache 2.0"
       },
       {
        "rank": 42,
-       "model": "Muse Ember (Max)",
-       "org": "Meta",
-       "score": 1607,
-       "votes": 1318,
-       "license": "Proprietary"
+       "model": "GLM-5.3-Flash",
+       "org": "Z.ai",
+       "score": 1613,
+       "votes": 25761,
+       "license": "MIT"
       },
       {
        "rank": 43,
        "model": "GLM-5.2 (Max)",
        "org": "Z.ai",
-       "score": 1607,
-       "votes": 17818,
+       "score": 1608,
+       "votes": 17693,
        "license": "MIT"
       },
       {
        "rank": 44,
-       "model": "Claude Haiku 5.5 (High)",
-       "org": "Anthropic",
-       "score": 1595,
-       "votes": 8776,
+       "model": "U2 Flash",
+       "org": "Unisound",
+       "score": 1606,
+       "votes": 1472,
        "license": "Proprietary"
       },
       {
        "rank": 45,
-       "model": "Qwen3.8-27B",
-       "org": "Alibaba",
-       "score": 1590,
-       "votes": 22378,
-       "license": "Apache 2.0"
-      },
-      {
-       "rank": 46,
-       "model": "Gemini 3.7 Flash (High)",
-       "org": "Google",
-       "score": 1589,
-       "votes": 14472,
+       "model": "Claude Haiku 5.5 (High)",
+       "org": "Anthropic",
+       "score": 1593,
+       "votes": 10052,
        "license": "Proprietary"
       },
       {
+       "rank": 46,
+       "model": "Qwen3.8-27B",
+       "org": "Alibaba",
+       "score": 1590,
+       "votes": 23233,
+       "license": "Apache 2.0"
+      },
+      {
        "rank": 47,
-       "model": "Gemini 3.8 Flash (High)",
+       "model": "Gemini 3.7 Flash (High)",
        "org": "Google",
-       "score": 1584,
-       "votes": 15356,
+       "score": 1589,
+       "votes": 14364,
        "license": "Proprietary"
       },
       {
        "rank": 48,
-       "model": "DeepSeek-V4-Flash (High)",
-       "org": "DeepSeek",
-       "score": 1582,
-       "votes": 4798,
-       "license": "MIT"
+       "model": "Muse Ember (Max)",
+       "org": "Meta",
+       "score": 1584,
+       "votes": 8816,
+       "license": "Proprietary"
       },
       {
        "rank": 49,
        "model": "MiniMax-M3.1-Flash",
        "org": "MiniMax",
-       "score": 1582,
-       "votes": 6187,
+       "score": 1584,
+       "votes": 6981,
        "license": "MiniMax Community License"
       },
       {
        "rank": 50,
-       "model": "DeepSeek-V4-Pro (High, 20260813)",
-       "org": "DeepSeek",
-       "score": 1581,
-       "votes": 4592,
-       "license": "MIT"
+       "model": "Gemini 3.8 Flash (High)",
+       "org": "Google",
+       "score": 1584,
+       "votes": 16189,
+       "license": "Proprietary"
       },
       {
        "rank": 51,
-       "model": "GPT-6 Luna (Max)",
-       "org": "OpenAI",
-       "score": 1579,
-       "votes": 32623,
-       "license": "Proprietary"
+       "model": "DeepSeek-V4-Flash (High)",
+       "org": "DeepSeek",
+       "score": 1582,
+       "votes": 4777,
+       "license": "MIT"
       },
       {
        "rank": 52,
-       "model": "Mistral Large 4",
-       "org": "Mistral",
-       "score": 1572,
-       "votes": 2950,
-       "license": "Proprietary"
+       "model": "DeepSeek-V4-Pro (High, 20260813)",
+       "org": "DeepSeek",
+       "score": 1581,
+       "votes": 4570,
+       "license": "MIT"
       },
       {
        "rank": 53,
-       "model": "Step 5 Preview (High)",
-       "org": "StepFun",
-       "score": 1570,
-       "votes": 8315,
+       "model": "GPT-6 Luna (Max)",
+       "org": "OpenAI",
+       "score": 1578,
+       "votes": 33725,
        "license": "Proprietary"
       },
       {
        "rank": 54,
-       "model": "Inkling 2 Mini",
-       "org": "Thinky",
-       "score": 1560,
-       "votes": 1312,
-       "license": "Apache 2.0"
+       "model": "Step 5 Preview (High)",
+       "org": "StepFun",
+       "score": 1572,
+       "votes": 8962,
+       "license": "Proprietary"
       },
       {
        "rank": 55,
-       "model": "Claude Opus 4.7 (High)",
-       "org": "Anthropic",
-       "score": 1557,
-       "votes": 17544,
-       "license": "Proprietary"
+       "model": "Mistral Large 4",
+       "org": "Mistral",
+       "score": 1570,
+       "votes": 3727,
+       "license": "Modified MIT"
       },
       {
        "rank": 56,
-       "model": "Claude Opus 4.7",
-       "org": "Anthropic",
-       "score": 1556,
-       "votes": 17868,
-       "license": "Proprietary"
+       "model": "Qwen4-35B-A3B",
+       "org": "Alibaba",
+       "score": 1563,
+       "votes": 1017,
+       "license": "Apache 2.0"
       },
       {
        "rank": 57,
-       "model": "Claude Opus 4.8 (High)",
-       "org": "Anthropic",
-       "score": 1556,
-       "votes": 17912,
-       "license": "Proprietary"
+       "model": "Inkling 2 Mini",
+       "org": "Thinky",
+       "score": 1560,
+       "votes": 2261,
+       "license": "Apache 2.0"
       },
       {
        "rank": 58,
-       "model": "Grok 4.5",
-       "org": "SpaceXAI",
-       "score": 1552,
-       "votes": 10737,
+       "model": "Claude Opus 4.7 (High)",
+       "org": "Anthropic",
+       "score": 1557,
+       "votes": 17423,
        "license": "Proprietary"
       },
       {
        "rank": 59,
-       "model": "Claude Opus 4.6 (High)",
+       "model": "Claude Opus 4.7",
        "org": "Anthropic",
-       "score": 1546,
-       "votes": 19016,
+       "score": 1556,
+       "votes": 17764,
        "license": "Proprietary"
       },
       {
        "rank": 60,
-       "model": "Muse Spark 1.1",
-       "org": "Meta",
-       "score": 1541,
-       "votes": 7795,
+       "model": "Claude Opus 4.8 (High)",
+       "org": "Anthropic",
+       "score": 1555,
+       "votes": 17801,
        "license": "Proprietary"
       },
       {
        "rank": 61,
-       "model": "Claude Sonnet 5 (High)",
-       "org": "Anthropic",
-       "score": 1539,
-       "votes": 16656,
+       "model": "Grok 4.5",
+       "org": "SpaceXAI",
+       "score": 1552,
+       "votes": 10667,
        "license": "Proprietary"
       },
       {
        "rank": 62,
-       "model": "Gemini 3.6 Flash (High)",
-       "org": "Google",
-       "score": 1538,
-       "votes": 8454,
+       "model": "Claude Opus 4.6 (High)",
+       "org": "Anthropic",
+       "score": 1547,
+       "votes": 18914,
        "license": "Proprietary"
       },
       {
        "rank": 63,
-       "model": "Claude Opus 4.6",
-       "org": "Anthropic",
-       "score": 1537,
-       "votes": 20332,
+       "model": "Muse Spark 1.1",
+       "org": "Meta",
+       "score": 1542,
+       "votes": 7750,
        "license": "Proprietary"
       },
       {
        "rank": 64,
-       "model": "Claude Opus 4.8",
+       "model": "Claude Sonnet 5 (High)",
        "org": "Anthropic",
-       "score": 1536,
-       "votes": 16865,
+       "score": 1540,
+       "votes": 16554,
        "license": "Proprietary"
       },
       {
        "rank": 65,
-       "model": "Muse Spark 1.2 (xHigh)",
-       "org": "Meta",
-       "score": 1533,
-       "votes": 2112,
+       "model": "Gemini 3.6 Flash (High)",
+       "org": "Google",
+       "score": 1538,
+       "votes": 8414,
        "license": "Proprietary"
       },
       {
        "rank": 66,
-       "model": "Muse Spark Open (Max)",
-       "org": "Meta",
-       "score": 1527,
-       "votes": 2038,
-       "license": "muse-model-license"
+       "model": "Claude Opus 4.6",
+       "org": "Anthropic",
+       "score": 1537,
+       "votes": 20201,
+       "license": "Proprietary"
       },
       {
        "rank": 67,
-       "model": "Claude Sonnet 4.6",
+       "model": "Claude Opus 4.8",
        "org": "Anthropic",
-       "score": 1522,
-       "votes": 22515,
+       "score": 1536,
+       "votes": 16760,
        "license": "Proprietary"
       },
       {
        "rank": 68,
-       "model": "GPT-5.6 Terra (xHigh, Codex Harness)",
-       "org": "OpenAI",
-       "score": 1520,
-       "votes": 15347,
+       "model": "Muse Spark 1.2 (xHigh)",
+       "org": "Meta",
+       "score": 1533,
+       "votes": 2094,
        "license": "Proprietary"
       },
       {
        "rank": 69,
-       "model": "GPT-5.6 Luna (xHigh, Codex Harness)",
-       "org": "OpenAI",
-       "score": 1519,
-       "votes": 12115,
+       "model": "Claude Sonnet 4.6",
+       "org": "Anthropic",
+       "score": 1522,
+       "votes": 22388,
        "license": "Proprietary"
       },
       {
        "rank": 70,
-       "model": "Seed2.1 Pro Preview",
-       "org": "Bytedance",
-       "score": 1518,
-       "votes": 18818,
-       "license": "Proprietary"
+       "model": "Muse Spark Open (Max)",
+       "org": "Meta",
+       "score": 1522,
+       "votes": 2181,
+       "license": "muse-model-license"
       },
       {
        "rank": 71,
-       "model": "Qwen3.7-Max (20260517)",
-       "org": "Alibaba",
-       "score": 1516,
-       "votes": 8708,
+       "model": "GPT-5.6 Terra (xHigh, Codex Harness)",
+       "org": "OpenAI",
+       "score": 1520,
+       "votes": 15221,
        "license": "Proprietary"
       },
       {
        "rank": 72,
-       "model": "GPT-5.5 (xHigh, Codex Harness)",
+       "model": "GPT-5.6 Luna (xHigh, Codex Harness)",
        "org": "OpenAI",
-       "score": 1513,
-       "votes": 15339,
+       "score": 1520,
+       "votes": 12048,
        "license": "Proprietary"
       },
       {
        "rank": 73,
-       "model": "Kimi K2.6",
-       "org": "Moonshot",
-       "score": 1509,
-       "votes": 9993,
-       "license": "Modified MIT"
+       "model": "Seed2.1 Pro Preview",
+       "org": "Bytedance",
+       "score": 1518,
+       "votes": 19339,
+       "license": "Proprietary"
       },
       {
        "rank": 74,
-       "model": "GLM-5.1",
-       "org": "Z.ai",
-       "score": 1508,
-       "votes": 10497,
-       "license": "MIT"
+       "model": "Qwen3.7-Max (20260517)",
+       "org": "Alibaba",
+       "score": 1516,
+       "votes": 8676,
+       "license": "Proprietary"
       },
       {
        "rank": 75,
-       "model": "Hy3",
-       "org": "Tencent",
-       "score": 1506,
-       "votes": 7680,
-       "license": "Apache 2.0"
+       "model": "GPT-5.5 (xHigh, Codex Harness)",
+       "org": "OpenAI",
+       "score": 1512,
+       "votes": 15218,
+       "license": "Proprietary"
       },
       {
        "rank": 76,
-       "model": "Gemini 3.5 Flash (High)",
-       "org": "Google",
-       "score": 1500,
-       "votes": 9120,
-       "license": "Proprietary"
+       "model": "Kimi K2.6",
+       "org": "Moonshot",
+       "score": 1509,
+       "votes": 9954,
+       "license": "Modified MIT"
       },
       {
        "rank": 77,
-       "model": "Claude Opus 4.5 (High, 32K, 20251101)",
-       "org": "Anthropic",
-       "score": 1494,
-       "votes": 10959,
-       "license": "Proprietary"
+       "model": "GLM-5.1",
+       "org": "Z.ai",
+       "score": 1508,
+       "votes": 10441,
+       "license": "MIT"
       },
       {
        "rank": 78,
-       "model": "Gemini 3.5 Flash (Medium)",
-       "org": "Google",
-       "score": 1490,
-       "votes": 11845,
-       "license": "Proprietary"
+       "model": "Hy3",
+       "org": "Tencent",
+       "score": 1508,
+       "votes": 7868,
+       "license": "Apache 2.0"
       },
       {
        "rank": 79,
-       "model": "GPT-5.5 (High, Codex Harness)",
-       "org": "OpenAI",
-       "score": 1487,
-       "votes": 17572,
+       "model": "Gemini 3.5 Flash (High)",
+       "org": "Google",
+       "score": 1500,
+       "votes": 9067,
        "license": "Proprietary"
       },
       {
        "rank": 80,
-       "model": "Spark-X2.6",
-       "org": "Synlan",
-       "score": 1485,
-       "votes": 1174,
+       "model": "Claude Opus 4.5 (High, 32K, 20251101)",
+       "org": "Anthropic",
+       "score": 1493,
+       "votes": 10943,
        "license": "Proprietary"
       },
       {
        "rank": 81,
-       "model": "MiniMax-M3",
-       "org": "MiniMax",
-       "score": 1484,
-       "votes": 20926,
-       "license": "MiniMax Community License"
+       "model": "Gemini 3.5 Flash (Medium)",
+       "org": "Google",
+       "score": 1491,
+       "votes": 11776,
+       "license": "Proprietary"
       },
       {
        "rank": 82,
-       "model": "Qwen3.6-Max-Preview",
-       "org": "Alibaba",
-       "score": 1481,
-       "votes": 2682,
+       "model": "GPT-5.5 (High, Codex Harness)",
+       "org": "OpenAI",
+       "score": 1487,
+       "votes": 17458,
        "license": "Proprietary"
       },
       {
        "rank": 83,
-       "model": "MiMo-V2.5-Pro",
-       "org": "Xiaomi",
-       "score": 1479,
-       "votes": 21915,
-       "license": "MIT"
+       "model": "Spark-X2.6",
+       "org": "Synlan",
+       "score": 1487,
+       "votes": 1168,
+       "license": "Proprietary"
       },
       {
        "rank": 84,
-       "model": "Kimi K2.7 Code",
-       "org": "Moonshot",
-       "score": 1475,
-       "votes": 4868,
-       "license": "Modified MIT"
+       "model": "MiniMax-M3",
+       "org": "MiniMax",
+       "score": 1484,
+       "votes": 20785,
+       "license": "MiniMax Community License"
       },
       {
        "rank": 85,
-       "model": "Claude Opus 4.5 (20251101)",
-       "org": "Anthropic",
-       "score": 1469,
-       "votes": 13325,
+       "model": "Qwen3.6-Max-Preview",
+       "org": "Alibaba",
+       "score": 1482,
+       "votes": 2666,
        "license": "Proprietary"
       },
       {
        "rank": 86,
-       "model": "DeepSeek-V4-Pro Preview (High)",
-       "org": "DeepSeek",
-       "score": 1464,
-       "votes": 12902,
+       "model": "MiMo-V2.5-Pro",
+       "org": "Xiaomi",
+       "score": 1479,
+       "votes": 21823,
        "license": "MIT"
       },
       {
        "rank": 87,
-       "model": "Qwen3.6-Plus",
-       "org": "Alibaba",
-       "score": 1462,
-       "votes": 18217,
-       "license": "Proprietary"
+       "model": "Kimi K2.7 Code",
+       "org": "Moonshot",
+       "score": 1475,
+       "votes": 4834,
+       "license": "Modified MIT"
       },
       {
        "rank": 88,
-       "model": "GPT-5.4 (High, Codex Harness)",
-       "org": "OpenAI",
-       "score": 1462,
-       "votes": 1336,
+       "model": "Claude Opus 4.5 (20251101)",
+       "org": "Anthropic",
+       "score": 1469,
+       "votes": 13304,
        "license": "Proprietary"
       },
       {
        "rank": 89,
-       "model": "GPT-5.5 (Codex Harness)",
-       "org": "OpenAI",
-       "score": 1456,
-       "votes": 15543,
-       "license": "Proprietary"
-      },
-      {
-       "rank": 90,
-       "model": "DeepSeek-V4-Pro",
+       "model": "DeepSeek-V4-Pro Preview (High)",
        "org": "DeepSeek",
-       "score": 1448,
-       "votes": 13737,
+       "score": 1464,
+       "votes": 12861,
        "license": "MIT"
       },
       {
+       "rank": 90,
+       "model": "Qwen3.6-Plus",
+       "org": "Alibaba",
+       "score": 1462,
+       "votes": 18148,
+       "license": "Proprietary"
+      },
+      {
        "rank": 91,
-       "model": "Gemini 3.1 Pro Preview",
-       "org": "Google",
-       "score": 1446,
-       "votes": 23798,
+       "model": "GPT-5.4 (High, Codex Harness)",
+       "org": "OpenAI",
+       "score": 1462,
+       "votes": 1335,
        "license": "Proprietary"
       },
       {
        "rank": 92,
-       "model": "GPT-5.4 (Medium, Codex Harness)",
+       "model": "GPT-5.5 (Codex Harness)",
        "org": "OpenAI",
-       "score": 1442,
-       "votes": 1364,
+       "score": 1455,
+       "votes": 15443,
        "license": "Proprietary"
       },
       {
        "rank": 93,
-       "model": "Gemini 3 Pro",
-       "org": "Google",
-       "score": 1441,
-       "votes": 13953,
-       "license": "Proprietary"
+       "model": "DeepSeek-V4-Pro",
+       "org": "DeepSeek",
+       "score": 1449,
+       "votes": 13657,
+       "license": "MIT"
       },
       {
        "rank": 94,
-       "model": "Gemini 3 Flash",
+       "model": "Gemini 3.1 Pro Preview",
        "org": "Google",
-       "score": 1440,
-       "votes": 10796,
+       "score": 1447,
+       "votes": 23680,
        "license": "Proprietary"
       },
       {
        "rank": 95,
-       "model": "MiMo-V2.5",
-       "org": "Xiaomi",
-       "score": 1438,
-       "votes": 14575,
-       "license": "MIT"
+       "model": "GPT-5.4 (Medium, Codex Harness)",
+       "org": "OpenAI",
+       "score": 1442,
+       "votes": 1360,
+       "license": "Proprietary"
       },
       {
        "rank": 96,
-       "model": "Beam 1.0 501B A23B",
-       "org": "Reflection",
-       "score": 1437,
-       "votes": 2482,
-       "license": "Apache 2.0"
+       "model": "Gemini 3 Pro",
+       "org": "Google",
+       "score": 1441,
+       "votes": 13936,
+       "license": "Proprietary"
       },
       {
        "rank": 97,
-       "model": "Kimi K2.5 (Thinking)",
-       "org": "Moonshot",
-       "score": 1436,
-       "votes": 19769,
-       "license": "Modified MIT"
+       "model": "Gemini 3 Flash",
+       "org": "Google",
+       "score": 1440,
+       "votes": 10781,
+       "license": "Proprietary"
       },
       {
        "rank": 98,
-       "model": "GLM-4.7",
-       "org": "Z.ai",
-       "score": 1436,
-       "votes": 3988,
+       "model": "MiMo-V2.5",
+       "org": "Xiaomi",
+       "score": 1438,
+       "votes": 14499,
        "license": "MIT"
       },
       {
        "rank": 99,
-       "model": "MiMo-V2-Pro",
-       "org": "Xiaomi",
-       "score": 1435,
-       "votes": 7172,
-       "license": "Proprietary"
+       "model": "Beam 1.0 501B A23B",
+       "org": "Reflection",
+       "score": 1437,
+       "votes": 2449,
+       "license": "Apache 2.0"
       },
       {
        "rank": 100,
-       "model": "GLM-5",
-       "org": "Z.ai",
-       "score": 1435,
-       "votes": 7429,
-       "license": "MIT"
+       "model": "Kimi K2.5 (Thinking)",
+       "org": "Moonshot",
+       "score": 1437,
+       "votes": 19698,
+       "license": "Modified MIT"
       },
       {
        "rank": 101,
-       "model": "Gemini 3.5 Flash-Lite",
-       "org": "Google",
-       "score": 1434,
-       "votes": 231,
-       "license": "Proprietary"
+       "model": "GLM-4.7",
+       "org": "Z.ai",
+       "score": 1436,
+       "votes": 3980,
+       "license": "MIT"
       },
       {
        "rank": 102,
-       "model": "DeepSeek-V4-Flash Preview (High)",
-       "org": "DeepSeek",
-       "score": 1431,
-       "votes": 9952,
+       "model": "GLM-5",
+       "org": "Z.ai",
+       "score": 1435,
+       "votes": 7410,
        "license": "MIT"
       },
       {
        "rank": 103,
+       "model": "MiMo-V2-Pro",
+       "org": "Xiaomi",
+       "score": 1435,
+       "votes": 7152,
+       "license": "Proprietary"
+      },
+      {
+       "rank": 104,
+       "model": "Gemini 3.5 Flash-Lite",
+       "org": "Google",
+       "score": 1434,
+       "votes": 229,
+       "license": "Proprietary"
+      },
+      {
+       "rank": 105,
+       "model": "DeepSeek-V4-Flash Preview (High)",
+       "org": "DeepSeek",
+       "score": 1431,
+       "votes": 9907,
+       "license": "MIT"
+      },
+      {
+       "rank": 106,
        "model": "GPT-5.2",
        "org": "OpenAI",
        "score": 1419,
@@ -23781,367 +23805,367 @@
        "license": "Proprietary"
       },
       {
-       "rank": 104,
+       "rank": 107,
        "model": "GPT-5 (Medium)",
        "org": "OpenAI",
-       "score": 1418,
-       "votes": 3076,
-       "license": "Proprietary"
-      },
-      {
-       "rank": 105,
-       "model": "Inkling",
-       "org": "Thinky",
-       "score": 1414,
-       "votes": 17046,
-       "license": "Apache 2.0"
-      },
-      {
-       "rank": 106,
-       "model": "Inkling-Small",
-       "org": "Thinky",
-       "score": 1407,
-       "votes": 5193,
-       "license": "Apache 2.0"
-      },
-      {
-       "rank": 107,
-       "model": "GPT-5.3-Codex (Codex Harness)",
-       "org": "OpenAI",
-       "score": 1406,
-       "votes": 2630,
+       "score": 1417,
+       "votes": 3073,
        "license": "Proprietary"
       },
       {
        "rank": 108,
-       "model": "Kimi K2.5 (Instant)",
-       "org": "Moonshot",
-       "score": 1406,
-       "votes": 3244,
-       "license": "Modified MIT"
-      },
-      {
-       "rank": 109,
-       "model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
-       "org": "Nvidia",
-       "score": 1400,
-       "votes": 6477,
-       "license": "OpenMDW-1.1"
-      },
-      {
-       "rank": 110,
-       "model": "Qwen3.5-397B-A17B",
-       "org": "Alibaba",
-       "score": 1400,
-       "votes": 20805,
+       "model": "Inkling",
+       "org": "Thinky",
+       "score": 1414,
+       "votes": 16947,
        "license": "Apache 2.0"
       },
       {
+       "rank": 109,
+       "model": "Inkling-Small",
+       "org": "Thinky",
+       "score": 1408,
+       "votes": 5147,
+       "license": "Apache 2.0"
+      },
+      {
+       "rank": 110,
+       "model": "GPT-5.3-Codex (Codex Harness)",
+       "org": "OpenAI",
+       "score": 1406,
+       "votes": 2632,
+       "license": "Proprietary"
+      },
+      {
        "rank": 111,
-       "model": "GPT-5.4",
-       "org": "OpenAI",
-       "score": 1400,
-       "votes": 4620,
-       "license": "Proprietary"
-      },
-      {
-       "rank": 112,
-       "model": "GPT-5.4 mini (High)",
-       "org": "OpenAI",
-       "score": 1398,
-       "votes": 11783,
-       "license": "Proprietary"
-      },
-      {
-       "rank": 113,
-       "model": "MiniMax-M2.7",
-       "org": "MiniMax",
-       "score": 1398,
-       "votes": 15670,
+       "model": "Kimi K2.5 (Instant)",
+       "org": "Moonshot",
+       "score": 1405,
+       "votes": 3236,
        "license": "Modified MIT"
       },
       {
+       "rank": 112,
+       "model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
+       "org": "Nvidia",
+       "score": 1402,
+       "votes": 7269,
+       "license": "OpenMDW-1.1"
+      },
+      {
+       "rank": 113,
+       "model": "Qwen3.5-397B-A17B",
+       "org": "Alibaba",
+       "score": 1400,
+       "votes": 20707,
+       "license": "Apache 2.0"
+      },
+      {
        "rank": 114,
-       "model": "GPT-5.1 (Medium)",
+       "model": "GPT-5.4",
        "org": "OpenAI",
-       "score": 1397,
-       "votes": 4876,
+       "score": 1399,
+       "votes": 4583,
        "license": "Proprietary"
       },
       {
        "rank": 115,
-       "model": "Claude Sonnet 4.5 (High, 32K, 20250929)",
-       "org": "Anthropic",
-       "score": 1394,
-       "votes": 13158,
-       "license": "Proprietary"
+       "model": "MiniMax-M2.7",
+       "org": "MiniMax",
+       "score": 1398,
+       "votes": 15610,
+       "license": "Modified MIT"
       },
       {
        "rank": 116,
-       "model": "Claude Opus 4.1 (20250805)",
-       "org": "Anthropic",
-       "score": 1390,
-       "votes": 6879,
+       "model": "GPT-5.4 mini (High)",
+       "org": "OpenAI",
+       "score": 1398,
+       "votes": 11710,
        "license": "Proprietary"
       },
       {
        "rank": 117,
-       "model": "MiniMax-M2.5",
-       "org": "MiniMax",
-       "score": 1386,
-       "votes": 7588,
-       "license": "Modified MIT"
+       "model": "GPT-5.1 (Medium)",
+       "org": "OpenAI",
+       "score": 1397,
+       "votes": 4874,
+       "license": "Proprietary"
       },
       {
        "rank": 118,
-       "model": "Claude Sonnet 4.5 (20250929)",
+       "model": "Claude Sonnet 4.5 (High, 32K, 20250929)",
        "org": "Anthropic",
-       "score": 1385,
-       "votes": 15614,
+       "score": 1394,
+       "votes": 13138,
        "license": "Proprietary"
       },
       {
        "rank": 119,
-       "model": "Gemini 3 Flash (Minimal)",
-       "org": "Google",
-       "score": 1384,
-       "votes": 21939,
+       "model": "Claude Opus 4.1 (20250805)",
+       "org": "Anthropic",
+       "score": 1390,
+       "votes": 6874,
        "license": "Proprietary"
       },
       {
        "rank": 120,
-       "model": "MiniMax-M2.1 Preview",
+       "model": "MiniMax-M2.5",
        "org": "MiniMax",
-       "score": 1384,
-       "votes": 7596,
-       "license": "MIT"
+       "score": 1386,
+       "votes": 7572,
+       "license": "Modified MIT"
       },
       {
        "rank": 121,
-       "model": "Grok 4.20 Beta (Reasoning, 0309)",
-       "org": "SpaceXAI",
-       "score": 1376,
-       "votes": 15240,
+       "model": "Claude Sonnet 4.5 (20250929)",
+       "org": "Anthropic",
+       "score": 1385,
+       "votes": 15597,
        "license": "Proprietary"
       },
       {
        "rank": 122,
-       "model": "GPT-5.3-Codex (Codex Harness)",
-       "org": "OpenAI",
-       "score": 1371,
-       "votes": 3636,
+       "model": "Gemini 3 Flash (Minimal)",
+       "org": "Google",
+       "score": 1385,
+       "votes": 21832,
        "license": "Proprietary"
       },
       {
        "rank": 123,
-       "model": "Gemma 4 31B",
-       "org": "Google",
-       "score": 1371,
-       "votes": 16532,
-       "license": "Apache 2.0"
+       "model": "MiniMax-M2.1 Preview",
+       "org": "MiniMax",
+       "score": 1384,
+       "votes": 7588,
+       "license": "MIT"
       },
       {
        "rank": 124,
-       "model": "Solar Pro 4",
-       "org": "Upstage",
-       "score": 1369,
-       "votes": 4475,
+       "model": "Grok 4.20 Beta (Reasoning, 0309)",
+       "org": "SpaceXAI",
+       "score": 1377,
+       "votes": 15165,
        "license": "Proprietary"
       },
       {
        "rank": 125,
-       "model": "DeepSeek-V3.2 (Thinking)",
-       "org": "DeepSeek",
-       "score": 1363,
-       "votes": 6870,
-       "license": "MIT"
+       "model": "Gemma 4 31B",
+       "org": "Google",
+       "score": 1371,
+       "votes": 16417,
+       "license": "Apache 2.0"
       },
       {
        "rank": 126,
-       "model": "Qwen3.5-122B-A10B",
-       "org": "Alibaba",
-       "score": 1360,
-       "votes": 8195,
-       "license": "Apache 2.0"
+       "model": "GPT-5.3-Codex (Codex Harness)",
+       "org": "OpenAI",
+       "score": 1371,
+       "votes": 3627,
+       "license": "Proprietary"
       },
       {
        "rank": 127,
-       "model": "Hy3 preview",
-       "org": "Tencent",
-       "score": 1359,
-       "votes": 1427,
-       "license": "tencent-hunyuan-community"
+       "model": "Solar Pro 4",
+       "org": "Upstage",
+       "score": 1369,
+       "votes": 4440,
+       "license": "Proprietary"
       },
       {
        "rank": 128,
-       "model": "Gemma 4 26B A4B",
-       "org": "Google",
-       "score": 1358,
-       "votes": 1487,
-       "license": "Apache 2.0"
-      },
-      {
-       "rank": 129,
-       "model": "Grok 4.3",
-       "org": "SpaceXAI",
-       "score": 1357,
-       "votes": 14652,
-       "license": "Proprietary"
-      },
-      {
-       "rank": 130,
-       "model": "Qwen3.5-27B",
-       "org": "Alibaba",
-       "score": 1357,
-       "votes": 7745,
-       "license": "Apache 2.0"
-      },
-      {
-       "rank": 131,
-       "model": "Muse Glimmer",
-       "org": "Meta",
-       "score": 1353,
-       "votes": 1622,
-       "license": "Apache-2.0"
-      },
-      {
-       "rank": 132,
-       "model": "Laguna M.1",
-       "org": "Poolside",
-       "score": 1350,
-       "votes": 5292,
-       "license": "Apache 2.0"
-      },
-      {
-       "rank": 133,
-       "model": "GPT-5.1",
-       "org": "OpenAI",
-       "score": 1342,
-       "votes": 10629,
-       "license": "Proprietary"
-      },
-      {
-       "rank": 134,
-       "model": "GLM-4.6",
-       "org": "Z.ai",
-       "score": 1342,
-       "votes": 6718,
+       "model": "DeepSeek-V3.2 (Thinking)",
+       "org": "DeepSeek",
+       "score": 1362,
+       "votes": 6858,
        "license": "MIT"
       },
       {
-       "rank": 135,
-       "model": "GPT-5.2-Codex",
-       "org": "OpenAI",
-       "score": 1339,
-       "votes": 6669,
+       "rank": 129,
+       "model": "Qwen3.5-122B-A10B",
+       "org": "Alibaba",
+       "score": 1360,
+       "votes": 8171,
+       "license": "Apache 2.0"
+      },
+      {
+       "rank": 130,
+       "model": "Hy3 preview",
+       "org": "Tencent",
+       "score": 1359,
+       "votes": 1421,
+       "license": "tencent-hunyuan-community"
+      },
+      {
+       "rank": 131,
+       "model": "Gemma 4 26B A4B",
+       "org": "Google",
+       "score": 1358,
+       "votes": 1484,
+       "license": "Apache 2.0"
+      },
+      {
+       "rank": 132,
+       "model": "Grok 4.3",
+       "org": "SpaceXAI",
+       "score": 1358,
+       "votes": 14570,
        "license": "Proprietary"
       },
       {
+       "rank": 133,
+       "model": "Qwen3.5-27B",
+       "org": "Alibaba",
+       "score": 1357,
+       "votes": 7712,
+       "license": "Apache 2.0"
+      },
+      {
+       "rank": 134,
+       "model": "Muse Glimmer",
+       "org": "Meta",
+       "score": 1353,
+       "votes": 1609,
+       "license": "Apache-2.0"
+      },
+      {
+       "rank": 135,
+       "model": "Laguna M.1",
+       "org": "Poolside",
+       "score": 1351,
+       "votes": 5249,
+       "license": "Apache 2.0"
+      },
+      {
        "rank": 136,
-       "model": "GPT-5.1-Codex",
+       "model": "GPT-5.1",
        "org": "OpenAI",
-       "score": 1338,
-       "votes": 4964,
+       "score": 1342,
+       "votes": 10615,
        "license": "Proprietary"
       },
       {
        "rank": 137,
-       "model": "MiMo-V2-Flash (Non-Thinking)",
-       "org": "Xiaomi",
-       "score": 1332,
-       "votes": 5646,
+       "model": "GLM-4.6",
+       "org": "Z.ai",
+       "score": 1342,
+       "votes": 6712,
        "license": "MIT"
       },
       {
        "rank": 138,
-       "model": "Claude Haiku 4.5 (20251001)",
-       "org": "Anthropic",
-       "score": 1330,
-       "votes": 28706,
+       "model": "GPT-5.2-Codex",
+       "org": "OpenAI",
+       "score": 1339,
+       "votes": 6657,
        "license": "Proprietary"
       },
       {
        "rank": 139,
-       "model": "DeepSeek-V3.2",
-       "org": "DeepSeek",
-       "score": 1326,
-       "votes": 9312,
-       "license": "MIT"
+       "model": "GPT-5.1-Codex",
+       "org": "OpenAI",
+       "score": 1338,
+       "votes": 4959,
+       "license": "Proprietary"
       },
       {
        "rank": 140,
-       "model": "Kimi K2 Thinking Turbo",
-       "org": "Moonshot",
-       "score": 1322,
-       "votes": 12989,
-       "license": "Modified MIT"
-      },
-      {
-       "rank": 141,
-       "model": "Laguna XS.2",
-       "org": "Poolside",
-       "score": 1304,
-       "votes": 4152,
-       "license": "Apache 2.0"
-      },
-      {
-       "rank": 142,
-       "model": "MiniMax-M2",
-       "org": "MiniMax",
-       "score": 1299,
-       "votes": 6654,
-       "license": "Apache 2.0"
-      },
-      {
-       "rank": 143,
-       "model": "MiMo-V2-Flash (Thinking)",
+       "model": "MiMo-V2-Flash (Non-Thinking)",
        "org": "Xiaomi",
-       "score": 1291,
-       "votes": 1666,
+       "score": 1331,
+       "votes": 5628,
        "license": "MIT"
       },
       {
+       "rank": 141,
+       "model": "Claude Haiku 4.5 (20251001)",
+       "org": "Anthropic",
+       "score": 1330,
+       "votes": 28598,
+       "license": "Proprietary"
+      },
+      {
+       "rank": 142,
+       "model": "DeepSeek-V3.2",
+       "org": "DeepSeek",
+       "score": 1325,
+       "votes": 9300,
+       "license": "MIT"
+      },
+      {
+       "rank": 143,
+       "model": "Kimi K2 Thinking Turbo",
+       "org": "Moonshot",
+       "score": 1322,
+       "votes": 12976,
+       "license": "Modified MIT"
+      },
+      {
        "rank": 144,
-       "model": "Qwen3-Coder-480B-A35B-Instruct",
-       "org": "Alibaba",
-       "score": 1274,
-       "votes": 12630,
+       "model": "Laguna XS.2",
+       "org": "Poolside",
+       "score": 1303,
+       "votes": 4111,
        "license": "Apache 2.0"
       },
       {
        "rank": 145,
-       "model": "DeepSeek-V3.2-Exp",
-       "org": "DeepSeek",
-       "score": 1271,
-       "votes": 3936,
-       "license": "MIT"
+       "model": "MiniMax-M2",
+       "org": "MiniMax",
+       "score": 1299,
+       "votes": 6648,
+       "license": "Apache 2.0"
       },
       {
        "rank": 146,
-       "model": "Mistral Medium 3.5",
-       "org": "Mistral",
-       "score": 1263,
-       "votes": 2274,
-       "license": "Modified MIT"
+       "model": "MiMo-V2-Flash (Thinking)",
+       "org": "Xiaomi",
+       "score": 1291,
+       "votes": 1665,
+       "license": "MIT"
       },
       {
        "rank": 147,
-       "model": "KAT-Coder-Pro V1",
-       "org": null,
-       "score": 1257,
-       "votes": 1494,
-       "license": "Proprietary"
+       "model": "Qwen3-Coder-480B-A35B-Instruct",
+       "org": "Alibaba",
+       "score": 1275,
+       "votes": 12614,
+       "license": "Apache 2.0"
       },
       {
        "rank": 148,
-       "model": "Gemini 3.1 Flash-Lite Preview",
-       "org": "Google",
-       "score": 1256,
-       "votes": 14229,
-       "license": "Proprietary"
+       "model": "DeepSeek-V3.2-Exp",
+       "org": "DeepSeek",
+       "score": 1272,
+       "votes": 3935,
+       "license": "MIT"
       },
       {
        "rank": 149,
+       "model": "Mistral Medium 3.5",
+       "org": "Mistral",
+       "score": 1263,
+       "votes": 2262,
+       "license": "Modified MIT"
+      },
+      {
+       "rank": 150,
+       "model": "KAT-Coder-Pro V1",
+       "org": null,
+       "score": 1257,
+       "votes": 1495,
+       "license": "Proprietary"
+      },
+      {
+       "rank": 151,
+       "model": "Gemini 3.1 Flash-Lite Preview",
+       "org": "Google",
+       "score": 1256,
+       "votes": 14160,
+       "license": "Proprietary"
+      },
+      {
+       "rank": 152,
        "model": "Qwen3.5-35B-A3B",
        "org": "Alibaba",
        "score": 1253,
@@ -24149,55 +24173,55 @@
        "license": "Apache 2.0"
       },
       {
-       "rank": 150,
-       "model": "Qwen3.5-Flash",
-       "org": "Alibaba",
-       "score": 1243,
-       "votes": 1321,
-       "license": "Proprietary"
-      },
-      {
-       "rank": 151,
+       "rank": 153,
        "model": "GPT-5.1-Codex-Mini",
        "org": "OpenAI",
-       "score": 1243,
-       "votes": 1135,
+       "score": 1244,
+       "votes": 1134,
        "license": "Proprietary"
-      },
-      {
-       "rank": 152,
-       "model": "Grok 4.1 Fast (Reasoning)",
-       "org": "SpaceXAI",
-       "score": 1242,
-       "votes": 5449,
-       "license": "Proprietary"
-      },
-      {
-       "rank": 153,
-       "model": "Trinity Large Thinking",
-       "org": null,
-       "score": 1237,
-       "votes": 1346,
-       "license": "Apache 2.0"
       },
       {
        "rank": 154,
-       "model": "Mistral Large 3",
-       "org": "Mistral",
-       "score": 1233,
-       "votes": 822,
-       "license": "Apache 2.0"
+       "model": "Qwen3.5-Flash",
+       "org": "Alibaba",
+       "score": 1243,
+       "votes": 1322,
+       "license": "Proprietary"
       },
       {
        "rank": 155,
-       "model": "Gemini 2.5 Pro",
-       "org": "Google",
-       "score": 1226,
-       "votes": 2705,
+       "model": "Grok 4.1 Fast (Reasoning)",
+       "org": "SpaceXAI",
+       "score": 1242,
+       "votes": 5446,
        "license": "Proprietary"
       },
       {
        "rank": 156,
+       "model": "Trinity Large Thinking",
+       "org": null,
+       "score": 1237,
+       "votes": 1343,
+       "license": "Apache 2.0"
+      },
+      {
+       "rank": 157,
+       "model": "Mistral Large 3",
+       "org": "Mistral",
+       "score": 1233,
+       "votes": 821,
+       "license": "Apache 2.0"
+      },
+      {
+       "rank": 158,
+       "model": "Gemini 2.5 Pro",
+       "org": "Google",
+       "score": 1227,
+       "votes": 2704,
+       "license": "Proprietary"
+      },
+      {
+       "rank": 159,
        "model": "Grok 4.1 (Thinking)",
        "org": "SpaceXAI",
        "score": 1216,
@@ -24205,31 +24229,31 @@
        "license": "Proprietary"
       },
       {
-       "rank": 157,
+       "rank": 160,
        "model": "Devstral 2",
        "org": "Mistral",
-       "score": 1196,
-       "votes": 1176,
+       "score": 1195,
+       "votes": 1175,
        "license": "Modified MIT"
       },
       {
-       "rank": 158,
+       "rank": 161,
        "model": "Granite 4.1 8B",
        "org": "IBM",
-       "score": 1193,
-       "votes": 1759,
+       "score": 1194,
+       "votes": 1742,
        "license": "Apache 2.0"
       },
       {
-       "rank": 159,
+       "rank": 162,
        "model": "Mercury 2",
        "org": "Inception AI",
        "score": 1170,
-       "votes": 939,
+       "votes": 936,
        "license": "Proprietary"
       },
       {
-       "rank": 160,
+       "rank": 163,
        "model": "Grok Code Fast 1",
        "org": "SpaceXAI",
        "score": 1166,
@@ -24237,7 +24261,7 @@
        "license": "Proprietary"
       },
       {
-       "rank": 161,
+       "rank": 164,
        "model": "Grok 4 Fast (Reasoning)",
        "org": "SpaceXAI",
        "score": 1158,
@@ -24245,11 +24269,11 @@
        "license": "Proprietary"
       },
       {
-       "rank": 162,
+       "rank": 165,
        "model": "Devstral Medium (2507)",
        "org": "Mistral",
        "score": 1072,
-       "votes": 834,
+       "votes": 833,
        "license": "Proprietary"
       }
      ]
@@ -26873,63 +26897,63 @@
      "url": "https://arena.ai/leaderboard/video/text-to-video",
      "metric": "Arena score (Elo)",
      "higher_is_better": true,
-     "data_date": "2026-11-09",
-     "hf_publish_date": "2026-11-09",
+     "data_date": "2026-11-30",
+     "hf_publish_date": "2026-11-30",
      "entries": [
       {
        "rank": 1,
        "model": "Gemini Omni 1.2 Flash",
        "org": "Google",
-       "score": 1540,
-       "votes": 1714,
+       "score": 1541,
+       "votes": 32626,
        "license": "Proprietary"
       },
       {
        "rank": 2,
        "model": "Gemini Omni 1.1 Flash",
        "org": "Google",
-       "score": 1513,
-       "votes": 1792,
+       "score": 1514,
+       "votes": 1786,
        "license": "Proprietary"
       },
       {
        "rank": 3,
        "model": "gemini-omni-flash",
        "org": "Google",
-       "score": 1509,
-       "votes": 46707,
+       "score": 1511,
+       "votes": 57873,
        "license": "Proprietary"
       },
       {
        "rank": 4,
-       "model": "FLUX 3 Video",
-       "org": "Black Forest Labs",
-       "score": 1491,
-       "votes": 1314,
+       "model": "kling-4.0-20261103",
+       "org": "KlingAI",
+       "score": 1505,
+       "votes": 1366,
        "license": "Proprietary"
       },
       {
        "rank": 5,
        "model": "Grok Imagine Video 1.5",
        "org": "SpaceXAI",
-       "score": 1488,
-       "votes": 1249,
+       "score": 1487,
+       "votes": 1248,
        "license": "Proprietary"
       },
       {
        "rank": 6,
-       "model": "Dreamina Seedance 2.0 (720p)",
+       "model": "Dreamina Seedance 2.5 (720p)",
        "org": "Bytedance",
-       "score": 1483,
-       "votes": 72137,
+       "score": 1487,
+       "votes": 35571,
        "license": "Proprietary"
       },
       {
        "rank": 7,
-       "model": "Dreamina Seedance 2.5 (720p)",
+       "model": "Dreamina Seedance 2.0 (720p)",
        "org": "Bytedance",
-       "score": 1479,
-       "votes": 25421,
+       "score": 1480,
+       "votes": 81098,
        "license": "Proprietary"
       },
       {
@@ -26937,23 +26961,23 @@
        "model": "Wan 3.0",
        "org": "Alibaba",
        "score": 1476,
-       "votes": 3060,
+       "votes": 3057,
        "license": "Proprietary"
       },
       {
        "rank": 9,
-       "model": "SkyReels V4",
-       "org": "SkyReels",
-       "score": 1459,
-       "votes": 1060,
+       "model": "Muse Video",
+       "org": "Meta",
+       "score": 1458,
+       "votes": 2223,
        "license": "Proprietary"
       },
       {
        "rank": 10,
-       "model": "Muse Video",
-       "org": "Meta",
-       "score": 1457,
-       "votes": 2225,
+       "model": "SkyReels V4",
+       "org": "SkyReels",
+       "score": 1458,
+       "votes": 1055,
        "license": "Proprietary"
       },
       {
@@ -26961,83 +26985,91 @@
        "model": "MiniMax H3",
        "org": "MiniMax",
        "score": 1456,
-       "votes": 29257,
+       "votes": 39543,
        "license": "minimax-h3-community-license-agreement"
       },
       {
        "rank": 12,
-       "model": "HappyHorse 1.0",
-       "org": "Alibaba-ATH",
-       "score": 1429,
-       "votes": 22896,
+       "model": "FLUX 3 Video",
+       "org": "Black Forest Labs",
+       "score": 1456,
+       "votes": 40428,
        "license": "Proprietary"
       },
       {
        "rank": 13,
-       "model": "Sora 2 Pro",
-       "org": "OpenAI",
-       "score": 1367,
-       "votes": 55965,
+       "model": "HappyHorse 1.0",
+       "org": "Alibaba-ATH",
+       "score": 1428,
+       "votes": 22893,
        "license": "Proprietary"
       },
       {
        "rank": 14,
-       "model": "Veo 3.1 (Audio)",
-       "org": "Google",
-       "score": 1363,
-       "votes": 13790,
+       "model": "Sora 2 Pro",
+       "org": "OpenAI",
+       "score": 1368,
+       "votes": 55887,
        "license": "Proprietary"
       },
       {
        "rank": 15,
-       "model": "Veo 3.1 (Audio, 1080p)",
+       "model": "Veo 3.1 (Audio)",
        "org": "Google",
-       "score": 1363,
-       "votes": 25636,
+       "score": 1364,
+       "votes": 13779,
        "license": "Proprietary"
       },
       {
        "rank": 16,
-       "model": "Veo 3.1 Fast (Audio)",
+       "model": "Veo 3.1 (Audio, 1080p)",
        "org": "Google",
-       "score": 1361,
-       "votes": 40278,
+       "score": 1362,
+       "votes": 25624,
        "license": "Proprietary"
       },
       {
        "rank": 17,
-       "model": "Veo 3.1 Fast (Audio, 1080p)",
+       "model": "Veo 3.1 Fast (Audio)",
        "org": "Google",
-       "score": 1359,
-       "votes": 26483,
+       "score": 1361,
+       "votes": 40225,
        "license": "Proprietary"
       },
       {
        "rank": 18,
-       "model": "Veo 3 Fast (Audio)",
+       "model": "Veo 3.1 Fast (Audio, 1080p)",
        "org": "Google",
-       "score": 1347,
-       "votes": 25277,
+       "score": 1359,
+       "votes": 26456,
        "license": "Proprietary"
       },
       {
        "rank": 19,
-       "model": "Sora 2",
-       "org": "OpenAI",
-       "score": 1342,
-       "votes": 73992,
+       "model": "Veo 3 Fast (Audio)",
+       "org": "Google",
+       "score": 1348,
+       "votes": 25270,
        "license": "Proprietary"
       },
       {
        "rank": 20,
-       "model": "Grok Imagine Video (720p)",
-       "org": "SpaceXAI",
-       "score": 1341,
-       "votes": 190109,
+       "model": "Sora 2",
+       "org": "OpenAI",
+       "score": 1342,
+       "votes": 73905,
        "license": "Proprietary"
       },
       {
        "rank": 21,
+       "model": "Grok Imagine Video (720p)",
+       "org": "SpaceXAI",
+       "score": 1340,
+       "votes": 202294,
+       "license": "Proprietary"
+      },
+      {
+       "rank": 22,
        "model": "Veo 3 (Audio)",
        "org": "Google",
        "score": 1340,
@@ -27045,95 +27077,95 @@
        "license": "Proprietary"
       },
       {
-       "rank": 22,
+       "rank": 23,
        "model": "Wan 2.7",
        "org": "Alibaba",
        "score": 1337,
-       "votes": 48517,
-       "license": "Proprietary"
-      },
-      {
-       "rank": 23,
-       "model": "Wan 2.6",
-       "org": "Alibaba",
-       "score": 1324,
-       "votes": 75753,
+       "votes": 59572,
        "license": "Proprietary"
       },
       {
        "rank": 24,
-       "model": "Seedance 1.5 Pro",
-       "org": "Bytedance",
-       "score": 1256,
-       "votes": 77992,
+       "model": "Wan 2.6",
+       "org": "Alibaba",
+       "score": 1325,
+       "votes": 83658,
        "license": "Proprietary"
       },
       {
        "rank": 25,
-       "model": "Veo 3",
-       "org": "Google",
-       "score": 1254,
-       "votes": 15017,
+       "model": "Seedance 1.5 Pro",
+       "org": "Bytedance",
+       "score": 1257,
+       "votes": 77904,
        "license": "Proprietary"
       },
       {
        "rank": 26,
-       "model": "Veo 3 Fast",
+       "model": "Veo 3",
        "org": "Google",
-       "score": 1250,
-       "votes": 15308,
+       "score": 1254,
+       "votes": 15010,
        "license": "Proprietary"
       },
       {
        "rank": 27,
-       "model": "Wan 2.5 Preview",
-       "org": "Alibaba",
-       "score": 1244,
-       "votes": 43113,
+       "model": "Veo 3 Fast",
+       "org": "Google",
+       "score": 1250,
+       "votes": 15302,
        "license": "Proprietary"
       },
       {
        "rank": 28,
-       "model": "PixVerse V5.6",
-       "org": null,
-       "score": 1238,
-       "votes": 33302,
+       "model": "Wan 2.5 Preview",
+       "org": "Alibaba",
+       "score": 1244,
+       "votes": 43081,
        "license": "Proprietary"
       },
       {
        "rank": 29,
-       "model": "Runway Gen-4.5",
-       "org": "Runway",
-       "score": 1223,
-       "votes": 65376,
+       "model": "PixVerse V5.6",
+       "org": null,
+       "score": 1236,
+       "votes": 33275,
        "license": "Proprietary"
       },
       {
        "rank": 30,
-       "model": "Kling 2.5 Turbo (1080p)",
-       "org": "KlingAI",
-       "score": 1219,
-       "votes": 2110,
+       "model": "Runway Gen-4.5",
+       "org": "Runway",
+       "score": 1224,
+       "votes": 65287,
        "license": "Proprietary"
       },
       {
        "rank": 31,
-       "model": "Kling 2.6 Pro",
+       "model": "Kling 2.5 Turbo (1080p)",
        "org": "KlingAI",
-       "score": 1216,
-       "votes": 75018,
+       "score": 1219,
+       "votes": 2111,
        "license": "Proprietary"
       },
       {
        "rank": 32,
-       "model": "P-Video",
-       "org": null,
-       "score": 1206,
-       "votes": 7318,
+       "model": "Kling 2.6 Pro",
+       "org": "KlingAI",
+       "score": 1216,
+       "votes": 74909,
        "license": "Proprietary"
       },
       {
        "rank": 33,
+       "model": "P-Video",
+       "org": null,
+       "score": 1207,
+       "votes": 7315,
+       "license": "Proprietary"
+      },
+      {
+       "rank": 34,
        "model": "Luma Ray3",
        "org": "Luma AI",
        "score": 1206,
@@ -27141,23 +27173,23 @@
        "license": "Proprietary"
       },
       {
-       "rank": 34,
+       "rank": 35,
        "model": "Hailuo 2.3",
        "org": "MiniMax",
-       "score": 1205,
-       "votes": 91747,
-       "license": "Proprietary"
-      },
-      {
-       "rank": 35,
-       "model": "Kling O1 Pro",
-       "org": "KlingAI",
-       "score": 1201,
-       "votes": 1210,
+       "score": 1206,
+       "votes": 91640,
        "license": "Proprietary"
       },
       {
        "rank": 36,
+       "model": "Kling O1 Pro",
+       "org": "KlingAI",
+       "score": 1201,
+       "votes": 1208,
+       "license": "Proprietary"
+      },
+      {
+       "rank": 37,
        "model": "Hailuo 02 Pro",
        "org": "MiniMax",
        "score": 1199,
@@ -27165,15 +27197,15 @@
        "license": "Proprietary"
       },
       {
-       "rank": 37,
+       "rank": 38,
        "model": "Seedance 1.0 Pro",
        "org": "Bytedance",
        "score": 1192,
-       "votes": 12167,
+       "votes": 12163,
        "license": "Proprietary"
       },
       {
-       "rank": 38,
+       "rank": 39,
        "model": "Hailuo 02 Standard",
        "org": "MiniMax",
        "score": 1181,
@@ -27181,23 +27213,23 @@
        "license": "Proprietary"
       },
       {
-       "rank": 39,
+       "rank": 40,
        "model": "Kandinsky 5.0 Video Pro",
        "org": "Kandinsky",
-       "score": 1175,
-       "votes": 2020,
+       "score": 1173,
+       "votes": 2019,
        "license": "MIT"
       },
       {
-       "rank": 40,
+       "rank": 41,
        "model": "HunyuanVideo 1.5",
        "org": "Tencent",
-       "score": 1168,
-       "votes": 4322,
+       "score": 1166,
+       "votes": 4308,
        "license": "tencent-hunyuan-community"
       },
       {
-       "rank": 41,
+       "rank": 42,
        "model": "Veo 2",
        "org": "Google",
        "score": 1165,
@@ -27205,23 +27237,23 @@
        "license": "Proprietary"
       },
       {
-       "rank": 42,
+       "rank": 43,
        "model": "Kling 2.1 Master",
        "org": "KlingAI",
        "score": 1163,
-       "votes": 14104,
+       "votes": 14103,
        "license": "Proprietary"
       },
       {
-       "rank": 43,
+       "rank": 44,
        "model": "LTX-2 19B",
        "org": null,
        "score": 1156,
-       "votes": 92462,
+       "votes": 92322,
        "license": "ltx-2-community-license-agreement"
       },
       {
-       "rank": 44,
+       "rank": 45,
        "model": "Wan 2.2 A14B",
        "org": "Alibaba",
        "score": 1132,
@@ -27229,7 +27261,7 @@
        "license": "Apache 2.0"
       },
       {
-       "rank": 45,
+       "rank": 46,
        "model": "Seedance 1.0 Lite",
        "org": "Bytedance",
        "score": 1113,
@@ -27237,15 +27269,15 @@
        "license": "Proprietary"
       },
       {
-       "rank": 46,
+       "rank": 47,
        "model": "Kandinsky 5.0 Video Lite",
        "org": "Kandinsky",
-       "score": 1113,
-       "votes": 1472,
+       "score": 1112,
+       "votes": 1474,
        "license": "MIT"
       },
       {
-       "rank": 47,
+       "rank": 48,
        "model": "Sora",
        "org": "OpenAI",
        "score": 1069,
@@ -27253,7 +27285,7 @@
        "license": "Proprietary"
       },
       {
-       "rank": 48,
+       "rank": 49,
        "model": "Luma Ray2",
        "org": "Luma AI",
        "score": 1066,
@@ -27261,7 +27293,7 @@
        "license": "Proprietary"
       },
       {
-       "rank": 49,
+       "rank": 50,
        "model": "Pika 2.2",
        "org": "Pika",
        "score": 1009,
@@ -27269,7 +27301,7 @@
        "license": "Proprietary"
       },
       {
-       "rank": 50,
+       "rank": 51,
        "model": "Mochi 1",
        "org": "Genmo AI",
        "score": 1007,
@@ -27283,179 +27315,187 @@
      "url": "https://arena.ai/leaderboard/video/image-to-video",
      "metric": "Arena score (Elo)",
      "higher_is_better": true,
-     "data_date": "2026-11-09",
-     "hf_publish_date": "2026-11-09",
+     "data_date": "2026-11-30",
+     "hf_publish_date": "2026-11-30",
      "entries": [
       {
        "rank": 1,
        "model": "Gemini Omni 1.2 Flash",
        "org": "Google",
-       "score": 1503,
-       "votes": 2666,
+       "score": 1510,
+       "votes": 69629,
        "license": "Proprietary"
       },
       {
        "rank": 2,
-       "model": "Dreamina Seedance 2.5 (720p)",
-       "org": "Bytedance",
-       "score": 1494,
-       "votes": 42724,
+       "model": "kling-4.0-20261103",
+       "org": "KlingAI",
+       "score": 1498,
+       "votes": 1380,
        "license": "Proprietary"
       },
       {
        "rank": 3,
        "model": "MiniMax H3",
        "org": "MiniMax",
-       "score": 1493,
-       "votes": 121481,
+       "score": 1495,
+       "votes": 152480,
        "license": "minimax-h3-community-license-agreement"
       },
       {
        "rank": 4,
-       "model": "Gemini Omni 1.1 Flash",
-       "org": "Google",
-       "score": 1487,
-       "votes": 3725,
+       "model": "Dreamina Seedance 2.5 (720p)",
+       "org": "Bytedance",
+       "score": 1495,
+       "votes": 53624,
        "license": "Proprietary"
       },
       {
        "rank": 5,
-       "model": "Wan 3.0",
-       "org": "Alibaba",
-       "score": 1482,
-       "votes": 3437,
+       "model": "Gemini Omni 1.1 Flash",
+       "org": "Google",
+       "score": 1488,
+       "votes": 3721,
        "license": "Proprietary"
       },
       {
        "rank": 6,
-       "model": "Dreamina Seedance 2.0 (720p)",
-       "org": "Bytedance",
-       "score": 1480,
-       "votes": 148231,
+       "model": "Wan 3.0",
+       "org": "Alibaba",
+       "score": 1483,
+       "votes": 3440,
        "license": "Proprietary"
       },
       {
        "rank": 7,
-       "model": "SkyReels V4",
-       "org": "SkyReels",
-       "score": 1475,
-       "votes": 1542,
+       "model": "Dreamina Seedance 2.0 (720p)",
+       "org": "Bytedance",
+       "score": 1479,
+       "votes": 158884,
        "license": "Proprietary"
       },
       {
        "rank": 8,
-       "model": "gemini-omni-flash",
-       "org": "Google",
-       "score": 1463,
-       "votes": 136190,
+       "model": "SkyReels V4",
+       "org": "SkyReels",
+       "score": 1477,
+       "votes": 1539,
        "license": "Proprietary"
       },
       {
        "rank": 9,
-       "model": "HiDream-O1-Video-1.0",
-       "org": "HiDream",
-       "score": 1458,
-       "votes": 25149,
+       "model": "gemini-omni-flash",
+       "org": "Google",
+       "score": 1466,
+       "votes": 158868,
        "license": "Proprietary"
       },
       {
        "rank": 10,
-       "model": "Grok Imagine Video 1.5 (720p)",
-       "org": "SpaceXAI",
-       "score": 1453,
-       "votes": 197120,
+       "model": "HiDream-O1-Video-1.0",
+       "org": "HiDream",
+       "score": 1457,
+       "votes": 29590,
        "license": "Proprietary"
       },
       {
        "rank": 11,
-       "model": "FLUX 3 Video (20260811)",
-       "org": "Black Forest Labs",
-       "score": 1451,
-       "votes": 84298,
+       "model": "Grok Imagine Video 1.5 (720p)",
+       "org": "SpaceXAI",
+       "score": 1453,
+       "votes": 225027,
        "license": "Proprietary"
       },
       {
        "rank": 12,
-       "model": "HappyHorse 1.0",
-       "org": "Alibaba-ATH",
-       "score": 1443,
-       "votes": 73331,
+       "model": "FLUX 3 Video (20260811)",
+       "org": "Black Forest Labs",
+       "score": 1451,
+       "votes": 102637,
        "license": "Proprietary"
       },
       {
        "rank": 13,
-       "model": "Wan 2.7",
-       "org": "Alibaba",
-       "score": 1427,
-       "votes": 108756,
+       "model": "HappyHorse 1.0",
+       "org": "Alibaba-ATH",
+       "score": 1443,
+       "votes": 73227,
        "license": "Proprietary"
       },
       {
        "rank": 14,
-       "model": "Grok Imagine Video (720p)",
-       "org": "SpaceXAI",
-       "score": 1411,
-       "votes": 624829,
+       "model": "Wan 2.7",
+       "org": "Alibaba",
+       "score": 1429,
+       "votes": 115638,
        "license": "Proprietary"
       },
       {
        "rank": 15,
-       "model": "Veo 3.1 (Audio)",
-       "org": "Google",
-       "score": 1399,
-       "votes": 25246,
+       "model": "Grok Imagine Video (720p)",
+       "org": "SpaceXAI",
+       "score": 1410,
+       "votes": 652455,
        "license": "Proprietary"
       },
       {
        "rank": 16,
-       "model": "Veo 3.1 (Audio, 1080p)",
+       "model": "Veo 3.1 (Audio)",
        "org": "Google",
-       "score": 1388,
-       "votes": 54737,
+       "score": 1399,
+       "votes": 25241,
        "license": "Proprietary"
       },
       {
        "rank": 17,
-       "model": "Veo 3.1 Fast (Audio)",
+       "model": "Veo 3.1 (Audio, 1080p)",
        "org": "Google",
-       "score": 1386,
-       "votes": 102572,
+       "score": 1389,
+       "votes": 54702,
        "license": "Proprietary"
       },
       {
        "rank": 18,
-       "model": "Grok Imagine Video (480p)",
-       "org": "SpaceXAI",
-       "score": 1385,
-       "votes": 19833,
+       "model": "Veo 3.1 Fast (Audio)",
+       "org": "Google",
+       "score": 1386,
+       "votes": 102494,
        "license": "Proprietary"
       },
       {
        "rank": 19,
-       "model": "Veo 3.1 Fast (Audio, 1080p)",
-       "org": "Google",
-       "score": 1373,
-       "votes": 56047,
+       "model": "Grok Imagine Video (480p)",
+       "org": "SpaceXAI",
+       "score": 1386,
+       "votes": 19800,
        "license": "Proprietary"
       },
       {
        "rank": 20,
-       "model": "Vidu Q3 Pro",
-       "org": "Shengshu",
-       "score": 1363,
-       "votes": 38498,
+       "model": "Veo 3.1 Fast (Audio, 1080p)",
+       "org": "Google",
+       "score": 1373,
+       "votes": 56010,
        "license": "Proprietary"
       },
       {
        "rank": 21,
-       "model": "Kling 3.0 Pro",
-       "org": "KlingAI",
-       "score": 1353,
-       "votes": 263258,
+       "model": "Vidu Q3 Pro",
+       "org": "Shengshu",
+       "score": 1363,
+       "votes": 38459,
        "license": "Proprietary"
       },
       {
        "rank": 22,
+       "model": "Kling 3.0 Pro",
+       "org": "KlingAI",
+       "score": 1353,
+       "votes": 284635,
+       "license": "Proprietary"
+      },
+      {
+       "rank": 23,
        "model": "Veo 3 (Audio)",
        "org": "Google",
        "score": 1331,
@@ -27463,7 +27503,7 @@
        "license": "Proprietary"
       },
       {
-       "rank": 23,
+       "rank": 24,
        "model": "Veo 3 Fast (Audio)",
        "org": "Google",
        "score": 1327,
@@ -27471,103 +27511,103 @@
        "license": "Proprietary"
       },
       {
-       "rank": 24,
+       "rank": 25,
        "model": "Wan 2.5 Preview",
        "org": "Alibaba",
        "score": 1322,
-       "votes": 17048,
-       "license": "Proprietary"
-      },
-      {
-       "rank": 25,
-       "model": "Wan 2.6",
-       "org": "Alibaba",
-       "score": 1309,
-       "votes": 141910,
+       "votes": 17044,
        "license": "Proprietary"
       },
       {
        "rank": 26,
-       "model": "Seedance 1.5 Pro",
-       "org": "Bytedance",
-       "score": 1307,
-       "votes": 253015,
+       "model": "Wan 2.6",
+       "org": "Alibaba",
+       "score": 1310,
+       "votes": 141817,
        "license": "Proprietary"
       },
       {
        "rank": 27,
-       "model": "PixVerse V5.6",
-       "org": null,
-       "score": 1299,
-       "votes": 130475,
+       "model": "Seedance 1.5 Pro",
+       "org": "Bytedance",
+       "score": 1307,
+       "votes": 252825,
        "license": "Proprietary"
       },
       {
        "rank": 28,
-       "model": "Kling 2.6 Pro",
-       "org": "KlingAI",
-       "score": 1294,
-       "votes": 208828,
+       "model": "PixVerse V5.6",
+       "org": null,
+       "score": 1298,
+       "votes": 130368,
        "license": "Proprietary"
       },
       {
        "rank": 29,
-       "model": "Kling 2.5 Turbo (1080p)",
+       "model": "Kling 2.6 Pro",
        "org": "KlingAI",
-       "score": 1276,
-       "votes": 3801,
+       "score": 1294,
+       "votes": 208657,
        "license": "Proprietary"
       },
       {
        "rank": 30,
-       "model": "Seedance 1.0 Pro",
-       "org": "Bytedance",
-       "score": 1274,
-       "votes": 34021,
+       "model": "Kling 2.5 Turbo (1080p)",
+       "org": "KlingAI",
+       "score": 1276,
+       "votes": 3798,
        "license": "Proprietary"
       },
       {
        "rank": 31,
-       "model": "Hailuo 2.3",
-       "org": "MiniMax",
-       "score": 1263,
-       "votes": 420128,
+       "model": "Seedance 1.0 Pro",
+       "org": "Bytedance",
+       "score": 1274,
+       "votes": 34020,
        "license": "Proprietary"
       },
       {
        "rank": 32,
-       "model": "Veo 3",
-       "org": "Google",
-       "score": 1259,
-       "votes": 26105,
+       "model": "Hailuo 2.3",
+       "org": "MiniMax",
+       "score": 1263,
+       "votes": 419811,
        "license": "Proprietary"
       },
       {
        "rank": 33,
-       "model": "Veo 3 Fast",
+       "model": "Veo 3",
        "org": "Google",
        "score": 1259,
-       "votes": 26305,
+       "votes": 26107,
        "license": "Proprietary"
       },
       {
        "rank": 34,
-       "model": "Vidu Q2 Turbo",
-       "org": "Shengshu",
-       "score": 1244,
-       "votes": 2509,
+       "model": "Veo 3 Fast",
+       "org": "Google",
+       "score": 1259,
+       "votes": 26302,
        "license": "Proprietary"
       },
       {
        "rank": 35,
-       "model": "P-Video",
-       "org": null,
-       "score": 1241,
-       "votes": 24381,
+       "model": "Vidu Q2 Turbo",
+       "org": "Shengshu",
+       "score": 1245,
+       "votes": 2509,
        "license": "Proprietary"
       },
       {
        "rank": 36,
+       "model": "P-Video",
+       "org": null,
+       "score": 1240,
+       "votes": 24348,
+       "license": "Proprietary"
+      },
+      {
+       "rank": 37,
        "model": "Kling 2.1 Master",
        "org": "KlingAI",
        "score": 1236,
@@ -27575,7 +27615,7 @@
        "license": "Proprietary"
       },
       {
-       "rank": 37,
+       "rank": 38,
        "model": "Hailuo 02 Pro",
        "org": "MiniMax",
        "score": 1230,
@@ -27583,7 +27623,7 @@
        "license": "Proprietary"
       },
       {
-       "rank": 38,
+       "rank": 39,
        "model": "Kling 2.1 Standard",
        "org": "KlingAI",
        "score": 1230,
@@ -27591,7 +27631,7 @@
        "license": "Proprietary"
       },
       {
-       "rank": 39,
+       "rank": 40,
        "model": "Luma Ray3",
        "org": "Luma AI",
        "score": 1227,
@@ -27599,15 +27639,15 @@
        "license": "Proprietary"
       },
       {
-       "rank": 40,
+       "rank": 41,
        "model": "Hailuo 02 Standard",
        "org": "MiniMax",
        "score": 1225,
-       "votes": 21784,
+       "votes": 21785,
        "license": "Proprietary"
       },
       {
-       "rank": 41,
+       "rank": 42,
        "model": "Vidu Q2 Pro",
        "org": "Shengshu",
        "score": 1224,
@@ -27615,15 +27655,15 @@
        "license": "Proprietary"
       },
       {
-       "rank": 42,
+       "rank": 43,
        "model": "HunyuanVideo 1.5",
        "org": "Tencent",
        "score": 1199,
-       "votes": 5498,
+       "votes": 5496,
        "license": "tencent-hunyuan-community"
       },
       {
-       "rank": 43,
+       "rank": 44,
        "model": "Hailuo 02 Fast",
        "org": "MiniMax",
        "score": 1195,
@@ -27631,15 +27671,15 @@
        "license": "Proprietary"
       },
       {
-       "rank": 44,
+       "rank": 45,
        "model": "Seedance 1.0 Lite",
        "org": "Bytedance",
        "score": 1186,
-       "votes": 33744,
+       "votes": 33743,
        "license": "Proprietary"
       },
       {
-       "rank": 45,
+       "rank": 46,
        "model": "Wan 2.2 A14B",
        "org": "Alibaba",
        "score": 1171,
@@ -27647,7 +27687,7 @@
        "license": "Apache 2.0"
       },
       {
-       "rank": 46,
+       "rank": 47,
        "model": "Veo 2",
        "org": "Google",
        "score": 1167,
@@ -27655,15 +27695,15 @@
        "license": "Proprietary"
       },
       {
-       "rank": 47,
+       "rank": 48,
        "model": "LTX-2 19B",
        "org": null,
        "score": 1161,
-       "votes": 310758,
+       "votes": 310422,
        "license": "ltx-2-community-license-agreement"
       },
       {
-       "rank": 48,
+       "rank": 49,
        "model": "Luma Ray2",
        "org": "Luma AI",
        "score": 1110,
@@ -27671,7 +27711,7 @@
        "license": "Proprietary"
       },
       {
-       "rank": 49,
+       "rank": 50,
        "model": "Runway Gen-4 Turbo",
        "org": "Runway",
        "score": 1054,
@@ -27679,7 +27719,7 @@
        "license": "Proprietary"
       },
       {
-       "rank": 50,
+       "rank": 51,
        "model": "Pika 2.2",
        "org": "Pika",
        "score": 998,
