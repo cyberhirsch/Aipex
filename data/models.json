@@ -70,5 +70,29 @@
   "license": "Apache-2.0",
   "vram_gb": 2.9,
   "vram_note": "estimate: Q4 + 15% of 4.54B params (model card safetensors). tencent/OmniEVIE-4B"
+ },
+ "WeMM-Embedding-Omni-35B-A3B": {
+  "open": true,
+  "license": "Apache-2.0",
+  "vram_gb": 23.1,
+  "vram_note": "estimate: Q4 + 15% of 35.67B params (model card safetensors). tencent/WeMM-Embedding-Omni-35B-A3B"
+ },
+ "WeMM-Embedding-Omni-9B": {
+  "open": true,
+  "license": "Apache-2.0",
+  "vram_gb": 6.1,
+  "vram_note": "estimate: Q4 + 15% of 9.47B params (model card safetensors). tencent/WeMM-Embedding-Omni-9B"
+ },
+ "WeMM-Embedding-Omni-5B": {
+  "open": true,
+  "license": "Apache-2.0",
+  "vram_gb": 3.6,
+  "vram_note": "estimate: Q4 + 15% of 5.61B params (model card safetensors). tencent/WeMM-Embedding-Omni-5B"
+ },
+ "CohereLabs/cohere-transcribe-2.0": {
+  "open": true,
+  "license": "Apache-2.0",
+  "vram_gb": 4.9,
+  "vram_note": "estimate: FP16 + 15% of 2.15B params (model card safetensors). CohereLabs/cohere-transcribe-2.0"
  }
 }

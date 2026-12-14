@@ -1,7 +1,7 @@
 {
  "source": "Arena (arena.ai)",
  "url": "https://arena.ai/leaderboard",
- "retrieved": "2026-12-07",
+ "retrieved": "2026-12-14",
  "categories": [
   {
    "category": "Text: Overall",
@@ -3749,126 +3749,126 @@
    "url": "https://arena.ai/leaderboard/code/webdev",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-04",
+   "data_date": "2026-12-13",
    "entries": [
     {
      "rank": 1,
-     "model": "Claude Opus 5.5 (Max)",
-     "org": "Anthropic",
-     "score": 1818,
-     "votes": 5737,
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1951,
+     "votes": 1576,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Claude Fable 5.2 (xHigh)",
+     "model": "Claude Opus 5.5 (Max)",
      "org": "Anthropic",
      "score": 1818,
-     "votes": 2712,
+     "votes": 6292,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Claude Sonnet 5.5 (xHigh)",
+     "model": "Claude Fable 5.2 (xHigh)",
      "org": "Anthropic",
-     "score": 1772,
-     "votes": 7715,
+     "score": 1817,
+     "votes": 3259,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "GPT-6.2 Astra (Max)",
      "org": "OpenAI",
-     "score": 1771,
-     "votes": 3167,
+     "score": 1774,
+     "votes": 4001,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "GPT-6 Astra (Max)",
-     "org": "OpenAI",
-     "score": 1763,
-     "votes": 10294,
+     "model": "Claude Sonnet 5.5 (xHigh)",
+     "org": "Anthropic",
+     "score": 1771,
+     "votes": 8432,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Gemini 4 Carbon (High)",
-     "org": "Google",
-     "score": 1759,
-     "votes": 3931,
+     "model": "GPT-6 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1765,
+     "votes": 10981,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Gemini 4 Neon (xHigh)",
+     "model": "Gemini 4 Carbon (High)",
      "org": "Google",
      "score": 1759,
-     "votes": 3678,
+     "votes": 4719,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "GPT-6.2 Sol (Max)",
-     "org": "OpenAI",
-     "score": 1752,
-     "votes": 3230,
+     "model": "Gemini 4 Neon (xHigh)",
+     "org": "Google",
+     "score": 1757,
+     "votes": 4572,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Qwen4-Max (xHigh)",
-     "org": "Alibaba",
-     "score": 1749,
-     "votes": 2002,
+     "model": "GPT-6.2 Sol (Max)",
+     "org": "OpenAI",
+     "score": 1754,
+     "votes": 4016,
      "license": "Proprietary"
     },
     {
      "rank": 10,
      "model": "GPT-6.1 Sol (Max)",
      "org": "OpenAI",
-     "score": 1747,
-     "votes": 7341,
+     "score": 1749,
+     "votes": 8041,
      "license": "Proprietary"
     },
     {
      "rank": 11,
      "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
-     "score": 1742,
-     "votes": 11391,
+     "score": 1743,
+     "votes": 12024,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Muse Wonder Full (Max)",
-     "org": "Meta",
-     "score": 1724,
-     "votes": 2019,
+     "model": "Qwen4-Max (xHigh)",
+     "org": "Alibaba",
+     "score": 1741,
+     "votes": 2669,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Claude Sonnet 5.5 (High)",
-     "org": "Anthropic",
-     "score": 1713,
-     "votes": 9812,
-     "license": "Proprietary"
+     "model": "MiniMax-M4",
+     "org": "MiniMax",
+     "score": 1733,
+     "votes": 2589,
+     "license": "MiniMax Community License"
     },
     {
      "rank": 14,
-     "model": "Gemini 4 Hydrogen (xHigh)",
-     "org": "Google",
-     "score": 1701,
-     "votes": 3358,
+     "model": "MAI-Code-2.1",
+     "org": "Microsoft AI",
+     "score": 1726,
+     "votes": 645,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Claude Opus 5 (Max)",
-     "org": "Anthropic",
-     "score": 1692,
-     "votes": 19298,
+     "model": "Muse Wonder Full (Max)",
+     "org": "Meta",
+     "score": 1722,
+     "votes": 2026,
      "license": "Proprietary"
     }
    ]
@@ -4007,126 +4007,126 @@
    "url": "https://arena.ai/leaderboard/image/text-to-image",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-29",
+   "data_date": "2026-12-08",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-Image-2.5 Sunburst",
      "org": "OpenAI",
-     "score": 1430,
-     "votes": 83564,
+     "score": 1429,
+     "votes": 92974,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "GPT-Image-2.6 Sunburst (Medium)",
      "org": "OpenAI",
-     "score": 1414,
-     "votes": 17768,
+     "score": 1415,
+     "votes": 23370,
      "license": "Proprietary"
     },
     {
      "rank": 3,
      "model": "GPT-Image-2.5 Flare",
      "org": "OpenAI",
-     "score": 1397,
-     "votes": 82475,
+     "score": 1399,
+     "votes": 91690,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "GPT-Image-2 (Medium)",
      "org": "OpenAI",
-     "score": 1382,
-     "votes": 117586,
+     "score": 1381,
+     "votes": 122180,
      "license": "Proprietary"
     },
     {
      "rank": 5,
      "model": "MAI-Image-2.7",
      "org": "Microsoft AI",
-     "score": 1378,
-     "votes": 8358,
+     "score": 1377,
+     "votes": 4680,
      "license": "Proprietary"
     },
     {
      "rank": 6,
      "model": "GPT-Image-2.6 Flare (Medium)",
      "org": "OpenAI",
-     "score": 1377,
-     "votes": 17485,
+     "score": 1375,
+     "votes": 23187,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "MAI-Image-2.6",
-     "org": "Microsoft AI",
-     "score": 1329,
-     "votes": 43560,
+     "model": "Gemini Nano Banana 3",
+     "org": "Google",
+     "score": 1356,
+     "votes": 2341,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Grok Imagine Image 2.0",
-     "org": "SpaceXAI",
-     "score": 1318,
-     "votes": 9912,
+     "model": "MAI-Image-2.6",
+     "org": "Microsoft AI",
+     "score": 1329,
+     "votes": 43505,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Gemini Nano Banana 2.1",
-     "org": "Google",
-     "score": 1305,
-     "votes": 56387,
+     "model": "Grok Imagine Image 2.0",
+     "org": "SpaceXAI",
+     "score": 1317,
+     "votes": 9894,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Reve 2.1",
-     "org": "Reve",
-     "score": 1302,
-     "votes": 7906,
+     "model": "Gemini Nano Banana 2.1",
+     "org": "Google",
+     "score": 1305,
+     "votes": 66384,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Seedream 5.5",
-     "org": "Bytedance",
-     "score": 1296,
-     "votes": 9209,
+     "model": "Reve 2.1",
+     "org": "Reve",
+     "score": 1302,
+     "votes": 7908,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Grok Imagine Image 2.0 (20260801)",
-     "org": "SpaceXAI",
-     "score": 1289,
-     "votes": 48148,
+     "model": "Seedream 5.5",
+     "org": "Bytedance",
+     "score": 1296,
+     "votes": 14841,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Reve 2.0",
-     "org": "Reve",
-     "score": 1268,
-     "votes": 15268,
+     "model": "Grok Imagine Image 2.0 (20260801)",
+     "org": "SpaceXAI",
+     "score": 1288,
+     "votes": 54083,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Muse Image",
-     "org": "Meta",
-     "score": 1265,
-     "votes": 68888,
+     "model": "Reve 2.0",
+     "org": "Reve",
+     "score": 1268,
+     "votes": 15256,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
-     "org": "Google",
-     "score": 1257,
-     "votes": 93411,
+     "model": "Muse Image",
+     "org": "Meta",
+     "score": 1265,
+     "votes": 73081,
      "license": "Proprietary"
     }
    ]
@@ -4136,38 +4136,38 @@
    "url": "https://arena.ai/leaderboard/image/text-to-image/commercial-design",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-29",
+   "data_date": "2026-12-08",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-Image-2.5 Sunburst",
      "org": "OpenAI",
-     "score": 1421,
-     "votes": 27177,
+     "score": 1420,
+     "votes": 30531,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "GPT-Image-2.6 Sunburst (Medium)",
      "org": "OpenAI",
-     "score": 1398,
-     "votes": 6005,
+     "score": 1405,
+     "votes": 7982,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "GPT-Image-2 (Medium)",
+     "model": "GPT-Image-2.5 Flare",
      "org": "OpenAI",
-     "score": 1386,
-     "votes": 42888,
+     "score": 1385,
+     "votes": 29880,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "GPT-Image-2.5 Flare",
+     "model": "GPT-Image-2 (Medium)",
      "org": "OpenAI",
-     "score": 1382,
-     "votes": 26600,
+     "score": 1384,
+     "votes": 44549,
      "license": "Proprietary"
     },
     {
@@ -4175,15 +4175,15 @@
      "model": "MAI-Image-2.7",
      "org": "Microsoft AI",
      "score": 1382,
-     "votes": 3164,
+     "votes": 1794,
      "license": "Proprietary"
     },
     {
      "rank": 6,
      "model": "GPT-Image-2.6 Flare (Medium)",
      "org": "OpenAI",
-     "score": 1373,
-     "votes": 5875,
+     "score": 1371,
+     "votes": 7913,
      "license": "Proprietary"
     },
     {
@@ -4191,23 +4191,23 @@
      "model": "MAI-Image-2.6",
      "org": "Microsoft AI",
      "score": 1334,
-     "votes": 13256,
+     "votes": 13249,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Grok Imagine Image 2.0",
-     "org": "SpaceXAI",
-     "score": 1324,
-     "votes": 2408,
+     "model": "Gemini Nano Banana 3",
+     "org": "Google",
+     "score": 1333,
+     "votes": 684,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Gemini Nano Banana 2.1",
-     "org": "Google",
-     "score": 1318,
-     "votes": 16549,
+     "model": "Grok Imagine Image 2.0",
+     "org": "SpaceXAI",
+     "score": 1324,
+     "votes": 2409,
      "license": "Proprietary"
     },
     {
@@ -4215,47 +4215,47 @@
      "model": "Reve 2.1",
      "org": "Reve",
      "score": 1316,
-     "votes": 2853,
+     "votes": 2856,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Grok Imagine Image 2.0 (20260801)",
-     "org": "SpaceXAI",
-     "score": 1289,
-     "votes": 14897,
+     "model": "Gemini Nano Banana 2.1",
+     "org": "Google",
+     "score": 1315,
+     "votes": 19810,
      "license": "Proprietary"
     },
     {
      "rank": 12,
      "model": "Seedream 5.5",
      "org": "Bytedance",
-     "score": 1286,
-     "votes": 2952,
+     "score": 1292,
+     "votes": 4964,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Reve 2.0",
-     "org": "Reve",
-     "score": 1279,
-     "votes": 5910,
+     "model": "Grok Imagine Image 2.0 (20260801)",
+     "org": "SpaceXAI",
+     "score": 1285,
+     "votes": 16965,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
-     "org": "Google",
-     "score": 1265,
-     "votes": 30266,
+     "model": "Reve 2.0",
+     "org": "Reve",
+     "score": 1279,
+     "votes": 5909,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "MAI-Image-2.5",
-     "org": "Microsoft AI",
-     "score": 1258,
-     "votes": 21687,
+     "model": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
+     "org": "Google",
+     "score": 1264,
+     "votes": 32260,
      "license": "Proprietary"
     }
    ]
@@ -4265,62 +4265,62 @@
    "url": "https://arena.ai/leaderboard/image/text-to-image/3d-modeling",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-29",
+   "data_date": "2026-12-08",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-Image-2.5 Sunburst",
      "org": "OpenAI",
-     "score": 1420,
-     "votes": 8039,
+     "score": 1423,
+     "votes": 9004,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "GPT-Image-2.6 Sunburst (Medium)",
      "org": "OpenAI",
-     "score": 1413,
-     "votes": 1733,
+     "score": 1415,
+     "votes": 2295,
      "license": "Proprietary"
     },
     {
      "rank": 3,
      "model": "GPT-Image-2.5 Flare",
      "org": "OpenAI",
-     "score": 1384,
-     "votes": 7951,
+     "score": 1385,
+     "votes": 8964,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "GPT-Image-2.6 Flare (Medium)",
-     "org": "OpenAI",
-     "score": 1369,
-     "votes": 1729,
+     "model": "MAI-Image-2.7",
+     "org": "Microsoft AI",
+     "score": 1383,
+     "votes": 446,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "GPT-Image-2 (Medium)",
+     "model": "GPT-Image-2.6 Flare (Medium)",
      "org": "OpenAI",
-     "score": 1365,
-     "votes": 11098,
+     "score": 1378,
+     "votes": 2352,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "MAI-Image-2.7",
-     "org": "Microsoft AI",
-     "score": 1363,
-     "votes": 861,
+     "model": "GPT-Image-2 (Medium)",
+     "org": "OpenAI",
+     "score": 1365,
+     "votes": 11582,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Seedream 5.5",
-     "org": "Bytedance",
-     "score": 1328,
-     "votes": 934,
+     "model": "Gemini Nano Banana 3",
+     "org": "Google",
+     "score": 1344,
+     "votes": 230,
      "license": "Proprietary"
     },
     {
@@ -4328,63 +4328,63 @@
      "model": "MAI-Image-2.6",
      "org": "Microsoft AI",
      "score": 1325,
-     "votes": 3736,
+     "votes": 3709,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Gemini Nano Banana 2.1",
-     "org": "Google",
-     "score": 1302,
-     "votes": 5135,
+     "model": "Seedream 5.5",
+     "org": "Bytedance",
+     "score": 1319,
+     "votes": 1462,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Grok Imagine Image 2.0",
-     "org": "SpaceXAI",
-     "score": 1296,
-     "votes": 678,
+     "model": "Gemini Nano Banana 2.1",
+     "org": "Google",
+     "score": 1303,
+     "votes": 6124,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Reve 2.1",
-     "org": "Reve",
-     "score": 1284,
-     "votes": 763,
+     "model": "Grok Imagine Image 2.0",
+     "org": "SpaceXAI",
+     "score": 1295,
+     "votes": 664,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Grok Imagine Image 2.0 (20260801)",
-     "org": "SpaceXAI",
-     "score": 1267,
-     "votes": 4407,
+     "model": "Reve 2.1",
+     "org": "Reve",
+     "score": 1284,
+     "votes": 762,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
-     "org": "Google",
-     "score": 1260,
-     "votes": 8639,
+     "model": "Grok Imagine Image 2.0 (20260801)",
+     "org": "SpaceXAI",
+     "score": 1270,
+     "votes": 5007,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "MAI-Image-2.5",
-     "org": "Microsoft AI",
-     "score": 1251,
-     "votes": 5512,
+     "model": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
+     "org": "Google",
+     "score": 1261,
+     "votes": 9218,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Qwen-Image-3.0-Pro",
-     "org": "Alibaba",
+     "model": "MAI-Image-2.5",
+     "org": "Microsoft AI",
      "score": 1251,
-     "votes": 849,
+     "votes": 5499,
      "license": "Proprietary"
     }
    ]
@@ -4394,30 +4394,30 @@
    "url": "https://arena.ai/leaderboard/image/text-to-image/cartoon",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-29",
+   "data_date": "2026-12-08",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-Image-2.5 Sunburst",
      "org": "OpenAI",
      "score": 1459,
-     "votes": 32419,
+     "votes": 36078,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "GPT-Image-2.6 Sunburst (Medium)",
      "org": "OpenAI",
-     "score": 1454,
-     "votes": 6974,
+     "score": 1452,
+     "votes": 9073,
      "license": "Proprietary"
     },
     {
      "rank": 3,
      "model": "GPT-Image-2.5 Flare",
      "org": "OpenAI",
-     "score": 1426,
-     "votes": 32354,
+     "score": 1425,
+     "votes": 35899,
      "license": "Proprietary"
     },
     {
@@ -4425,55 +4425,55 @@
      "model": "GPT-Image-2 (Medium)",
      "org": "OpenAI",
      "score": 1405,
-     "votes": 46780,
+     "votes": 48500,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "GPT-Image-2.6 Flare (Medium)",
-     "org": "OpenAI",
-     "score": 1399,
-     "votes": 6795,
+     "model": "MAI-Image-2.7",
+     "org": "Microsoft AI",
+     "score": 1401,
+     "votes": 1661,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "MAI-Image-2.7",
-     "org": "Microsoft AI",
-     "score": 1397,
-     "votes": 3126,
+     "model": "GPT-Image-2.6 Flare (Medium)",
+     "org": "OpenAI",
+     "score": 1394,
+     "votes": 9030,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Grok Imagine Image 2.0",
-     "org": "SpaceXAI",
-     "score": 1352,
-     "votes": 3526,
+     "model": "Gemini Nano Banana 3",
+     "org": "Google",
+     "score": 1372,
+     "votes": 916,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "MAI-Image-2.6",
-     "org": "Microsoft AI",
-     "score": 1347,
-     "votes": 16776,
+     "model": "Grok Imagine Image 2.0",
+     "org": "SpaceXAI",
+     "score": 1352,
+     "votes": 3514,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Seedream 5.5",
-     "org": "Bytedance",
-     "score": 1319,
-     "votes": 3485,
+     "model": "MAI-Image-2.6",
+     "org": "Microsoft AI",
+     "score": 1347,
+     "votes": 16735,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Gemini Nano Banana 2.1",
-     "org": "Google",
-     "score": 1313,
-     "votes": 21799,
+     "model": "Seedream 5.5",
+     "org": "Bytedance",
+     "score": 1316,
+     "votes": 5652,
      "license": "Proprietary"
     },
     {
@@ -4486,34 +4486,34 @@
     },
     {
      "rank": 12,
-     "model": "Grok Imagine Image 2.0 (20260801)",
-     "org": "SpaceXAI",
-     "score": 1302,
-     "votes": 18245,
+     "model": "Gemini Nano Banana 2.1",
+     "org": "Google",
+     "score": 1311,
+     "votes": 25954,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Qwen-Image-3.0-Pro",
-     "org": "Alibaba",
-     "score": 1276,
-     "votes": 4079,
+     "model": "Grok Imagine Image 2.0 (20260801)",
+     "org": "SpaceXAI",
+     "score": 1303,
+     "votes": 20710,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Reve 2.0",
-     "org": "Reve",
-     "score": 1275,
-     "votes": 5775,
+     "model": "Qwen-Image-3.0-Pro",
+     "org": "Alibaba",
+     "score": 1276,
+     "votes": 4073,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Muse Image",
-     "org": "Meta",
+     "model": "Reve 2.0",
+     "org": "Reve",
      "score": 1275,
-     "votes": 25950,
+     "votes": 5772,
      "license": "Proprietary"
     }
    ]
@@ -4523,126 +4523,126 @@
    "url": "https://arena.ai/leaderboard/image/text-to-image/photorealistic",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-29",
+   "data_date": "2026-12-08",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-Image-2.5 Sunburst",
      "org": "OpenAI",
-     "score": 1434,
-     "votes": 28749,
+     "score": 1435,
+     "votes": 31996,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "GPT-Image-2.6 Sunburst (Medium)",
      "org": "OpenAI",
-     "score": 1412,
-     "votes": 6279,
+     "score": 1418,
+     "votes": 8271,
      "license": "Proprietary"
     },
     {
      "rank": 3,
      "model": "GPT-Image-2.5 Flare",
      "org": "OpenAI",
-     "score": 1410,
-     "votes": 28037,
+     "score": 1413,
+     "votes": 31156,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "GPT-Image-2.6 Flare (Medium)",
      "org": "OpenAI",
-     "score": 1380,
-     "votes": 6176,
+     "score": 1383,
+     "votes": 8082,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "MAI-Image-2.7",
-     "org": "Microsoft AI",
+     "model": "GPT-Image-2 (Medium)",
+     "org": "OpenAI",
      "score": 1377,
-     "votes": 2740,
+     "votes": 44922,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "GPT-Image-2 (Medium)",
-     "org": "OpenAI",
-     "score": 1377,
-     "votes": 43305,
+     "model": "MAI-Image-2.7",
+     "org": "Microsoft AI",
+     "score": 1373,
+     "votes": 1532,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "MAI-Image-2.6",
-     "org": "Microsoft AI",
-     "score": 1330,
-     "votes": 15118,
+     "model": "Gemini Nano Banana 3",
+     "org": "Google",
+     "score": 1363,
+     "votes": 815,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Seedream 5.5",
-     "org": "Bytedance",
-     "score": 1314,
-     "votes": 3499,
+     "model": "MAI-Image-2.6",
+     "org": "Microsoft AI",
+     "score": 1329,
+     "votes": 15088,
      "license": "Proprietary"
     },
     {
      "rank": 9,
      "model": "Grok Imagine Image 2.0",
      "org": "SpaceXAI",
-     "score": 1314,
-     "votes": 3449,
+     "score": 1313,
+     "votes": 3432,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Reve 2.1",
-     "org": "Reve",
-     "score": 1303,
-     "votes": 3167,
+     "model": "Seedream 5.5",
+     "org": "Bytedance",
+     "score": 1311,
+     "votes": 5454,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Gemini Nano Banana 2.1",
-     "org": "Google",
-     "score": 1298,
-     "votes": 21104,
+     "model": "Reve 2.1",
+     "org": "Reve",
+     "score": 1303,
+     "votes": 3169,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Grok Imagine Image 2.0 (20260801)",
-     "org": "SpaceXAI",
-     "score": 1294,
-     "votes": 17038,
+     "model": "Gemini Nano Banana 2.1",
+     "org": "Google",
+     "score": 1298,
+     "votes": 24850,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Reve 2.0",
-     "org": "Reve",
-     "score": 1277,
-     "votes": 6290,
+     "model": "Grok Imagine Image 2.0 (20260801)",
+     "org": "SpaceXAI",
+     "score": 1292,
+     "votes": 19034,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Muse Image",
-     "org": "Meta",
-     "score": 1275,
-     "votes": 24891,
+     "model": "Reve 2.0",
+     "org": "Reve",
+     "score": 1277,
+     "votes": 6280,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Seedream 5.0 Pro",
-     "org": "Bytedance",
-     "score": 1272,
-     "votes": 46169,
+     "model": "Muse Image",
+     "org": "Meta",
+     "score": 1275,
+     "votes": 26270,
      "license": "Proprietary"
     }
    ]
@@ -4652,22 +4652,22 @@
    "url": "https://arena.ai/leaderboard/image/text-to-image/art",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-29",
+   "data_date": "2026-12-08",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-Image-2.5 Sunburst",
      "org": "OpenAI",
      "score": 1422,
-     "votes": 11631,
+     "votes": 12968,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "GPT-Image-2.6 Sunburst (Medium)",
      "org": "OpenAI",
-     "score": 1418,
-     "votes": 2492,
+     "score": 1414,
+     "votes": 3263,
      "license": "Proprietary"
     },
     {
@@ -4675,15 +4675,15 @@
      "model": "GPT-Image-2.5 Flare",
      "org": "OpenAI",
      "score": 1391,
-     "votes": 11497,
+     "votes": 12821,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "MAI-Image-2.7",
      "org": "Microsoft AI",
-     "score": 1376,
-     "votes": 1401,
+     "score": 1391,
+     "votes": 758,
      "license": "Proprietary"
     },
     {
@@ -4691,7 +4691,7 @@
      "model": "GPT-Image-2 (Medium)",
      "org": "OpenAI",
      "score": 1375,
-     "votes": 15474,
+     "votes": 16112,
      "license": "Proprietary"
     },
     {
@@ -4699,7 +4699,7 @@
      "model": "GPT-Image-2.6 Flare (Medium)",
      "org": "OpenAI",
      "score": 1372,
-     "votes": 2468,
+     "votes": 3275,
      "license": "Proprietary"
     },
     {
@@ -4707,7 +4707,7 @@
      "model": "MAI-Image-2.6",
      "org": "Microsoft AI",
      "score": 1333,
-     "votes": 6077,
+     "votes": 6075,
      "license": "Proprietary"
     },
     {
@@ -4715,63 +4715,63 @@
      "model": "Grok Imagine Image 2.0",
      "org": "SpaceXAI",
      "score": 1331,
-     "votes": 1170,
+     "votes": 1167,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Seedream 5.5",
-     "org": "Bytedance",
-     "score": 1307,
-     "votes": 1294,
+     "model": "Gemini Nano Banana 3",
+     "org": "Google",
+     "score": 1308,
+     "votes": 309,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Reve 2.1",
-     "org": "Reve",
-     "score": 1295,
-     "votes": 1126,
+     "model": "Seedream 5.5",
+     "org": "Bytedance",
+     "score": 1306,
+     "votes": 2117,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Grok Imagine Image 2.0 (20260801)",
-     "org": "SpaceXAI",
-     "score": 1280,
-     "votes": 6379,
+     "model": "Reve 2.1",
+     "org": "Reve",
+     "score": 1294,
+     "votes": 1127,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "MAI-Image-2.5",
-     "org": "Microsoft AI",
-     "score": 1276,
-     "votes": 8592,
+     "model": "Grok Imagine Image 2.0 (20260801)",
+     "org": "SpaceXAI",
+     "score": 1280,
+     "votes": 7223,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Gemini Nano Banana 2.1",
-     "org": "Google",
-     "score": 1274,
-     "votes": 7728,
+     "model": "MAI-Image-2.5",
+     "org": "Microsoft AI",
+     "score": 1276,
+     "votes": 8585,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Seedream 5.0 Pro",
-     "org": "Bytedance",
-     "score": 1258,
-     "votes": 16689,
+     "model": "Gemini Nano Banana 2.1",
+     "org": "Google",
+     "score": 1273,
+     "votes": 9075,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Reve 2.0",
-     "org": "Reve",
+     "model": "Seedream 5.0 Pro",
+     "org": "Bytedance",
      "score": 1258,
-     "votes": 2060,
+     "votes": 17462,
      "license": "Proprietary"
     }
    ]
@@ -4781,126 +4781,126 @@
    "url": "https://arena.ai/leaderboard/image/text-to-image/portraits",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-29",
+   "data_date": "2026-12-08",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-Image-2.5 Sunburst",
      "org": "OpenAI",
-     "score": 1464,
-     "votes": 14009,
+     "score": 1468,
+     "votes": 15765,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "GPT-Image-2.5 Flare",
      "org": "OpenAI",
-     "score": 1440,
-     "votes": 13606,
+     "score": 1443,
+     "votes": 15321,
      "license": "Proprietary"
     },
     {
      "rank": 3,
      "model": "GPT-Image-2.6 Sunburst (Medium)",
      "org": "OpenAI",
-     "score": 1438,
-     "votes": 3071,
+     "score": 1435,
+     "votes": 4109,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "GPT-Image-2.6 Flare (Medium)",
+     "model": "GPT-Image-2 (Medium)",
      "org": "OpenAI",
-     "score": 1427,
-     "votes": 2948,
+     "score": 1426,
+     "votes": 22448,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "GPT-Image-2 (Medium)",
+     "model": "GPT-Image-2.6 Flare (Medium)",
      "org": "OpenAI",
-     "score": 1426,
-     "votes": 21653,
+     "score": 1424,
+     "votes": 3918,
      "license": "Proprietary"
     },
     {
      "rank": 6,
      "model": "MAI-Image-2.7",
      "org": "Microsoft AI",
-     "score": 1396,
-     "votes": 1173,
+     "score": 1374,
+     "votes": 672,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "MAI-Image-2.6",
-     "org": "Microsoft AI",
-     "score": 1344,
-     "votes": 7644,
+     "model": "Gemini Nano Banana 3",
+     "org": "Google",
+     "score": 1356,
+     "votes": 492,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Grok Imagine Image 2.0",
-     "org": "SpaceXAI",
-     "score": 1333,
-     "votes": 1966,
+     "model": "MAI-Image-2.6",
+     "org": "Microsoft AI",
+     "score": 1345,
+     "votes": 7609,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Seedream 5.5",
-     "org": "Bytedance",
-     "score": 1328,
-     "votes": 1846,
+     "model": "Grok Imagine Image 2.0",
+     "org": "SpaceXAI",
+     "score": 1333,
+     "votes": 1950,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Grok Imagine Image 2.0 (20260801)",
-     "org": "SpaceXAI",
-     "score": 1321,
-     "votes": 8676,
+     "model": "Seedream 5.5",
+     "org": "Bytedance",
+     "score": 1325,
+     "votes": 2929,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Reve 2.1",
-     "org": "Reve",
-     "score": 1319,
-     "votes": 1562,
+     "model": "Grok Imagine Image 2.0 (20260801)",
+     "org": "SpaceXAI",
+     "score": 1322,
+     "votes": 9683,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Gemini Nano Banana 2.1",
-     "org": "Google",
-     "score": 1293,
-     "votes": 11659,
+     "model": "Reve 2.1",
+     "org": "Reve",
+     "score": 1319,
+     "votes": 1563,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Seedream 5.0 Pro",
-     "org": "Bytedance",
-     "score": 1287,
-     "votes": 23900,
+     "model": "Gemini Nano Banana 2.1",
+     "org": "Google",
+     "score": 1295,
+     "votes": 13789,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Muse Image",
-     "org": "Meta",
-     "score": 1287,
-     "votes": 12560,
+     "model": "Seedream 5.0 Pro",
+     "org": "Bytedance",
+     "score": 1288,
+     "votes": 24922,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Reve 2.0",
-     "org": "Reve",
-     "score": 1282,
-     "votes": 3111,
+     "model": "Muse Image",
+     "org": "Meta",
+     "score": 1285,
+     "votes": 13213,
      "license": "Proprietary"
     }
    ]
@@ -4910,78 +4910,78 @@
    "url": "https://arena.ai/leaderboard/image/text-to-image/text-rendering",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-29",
+   "data_date": "2026-12-08",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-Image-2.5 Sunburst",
      "org": "OpenAI",
-     "score": 1465,
-     "votes": 26231,
+     "score": 1466,
+     "votes": 29408,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "GPT-Image-2.6 Sunburst (Medium)",
      "org": "OpenAI",
-     "score": 1442,
-     "votes": 5765,
+     "score": 1446,
+     "votes": 7608,
      "license": "Proprietary"
     },
     {
      "rank": 3,
      "model": "GPT-Image-2.5 Flare",
      "org": "OpenAI",
-     "score": 1428,
-     "votes": 25702,
+     "score": 1431,
+     "votes": 28908,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "GPT-Image-2 (Medium)",
      "org": "OpenAI",
-     "score": 1425,
-     "votes": 41643,
+     "score": 1424,
+     "votes": 43207,
      "license": "Proprietary"
     },
     {
      "rank": 5,
      "model": "MAI-Image-2.7",
      "org": "Microsoft AI",
-     "score": 1422,
-     "votes": 3011,
+     "score": 1413,
+     "votes": 1723,
      "license": "Proprietary"
     },
     {
      "rank": 6,
      "model": "GPT-Image-2.6 Flare (Medium)",
      "org": "OpenAI",
-     "score": 1407,
-     "votes": 5733,
+     "score": 1404,
+     "votes": 7691,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "MAI-Image-2.6",
-     "org": "Microsoft AI",
-     "score": 1364,
-     "votes": 13366,
+     "model": "Gemini Nano Banana 3",
+     "org": "Google",
+     "score": 1379,
+     "votes": 685,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Grok Imagine Image 2.0",
-     "org": "SpaceXAI",
-     "score": 1345,
-     "votes": 2560,
+     "model": "MAI-Image-2.6",
+     "org": "Microsoft AI",
+     "score": 1364,
+     "votes": 13364,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Gemini Nano Banana 2.1",
-     "org": "Google",
-     "score": 1342,
-     "votes": 16121,
+     "model": "Grok Imagine Image 2.0",
+     "org": "SpaceXAI",
+     "score": 1345,
+     "votes": 2559,
      "license": "Proprietary"
     },
     {
@@ -4989,39 +4989,39 @@
      "model": "Reve 2.1",
      "org": "Reve",
      "score": 1340,
-     "votes": 2620,
+     "votes": 2621,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Grok Imagine Image 2.0 (20260801)",
-     "org": "SpaceXAI",
-     "score": 1327,
-     "votes": 14661,
+     "model": "Gemini Nano Banana 2.1",
+     "org": "Google",
+     "score": 1338,
+     "votes": 19224,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Seedream 5.5",
-     "org": "Bytedance",
-     "score": 1305,
-     "votes": 2989,
+     "model": "Grok Imagine Image 2.0 (20260801)",
+     "org": "SpaceXAI",
+     "score": 1325,
+     "votes": 16709,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Reve 2.0",
-     "org": "Reve",
-     "score": 1299,
-     "votes": 5327,
+     "model": "Seedream 5.5",
+     "org": "Bytedance",
+     "score": 1311,
+     "votes": 4950,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
-     "org": "Google",
-     "score": 1290,
-     "votes": 29193,
+     "model": "Reve 2.0",
+     "org": "Reve",
+     "score": 1299,
+     "votes": 5326,
      "license": "Proprietary"
     },
     {
@@ -5029,7 +5029,7 @@
      "model": "Muse Image",
      "org": "Meta",
      "score": 1290,
-     "votes": 21220,
+     "votes": 22653,
      "license": "Proprietary"
     }
    ]
@@ -5039,110 +5039,110 @@
    "url": "https://arena.ai/leaderboard/image/image-edit/single-image",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-29",
+   "data_date": "2026-12-08",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-Image-2.5 Sunburst",
      "org": "OpenAI",
-     "score": 1519,
-     "votes": 172922,
+     "score": 1518,
+     "votes": 193821,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "GPT-Image-2.5 Flare",
      "org": "OpenAI",
-     "score": 1484,
-     "votes": 170007,
+     "score": 1485,
+     "votes": 190947,
      "license": "Proprietary"
     },
     {
      "rank": 3,
      "model": "GPT-Image-2.6 Sunburst (Medium)",
      "org": "OpenAI",
-     "score": 1480,
-     "votes": 51545,
+     "score": 1481,
+     "votes": 72344,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "MAI-Image-2.7",
-     "org": "Microsoft AI",
-     "score": 1472,
-     "votes": 18196,
+     "model": "Gemini Nano Banana 3",
+     "org": "Google",
+     "score": 1480,
+     "votes": 3471,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "GPT-Image-2 (Medium)",
-     "org": "OpenAI",
-     "score": 1461,
-     "votes": 398324,
+     "model": "MAI-Image-2.7",
+     "org": "Microsoft AI",
+     "score": 1474,
+     "votes": 29775,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "GPT-Image-2.6 Flare (Medium)",
+     "model": "GPT-Image-2 (Medium)",
      "org": "OpenAI",
-     "score": 1458,
-     "votes": 51000,
+     "score": 1461,
+     "votes": 415723,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Grok Imagine Image 2.0",
-     "org": "SpaceXAI",
-     "score": 1438,
-     "votes": 33806,
+     "model": "GPT-Image-2.6 Flare (Medium)",
+     "org": "OpenAI",
+     "score": 1458,
+     "votes": 71728,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "MAI-Image-2.6",
-     "org": "Microsoft AI",
-     "score": 1427,
-     "votes": 82523,
+     "model": "Grok Imagine Image 2.0",
+     "org": "SpaceXAI",
+     "score": 1438,
+     "votes": 33785,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Grok Imagine Image 2.0 (20260801)",
-     "org": "SpaceXAI",
-     "score": 1419,
-     "votes": 178851,
+     "model": "MAI-Image-2.6",
+     "org": "Microsoft AI",
+     "score": 1427,
+     "votes": 82527,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Gemini Nano Banana 2.1",
-     "org": "Google",
-     "score": 1417,
-     "votes": 215621,
+     "model": "Grok Imagine Image 2.0 (20260801)",
+     "org": "SpaceXAI",
+     "score": 1419,
+     "votes": 200899,
      "license": "Proprietary"
     },
     {
      "rank": 11,
      "model": "Seedream 5.5",
      "org": "Bytedance",
-     "score": 1415,
-     "votes": 25390,
+     "score": 1417,
+     "votes": 47930,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Krea 3 Ultra",
-     "org": "Krea",
-     "score": 1411,
-     "votes": 2620,
+     "model": "Gemini Nano Banana 2.1",
+     "org": "Google",
+     "score": 1416,
+     "votes": 259019,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Muse Image",
-     "org": "Meta",
-     "score": 1400,
-     "votes": 234116,
+     "model": "Krea 3 Ultra",
+     "org": "Krea",
+     "score": 1410,
+     "votes": 2620,
      "license": "Proprietary"
     },
     {
@@ -5150,15 +5150,15 @@
      "model": "MAI-Image-2.5",
      "org": "Microsoft AI",
      "score": 1400,
-     "votes": 183267,
+     "votes": 183138,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Seedream 5.0 Pro",
-     "org": "Bytedance",
-     "score": 1392,
-     "votes": 391837,
+     "model": "Muse Image",
+     "org": "Meta",
+     "score": 1400,
+     "votes": 249022,
      "license": "Proprietary"
     }
    ]
@@ -6071,127 +6071,127 @@
    "url": "https://arena.ai/leaderboard/image/image-edit/multi-image",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-29",
+   "data_date": "2026-12-08",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-Image-2.5 Sunburst",
      "org": "OpenAI",
      "score": 1527,
-     "votes": 85945,
+     "votes": 95753,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "GPT-Image-2.6 Sunburst (Medium)",
-     "org": "OpenAI",
-     "score": 1488,
-     "votes": 18676,
+     "model": "Gemini Nano Banana 3",
+     "org": "Google",
+     "score": 1498,
+     "votes": 3145,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "GPT-Image-2.5 Flare",
+     "model": "GPT-Image-2.6 Sunburst (Medium)",
      "org": "OpenAI",
-     "score": 1475,
-     "votes": 84965,
+     "score": 1491,
+     "votes": 28621,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "GPT-Image-2 (Medium)",
+     "model": "GPT-Image-2.5 Flare",
      "org": "OpenAI",
-     "score": 1455,
-     "votes": 179729,
+     "score": 1473,
+     "votes": 94610,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "MAI-Image-2.7",
-     "org": "Microsoft AI",
-     "score": 1451,
-     "votes": 8262,
+     "model": "GPT-Image-2 (Medium)",
+     "org": "OpenAI",
+     "score": 1456,
+     "votes": 188019,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "GPT-Image-2.6 Flare (Medium)",
-     "org": "OpenAI",
-     "score": 1441,
-     "votes": 30445,
+     "model": "MAI-Image-2.7",
+     "org": "Microsoft AI",
+     "score": 1452,
+     "votes": 11809,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Krea 3 Ultra",
-     "org": "Krea",
-     "score": 1431,
-     "votes": 11424,
+     "model": "GPT-Image-2.6 Flare (Medium)",
+     "org": "OpenAI",
+     "score": 1443,
+     "votes": 40207,
      "license": "Proprietary"
     },
     {
      "rank": 8,
      "model": "Seedream 5.5",
      "org": "Bytedance",
-     "score": 1430,
-     "votes": 17794,
+     "score": 1432,
+     "votes": 28389,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Gemini Nano Banana 2.1",
-     "org": "Google",
-     "score": 1417,
-     "votes": 104525,
+     "model": "Krea 3 Ultra",
+     "org": "Krea",
+     "score": 1430,
+     "votes": 11380,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Seedream 5.0 Pro",
-     "org": "Bytedance",
-     "score": 1412,
-     "votes": 134489,
+     "model": "Gemini Nano Banana 2.1",
+     "org": "Google",
+     "score": 1416,
+     "votes": 124334,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Muse Image",
-     "org": "Meta",
-     "score": 1399,
-     "votes": 139957,
+     "model": "Seedream 5.0 Pro",
+     "org": "Bytedance",
+     "score": 1412,
+     "votes": 144505,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
-     "org": "Google",
-     "score": 1372,
-     "votes": 165396,
+     "model": "Muse Image",
+     "org": "Meta",
+     "score": 1399,
+     "votes": 146960,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Gemini 3 Pro Image Preview (nano-banana-pro)",
+     "model": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
      "org": "Google",
-     "score": 1366,
-     "votes": 293470,
+     "score": 1371,
+     "votes": 177788,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "MiniMax H3-Image",
-     "org": "MiniMax",
-     "score": 1365,
-     "votes": 6224,
-     "license": "minimax-h3-image-community-license-agreement"
+     "model": "Gemini 3 Pro Image Preview (nano-banana-pro)",
+     "org": "Google",
+     "score": 1366,
+     "votes": 293467,
+     "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Gemini 3 Pro Image (nano-banana-pro, 2K)",
-     "org": "Google",
-     "score": 1364,
-     "votes": 278211,
-     "license": "Proprietary"
+     "model": "MiniMax H3-Image",
+     "org": "MiniMax",
+     "score": 1365,
+     "votes": 6187,
+     "license": "minimax-h3-image-community-license-agreement"
     }
    ]
   },
