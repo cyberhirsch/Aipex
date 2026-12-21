@@ -94,5 +94,11 @@
   "license": "Apache-2.0",
   "vram_gb": 4.9,
   "vram_note": "estimate: FP16 + 15% of 2.15B params (model card safetensors). CohereLabs/cohere-transcribe-2.0"
+ },
+ "AISpeech/aispeech-ASR-pro-1212-hf": {
+  "open": true,
+  "license": "Apache-2.0 / CC-BY-4.0 / MIT / NSCLv1 (non-commercial parts)",
+  "vram_gb": null,
+  "vram_note": "Ensemble of 8 models, 20.39B params total per the Open ASR board; no VRAM figure on the model card. AISpeech/aispeech-ASR-pro-1212-hf"
  }
 }
