@@ -1,29 +1,29 @@
 {
  "source": "Arena (arena.ai)",
  "url": "https://arena.ai/leaderboard",
- "retrieved": "2026-12-21",
+ "retrieved": "2026-12-30",
  "categories": [
   {
    "category": "Text: Overall",
    "url": "https://arena.ai/leaderboard/chat/text",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "OpenAI",
-     "score": 1550,
-     "votes": 4143,
+     "score": 1551,
+     "votes": 5463,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1527,
-     "votes": 12069,
+     "score": 1531,
+     "votes": 15338,
      "license": "Proprietary"
     },
     {
@@ -31,47 +31,47 @@
      "model": "Gemini 4 Argon (High)",
      "org": "Google",
      "score": 1523,
-     "votes": 44564,
+     "votes": 44206,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "Gemini 4 Neon (xHigh)",
      "org": "Google",
-     "score": 1514,
-     "votes": 13829,
+     "score": 1519,
+     "votes": 17384,
      "license": "Proprietary"
     },
     {
      "rank": 5,
      "model": "Muse Wonder (Max)",
      "org": "Meta",
-     "score": 1513,
-     "votes": 24740,
+     "score": 1514,
+     "votes": 28292,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Claude Fable 5.2 (Max)",
+     "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
-     "score": 1507,
-     "votes": 10305,
+     "score": 1504,
+     "votes": 44883,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Claude Fable 5 (High)",
+     "model": "Claude Fable 5.2 (Max)",
      "org": "Anthropic",
      "score": 1504,
-     "votes": 45001,
+     "votes": 11701,
      "license": "Proprietary"
     },
     {
      "rank": 8,
      "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
-     "score": 1504,
-     "votes": 24236,
+     "score": 1503,
+     "votes": 25712,
      "license": "Proprietary"
     },
     {
@@ -79,7 +79,7 @@
      "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
      "score": 1503,
-     "votes": 83742,
+     "votes": 83575,
      "license": "Proprietary"
     },
     {
@@ -87,39 +87,39 @@
      "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
      "score": 1501,
-     "votes": 63760,
+     "votes": 63665,
      "license": "Proprietary"
     },
     {
      "rank": 11,
      "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
-     "score": 1501,
-     "votes": 27156,
+     "score": 1500,
+     "votes": 28335,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Muse Spark 1.3 (Max)",
-     "org": "Meta",
-     "score": 1497,
-     "votes": 38714,
+     "model": "Gemini 4 Hydrogen (xHigh)",
+     "org": "Google",
+     "score": 1498,
+     "votes": 16636,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Claude Opus 4.6",
-     "org": "Anthropic",
-     "score": 1496,
-     "votes": 88547,
+     "model": "Gemini 3.8 Flash (High)",
+     "org": "Google",
+     "score": 1498,
+     "votes": 137150,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Gemini 3.8 Flash (High)",
-     "org": "Google",
-     "score": 1496,
-     "votes": 108650,
+     "model": "Muse Spark 1.3 (Max)",
+     "org": "Meta",
+     "score": 1498,
+     "votes": 42087,
      "license": "Proprietary"
     },
     {
@@ -127,7 +127,7 @@
      "model": "Gemini Helium (xHigh)",
      "org": "Google",
      "score": 1496,
-     "votes": 5582,
+     "votes": 5494,
      "license": "Proprietary"
     }
    ]
@@ -137,46 +137,46 @@
    "url": "https://arena.ai/leaderboard/chat/text/expert",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
-     "model": "GPT-6.3 Astra (Max)",
-     "org": "OpenAI",
-     "score": 1571,
-     "votes": 272,
+     "model": "Gemini 4 Carbon (High)",
+     "org": "Google",
+     "score": 1568,
+     "votes": 1062,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Gemini 4 Carbon (High)",
-     "org": "Google",
-     "score": 1559,
-     "votes": 878,
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1564,
+     "votes": 347,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Claude Opus 5.5 (High)",
-     "org": "Anthropic",
-     "score": 1553,
-     "votes": 2133,
+     "model": "Gemini 4 Argon (High)",
+     "org": "Google",
+     "score": 1552,
+     "votes": 3830,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Gemini 4 Neon (xHigh)",
-     "org": "Google",
+     "model": "Claude Opus 5.5 (High)",
+     "org": "Anthropic",
      "score": 1552,
-     "votes": 1065,
+     "votes": 2206,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Gemini 4 Argon (High)",
+     "model": "Gemini 4 Neon (xHigh)",
      "org": "Google",
-     "score": 1550,
-     "votes": 3873,
+     "score": 1551,
+     "votes": 1316,
      "license": "Proprietary"
     },
     {
@@ -184,7 +184,7 @@
      "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
      "score": 1550,
-     "votes": 4844,
+     "votes": 4816,
      "license": "Proprietary"
     },
     {
@@ -192,23 +192,23 @@
      "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
      "score": 1544,
-     "votes": 7519,
+     "votes": 7490,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Claude Opus 5 (High)",
-     "org": "Anthropic",
-     "score": 1537,
-     "votes": 7787,
+     "model": "Gemini 4 Hydrogen (xHigh)",
+     "org": "Google",
+     "score": 1538,
+     "votes": 1209,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Gemini 4 Hydrogen (xHigh)",
-     "org": "Google",
-     "score": 1536,
-     "votes": 990,
+     "model": "Claude Opus 5 (High)",
+     "org": "Anthropic",
+     "score": 1537,
+     "votes": 7761,
      "license": "Proprietary"
     },
     {
@@ -216,23 +216,23 @@
      "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
      "score": 1534,
-     "votes": 6684,
+     "votes": 6663,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Claude Opus 4.6",
+     "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
      "score": 1534,
-     "votes": 8963,
+     "votes": 2145,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Gemini Helium (xHigh)",
-     "org": "Google",
+     "model": "Claude Opus 4.6",
+     "org": "Anthropic",
      "score": 1533,
-     "votes": 352,
+     "votes": 8943,
      "license": "Proprietary"
     },
     {
@@ -240,23 +240,23 @@
      "model": "Claude Opus 4.7",
      "org": "Anthropic",
      "score": 1533,
-     "votes": 6852,
+     "votes": 6826,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Claude Fable 5.1 (Max)",
-     "org": "Anthropic",
+     "model": "GPT-5.6 Sol (xHigh)",
+     "org": "OpenAI",
      "score": 1532,
-     "votes": 2099,
+     "votes": 4668,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "GPT-5.6 Sol (xHigh)",
-     "org": "OpenAI",
-     "score": 1532,
-     "votes": 4705,
+     "model": "Muse Wonder (Max)",
+     "org": "Meta",
+     "score": 1531,
+     "votes": 2390,
      "license": "Proprietary"
     }
    ]
@@ -266,38 +266,38 @@
    "url": "https://arena.ai/leaderboard/chat/text/industry-software-and-it-services",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "OpenAI",
-     "score": 1586,
-     "votes": 1189,
+     "score": 1587,
+     "votes": 1626,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Muse Wonder (Max)",
-     "org": "Meta",
-     "score": 1549,
-     "votes": 8500,
+     "model": "Gemini 4 Carbon (High)",
+     "org": "Google",
+     "score": 1550,
+     "votes": 4877,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Gemini 4 Argon (High)",
-     "org": "Google",
-     "score": 1547,
-     "votes": 14722,
+     "model": "Muse Wonder (Max)",
+     "org": "Meta",
+     "score": 1549,
+     "votes": 9583,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Gemini 4 Carbon (High)",
+     "model": "Gemini 4 Argon (High)",
      "org": "Google",
-     "score": 1544,
-     "votes": 3937,
+     "score": 1547,
+     "votes": 14616,
      "license": "Proprietary"
     },
     {
@@ -305,15 +305,15 @@
      "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
      "score": 1540,
-     "votes": 25648,
+     "votes": 25589,
      "license": "Proprietary"
     },
     {
      "rank": 6,
      "model": "Gemini 4 Neon (xHigh)",
      "org": "Google",
-     "score": 1538,
-     "votes": 4535,
+     "score": 1540,
+     "votes": 5653,
      "license": "Proprietary"
     },
     {
@@ -321,7 +321,7 @@
      "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
      "score": 1538,
-     "votes": 16611,
+     "votes": 16563,
      "license": "Proprietary"
     },
     {
@@ -329,7 +329,7 @@
      "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
      "score": 1537,
-     "votes": 31663,
+     "votes": 31609,
      "license": "Proprietary"
     },
     {
@@ -337,56 +337,56 @@
      "model": "Claude Opus 4.6",
      "org": "Anthropic",
      "score": 1534,
-     "votes": 34352,
+     "votes": 34271,
      "license": "Proprietary"
     },
     {
      "rank": 10,
      "model": "Muse Spark 1.2 (xHigh)",
      "org": "Meta",
-     "score": 1532,
-     "votes": 8613,
+     "score": 1531,
+     "votes": 9099,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Claude Opus 5.5 (High)",
+     "model": "Claude Opus 4.7",
      "org": "Anthropic",
-     "score": 1532,
-     "votes": 7944,
+     "score": 1531,
+     "votes": 25902,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Claude Opus 4.7",
+     "model": "Claude Opus 5.6 (Medium)",
      "org": "Anthropic",
      "score": 1531,
-     "votes": 25975,
+     "votes": 1331,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Kimi K3.1 Pro (Max)",
-     "org": "Moonshot",
-     "score": 1529,
-     "votes": 4674,
-     "license": "Kimi K3.1 Pro License"
+     "model": "Claude Opus 5.5 (High)",
+     "org": "Anthropic",
+     "score": 1531,
+     "votes": 8362,
+     "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "GPT-6 Astra (Max)",
+     "model": "GPT-6.1 Sol (Max)",
      "org": "OpenAI",
      "score": 1529,
-     "votes": 9188,
+     "votes": 7359,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "GPT-6.1 Sol (Max)",
-     "org": "OpenAI",
-     "score": 1529,
-     "votes": 7209,
-     "license": "Proprietary"
+     "model": "Kimi K3.1 Pro (Max)",
+     "org": "Moonshot",
+     "score": 1528,
+     "votes": 5532,
+     "license": "Kimi K3.1 Pro License"
     }
    ]
   },
@@ -395,126 +395,126 @@
    "url": "https://arena.ai/leaderboard/chat/text/industry-writing-and-literature-and-language",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1540,
-     "votes": 3395,
+     "score": 1543,
+     "votes": 4207,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Gemini 4 Argon (High)",
-     "org": "Google",
-     "score": 1526,
-     "votes": 13153,
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1536,
+     "votes": 1229,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "GPT-6.3 Astra (Max)",
-     "org": "OpenAI",
-     "score": 1522,
-     "votes": 976,
+     "model": "Gemini 4 Argon (High)",
+     "org": "Google",
+     "score": 1526,
+     "votes": 13024,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "Gemini 4 Neon (xHigh)",
      "org": "Google",
-     "score": 1519,
-     "votes": 3841,
+     "score": 1523,
+     "votes": 4706,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Claude Opus 5.5 (High)",
+     "model": "Claude Fable 5.2 (Max)",
      "org": "Anthropic",
-     "score": 1517,
-     "votes": 7315,
+     "score": 1518,
+     "votes": 3377,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Claude Fable 5.2 (Max)",
+     "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
-     "score": 1515,
-     "votes": 3006,
+     "score": 1516,
+     "votes": 7671,
      "license": "Proprietary"
     },
     {
      "rank": 7,
      "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
-     "score": 1510,
-     "votes": 12686,
+     "score": 1509,
+     "votes": 12628,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Gemini 4 Hydrogen (xHigh)",
+     "model": "Gemini Helium (xHigh)",
      "org": "Google",
-     "score": 1500,
-     "votes": 3654,
+     "score": 1504,
+     "votes": 1394,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Claude Opus 4.6 (High)",
-     "org": "Anthropic",
-     "score": 1499,
-     "votes": 21767,
+     "model": "Gemini 4 Hydrogen (xHigh)",
+     "org": "Google",
+     "score": 1500,
+     "votes": 4555,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Claude Opus 4.7 (High)",
+     "model": "Claude Sonnet 5.6 (Medium)",
      "org": "Anthropic",
-     "score": 1498,
-     "votes": 16184,
+     "score": 1500,
+     "votes": 1182,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Claude Fable 5.1 (Max)",
+     "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
-     "score": 1498,
-     "votes": 7876,
+     "score": 1500,
+     "votes": 21724,
      "license": "Proprietary"
     },
     {
      "rank": 12,
      "model": "Muse Wonder (Max)",
      "org": "Meta",
-     "score": 1497,
-     "votes": 7252,
+     "score": 1498,
+     "votes": 8141,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Gemini Helium (xHigh)",
-     "org": "Google",
-     "score": 1496,
-     "votes": 1394,
+     "model": "Claude Opus 5.6 (Medium)",
+     "org": "Anthropic",
+     "score": 1498,
+     "votes": 1194,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Gemini 3.8 Flash (High)",
-     "org": "Google",
-     "score": 1493,
-     "votes": 31112,
+     "model": "Claude Opus 4.7 (High)",
+     "org": "Anthropic",
+     "score": 1498,
+     "votes": 16173,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Gemini 3.7 Flash (High)",
-     "org": "Google",
-     "score": 1491,
-     "votes": 9264,
+     "model": "Claude Fable 5.1 (Max)",
+     "org": "Anthropic",
+     "score": 1497,
+     "votes": 8180,
      "license": "Proprietary"
     }
    ]
@@ -524,14 +524,14 @@
    "url": "https://arena.ai/leaderboard/chat/text/industry-life-and-physical-and-social-science",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "OpenAI",
-     "score": 1561,
-     "votes": 316,
+     "score": 1566,
+     "votes": 397,
      "license": "Proprietary"
     },
     {
@@ -539,7 +539,7 @@
      "model": "Gemini 4 Argon (High)",
      "org": "Google",
      "score": 1541,
-     "votes": 6309,
+     "votes": 6269,
      "license": "Proprietary"
     },
     {
@@ -547,15 +547,15 @@
      "model": "Claude Fable 5.2 (Max)",
      "org": "Anthropic",
      "score": 1540,
-     "votes": 1493,
+     "votes": 1562,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1536,
-     "votes": 1570,
+     "score": 1538,
+     "votes": 1760,
      "license": "Proprietary"
     },
     {
@@ -563,7 +563,7 @@
      "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
      "score": 1527,
-     "votes": 13837,
+     "votes": 13798,
      "license": "Proprietary"
     },
     {
@@ -571,80 +571,80 @@
      "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
      "score": 1527,
-     "votes": 4233,
+     "votes": 4272,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Muse Wonder (Max)",
-     "org": "Meta",
-     "score": 1526,
-     "votes": 3630,
+     "model": "Claude Opus 5.6 (Medium)",
+     "org": "Anthropic",
+     "score": 1525,
+     "votes": 244,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Claude Opus 4.7 (High)",
+     "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
      "score": 1525,
-     "votes": 10762,
+     "votes": 7189,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Claude Fable 5 (High)",
-     "org": "Anthropic",
-     "score": 1524,
-     "votes": 7213,
+     "model": "Muse Wonder (Max)",
+     "org": "Meta",
+     "score": 1525,
+     "votes": 3822,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Gemini 4 Neon (xHigh)",
-     "org": "Google",
-     "score": 1524,
-     "votes": 1737,
+     "model": "Claude Opus 4.7 (High)",
+     "org": "Anthropic",
+     "score": 1525,
+     "votes": 10753,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Claude Opus 5.5 (High)",
-     "org": "Anthropic",
-     "score": 1521,
-     "votes": 3688,
+     "model": "Gemini 4 Neon (xHigh)",
+     "org": "Google",
+     "score": 1524,
+     "votes": 1927,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Claude Opus 4.6",
+     "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
-     "score": 1518,
-     "votes": 14661,
+     "score": 1519,
+     "votes": 3732,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Qwen3.8-Max",
-     "org": "Alibaba",
-     "score": 1517,
-     "votes": 7004,
+     "model": "Claude Opus 4.6",
+     "org": "Anthropic",
+     "score": 1518,
+     "votes": 14627,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Gemini Helium (xHigh)",
-     "org": "Google",
-     "score": 1516,
-     "votes": 441,
-     "license": "Proprietary"
+     "model": "Kimi K3 (Max)",
+     "org": "Moonshot",
+     "score": 1517,
+     "votes": 7779,
+     "license": "Kimi K3 license"
     },
     {
      "rank": 15,
-     "model": "Kimi K3 (Max)",
-     "org": "Moonshot",
-     "score": 1516,
-     "votes": 7650,
-     "license": "Kimi K3 license"
+     "model": "Qwen3.8-Max",
+     "org": "Alibaba",
+     "score": 1517,
+     "votes": 7153,
+     "license": "Proprietary"
     }
    ]
   },
@@ -653,22 +653,22 @@
    "url": "https://arena.ai/leaderboard/chat/text/industry-entertainment-and-sports-and-media",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "OpenAI",
-     "score": 1538,
-     "votes": 880,
+     "score": 1541,
+     "votes": 1232,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1521,
-     "votes": 3050,
+     "score": 1524,
+     "votes": 3903,
      "license": "Proprietary"
     },
     {
@@ -676,103 +676,103 @@
      "model": "Gemini 4 Argon (High)",
      "org": "Google",
      "score": 1512,
-     "votes": 11569,
+     "votes": 11435,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "Gemini 4 Neon (xHigh)",
      "org": "Google",
-     "score": 1495,
-     "votes": 3365,
+     "score": 1499,
+     "votes": 4302,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Claude Fable 5 (High)",
+     "model": "Claude Opus 5.6 (Medium)",
      "org": "Anthropic",
      "score": 1495,
-     "votes": 11720,
+     "votes": 1219,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Claude Opus 5.5 (High)",
+     "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
-     "score": 1492,
-     "votes": 6388,
+     "score": 1495,
+     "votes": 11668,
      "license": "Proprietary"
     },
     {
      "rank": 7,
      "model": "Claude Fable 5.2 (Max)",
      "org": "Anthropic",
-     "score": 1490,
-     "votes": 2501,
+     "score": 1494,
+     "votes": 2870,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Claude Opus 4.6 (High)",
-     "org": "Anthropic",
-     "score": 1490,
-     "votes": 18917,
+     "model": "Gemini Helium (xHigh)",
+     "org": "Google",
+     "score": 1491,
+     "votes": 1262,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Gemini Helium (xHigh)",
-     "org": "Google",
-     "score": 1489,
-     "votes": 1269,
+     "model": "Claude Opus 4.6 (High)",
+     "org": "Anthropic",
+     "score": 1490,
+     "votes": 18849,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Gemini 4 Hydrogen (xHigh)",
-     "org": "Google",
-     "score": 1482,
-     "votes": 3244,
+     "model": "Claude Opus 5.5 (High)",
+     "org": "Anthropic",
+     "score": 1490,
+     "votes": 6745,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Muse Wonder (Max)",
-     "org": "Meta",
-     "score": 1482,
-     "votes": 6336,
+     "model": "Gemini 4 Hydrogen (xHigh)",
+     "org": "Google",
+     "score": 1484,
+     "votes": 4288,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Claude Opus 4.7 (High)",
-     "org": "Anthropic",
-     "score": 1481,
-     "votes": 14703,
+     "model": "Muse Wonder (Max)",
+     "org": "Meta",
+     "score": 1483,
+     "votes": 7257,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Claude Fable 5.1 (Max)",
+     "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
-     "score": 1480,
-     "votes": 6825,
+     "score": 1482,
+     "votes": 14671,
      "license": "Proprietary"
     },
     {
      "rank": 14,
      "model": "Gemini 3.8 Flash (High)",
      "org": "Google",
-     "score": 1479,
-     "votes": 28166,
+     "score": 1480,
+     "votes": 35918,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Claude Opus 4.6",
+     "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
-     "score": 1476,
-     "votes": 19776,
+     "score": 1480,
+     "votes": 7132,
      "license": "Proprietary"
     }
    ]
@@ -782,22 +782,22 @@
    "url": "https://arena.ai/leaderboard/chat/text/industry-business-and-management-and-financial-operations",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "OpenAI",
-     "score": 1550,
-     "votes": 424,
+     "score": 1536,
+     "votes": 584,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1521,
-     "votes": 1754,
+     "score": 1523,
+     "votes": 2077,
      "license": "Proprietary"
     },
     {
@@ -805,23 +805,23 @@
      "model": "Gemini 4 Argon (High)",
      "org": "Google",
      "score": 1513,
-     "votes": 6922,
+     "votes": 6882,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Claude Opus 4.7 (High)",
-     "org": "Anthropic",
-     "score": 1508,
-     "votes": 12807,
+     "model": "Muse Wonder (Max)",
+     "org": "Meta",
+     "score": 1509,
+     "votes": 4232,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Muse Wonder (Max)",
-     "org": "Meta",
+     "model": "Claude Opus 4.7 (High)",
+     "org": "Anthropic",
      "score": 1508,
-     "votes": 3897,
+     "votes": 12798,
      "license": "Proprietary"
     },
     {
@@ -829,79 +829,79 @@
      "model": "Muse Spark 1.3 (Max)",
      "org": "Meta",
      "score": 1502,
-     "votes": 6575,
+     "votes": 6915,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Muse Spark 1.2 (xHigh)",
-     "org": "Meta",
-     "score": 1502,
-     "votes": 4093,
+     "model": "Claude Fable 5 (High)",
+     "org": "Anthropic",
+     "score": 1501,
+     "votes": 8852,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Claude Fable 5 (High)",
-     "org": "Anthropic",
+     "model": "Muse Spark 1.2 (xHigh)",
+     "org": "Meta",
      "score": 1501,
-     "votes": 8872,
+     "votes": 4253,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Claude Opus 4.6 (High)",
+     "model": "Claude Opus 4.6",
      "org": "Anthropic",
      "score": 1500,
-     "votes": 16363,
+     "votes": 17408,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Claude Opus 4.6",
+     "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
-     "score": 1500,
-     "votes": 17433,
+     "score": 1499,
+     "votes": 16338,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Kimi K3.1 Pro (Max)",
-     "org": "Moonshot",
-     "score": 1499,
-     "votes": 1965,
-     "license": "Kimi K3.1 Pro License"
+     "model": "Gemini 4 Neon (xHigh)",
+     "org": "Google",
+     "score": 1498,
+     "votes": 2368,
+     "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Claude Opus 5.5 (High)",
+     "model": "Claude Opus 4.7",
      "org": "Anthropic",
      "score": 1495,
-     "votes": 4023,
+     "votes": 12945,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Claude Opus 4.7",
+     "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
      "score": 1494,
-     "votes": 12970,
+     "votes": 4156,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Gemini 4 Neon (xHigh)",
-     "org": "Google",
+     "model": "Kimi K3.1 Pro (Max)",
+     "org": "Moonshot",
      "score": 1493,
-     "votes": 2023,
-     "license": "Proprietary"
+     "votes": 2230,
+     "license": "Kimi K3.1 Pro License"
     },
     {
      "rank": 15,
      "model": "Muse Spark 1.1",
      "org": "Meta",
      "score": 1491,
-     "votes": 8594,
+     "votes": 8576,
      "license": "Proprietary"
     }
    ]
@@ -911,127 +911,127 @@
    "url": "https://arena.ai/leaderboard/chat/text/industry-mathematical",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
-     "model": "Gemini 4 Neon (xHigh)",
-     "org": "Google",
-     "score": 1548,
-     "votes": 626,
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1559,
+     "votes": 191,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Gemini 4 Argon (High)",
+     "model": "Gemini 4 Neon (xHigh)",
      "org": "Google",
-     "score": 1546,
-     "votes": 2410,
+     "score": 1553,
+     "votes": 727,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Claude Fable 5.1 (Max)",
-     "org": "Anthropic",
-     "score": 1535,
-     "votes": 1419,
+     "model": "Gemini 4 Argon (High)",
+     "org": "Google",
+     "score": 1547,
+     "votes": 2412,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Claude Opus 5 (High)",
-     "org": "Anthropic",
-     "score": 1531,
-     "votes": 4021,
+     "model": "Gemini 4 Hydrogen (xHigh)",
+     "org": "Google",
+     "score": 1536,
+     "votes": 739,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Gemini 4 Hydrogen (xHigh)",
-     "org": "Google",
-     "score": 1530,
-     "votes": 641,
+     "model": "Claude Fable 5.1 (Max)",
+     "org": "Anthropic",
+     "score": 1534,
+     "votes": 1433,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Gemini 4 Carbon (High)",
-     "org": "Google",
-     "score": 1529,
-     "votes": 562,
+     "model": "Claude Opus 5 (High)",
+     "org": "Anthropic",
+     "score": 1531,
+     "votes": 4013,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Claude Opus 5.5 (High)",
-     "org": "Anthropic",
-     "score": 1528,
-     "votes": 1324,
+     "model": "Gemini 4 Carbon (High)",
+     "org": "Google",
+     "score": 1531,
+     "votes": 643,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Claude Opus 4.6 (High)",
+     "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
-     "score": 1524,
-     "votes": 4287,
+     "score": 1528,
+     "votes": 1361,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Claude Fable 5.2 (Max)",
+     "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
-     "score": 1522,
-     "votes": 493,
+     "score": 1525,
+     "votes": 4271,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Muse Wonder (Max)",
-     "org": "Meta",
+     "model": "Claude Fable 5 (High)",
+     "org": "Anthropic",
      "score": 1520,
-     "votes": 1289,
+     "votes": 2517,
      "license": "Proprietary"
     },
     {
      "rank": 11,
      "model": "Claude Opus 5 (Max)",
      "org": "Anthropic",
-     "score": 1520,
-     "votes": 1946,
+     "score": 1519,
+     "votes": 1929,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Claude Fable 5 (High)",
-     "org": "Anthropic",
-     "score": 1520,
-     "votes": 2524,
+     "model": "Muse Wonder (Max)",
+     "org": "Meta",
+     "score": 1519,
+     "votes": 1374,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "GPT-6.1 Sol (Max)",
-     "org": "OpenAI",
-     "score": 1515,
-     "votes": 1118,
+     "model": "Claude Fable 5.2 (Max)",
+     "org": "Anthropic",
+     "score": 1518,
+     "votes": 530,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Claude Opus 4.7 (High)",
-     "org": "Anthropic",
-     "score": 1514,
-     "votes": 3538,
+     "model": "GPT-6.1 Sol (Max)",
+     "org": "OpenAI",
+     "score": 1517,
+     "votes": 1128,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Kimi K3 (Max)",
-     "org": "Moonshot",
-     "score": 1512,
-     "votes": 2627,
-     "license": "Kimi K3 license"
+     "model": "Claude Opus 4.7 (High)",
+     "org": "Anthropic",
+     "score": 1513,
+     "votes": 3528,
+     "license": "Proprietary"
     }
    ]
   },
@@ -1040,22 +1040,22 @@
    "url": "https://arena.ai/leaderboard/chat/text/industry-legal-and-government",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "OpenAI",
-     "score": 1557,
-     "votes": 185,
+     "score": 1542,
+     "votes": 246,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1540,
-     "votes": 827,
+     "score": 1541,
+     "votes": 971,
      "license": "Proprietary"
     },
     {
@@ -1063,23 +1063,23 @@
      "model": "Gemini 4 Argon (High)",
      "org": "Google",
      "score": 1534,
-     "votes": 3339,
+     "votes": 3330,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Muse Wonder (Max)",
-     "org": "Meta",
-     "score": 1529,
-     "votes": 1811,
+     "model": "Claude Sonnet 5.6 (Medium)",
+     "org": "Anthropic",
+     "score": 1531,
+     "votes": 217,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Claude Fable 5.2 (Max)",
-     "org": "Anthropic",
-     "score": 1512,
-     "votes": 771,
+     "model": "Muse Wonder (Max)",
+     "org": "Meta",
+     "score": 1526,
+     "votes": 1938,
      "license": "Proprietary"
     },
     {
@@ -1087,23 +1087,23 @@
      "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
      "score": 1512,
-     "votes": 1843,
+     "votes": 1897,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Muse Spark 1.2 (xHigh)",
-     "org": "Meta",
+     "model": "Claude Opus 4.7 (High)",
+     "org": "Anthropic",
      "score": 1512,
-     "votes": 1839,
+     "votes": 5144,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Claude Opus 4.7 (High)",
-     "org": "Anthropic",
-     "score": 1512,
-     "votes": 5145,
+     "model": "Muse Spark 1.2 (xHigh)",
+     "org": "Meta",
+     "score": 1511,
+     "votes": 1888,
      "license": "Proprietary"
     },
     {
@@ -1111,47 +1111,47 @@
      "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
      "score": 1511,
-     "votes": 3731,
+     "votes": 3718,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Gemini 4 Hydrogen (xHigh)",
-     "org": "Google",
+     "model": "Claude Opus 4.6 (High)",
+     "org": "Anthropic",
      "score": 1510,
-     "votes": 902,
+     "votes": 6788,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Claude Opus 4.6 (High)",
+     "model": "Claude Opus 4.6",
      "org": "Anthropic",
-     "score": 1510,
-     "votes": 6815,
+     "score": 1508,
+     "votes": 7032,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Gemini 4 Neon (xHigh)",
-     "org": "Google",
-     "score": 1508,
-     "votes": 962,
+     "model": "Claude Fable 5.2 (Max)",
+     "org": "Anthropic",
+     "score": 1507,
+     "votes": 832,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Claude Opus 4.6",
-     "org": "Anthropic",
-     "score": 1508,
-     "votes": 7050,
+     "model": "Gemini 4 Neon (xHigh)",
+     "org": "Google",
+     "score": 1507,
+     "votes": 1116,
      "license": "Proprietary"
     },
     {
      "rank": 14,
      "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
-     "score": 1503,
-     "votes": 2113,
+     "score": 1504,
+     "votes": 2155,
      "license": "Proprietary"
     },
     {
@@ -1159,7 +1159,7 @@
      "model": "GPT-6.1 Sol (Max)",
      "org": "OpenAI",
      "score": 1503,
-     "votes": 1630,
+     "votes": 1635,
      "license": "Proprietary"
     }
    ]
@@ -1169,54 +1169,54 @@
    "url": "https://arena.ai/leaderboard/chat/text/industry-medicine-and-healthcare",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "Gemini 4 Argon (High)",
      "org": "Google",
-     "score": 1538,
-     "votes": 2827,
+     "score": 1539,
+     "votes": 2806,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1533,
-     "votes": 747,
+     "score": 1536,
+     "votes": 848,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Claude Fable 5.1 (Max)",
-     "org": "Anthropic",
-     "score": 1526,
-     "votes": 1959,
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1530,
+     "votes": 244,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Claude Opus 5.5 (High)",
+     "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
-     "score": 1524,
-     "votes": 1581,
+     "score": 1526,
+     "votes": 2005,
      "license": "Proprietary"
     },
     {
      "rank": 5,
      "model": "Muse Wonder (Max)",
      "org": "Meta",
-     "score": 1522,
-     "votes": 1569,
+     "score": 1523,
+     "votes": 1670,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "GPT-6.3 Astra (Max)",
-     "org": "OpenAI",
-     "score": 1520,
-     "votes": 189,
+     "model": "Claude Opus 5.5 (High)",
+     "org": "Anthropic",
+     "score": 1521,
+     "votes": 1629,
      "license": "Proprietary"
     },
     {
@@ -1224,7 +1224,7 @@
      "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
      "score": 1516,
-     "votes": 4820,
+     "votes": 4810,
      "license": "Proprietary"
     },
     {
@@ -1232,64 +1232,64 @@
      "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
      "score": 1516,
-     "votes": 6258,
+     "votes": 6236,
      "license": "Proprietary"
     },
     {
      "rank": 9,
      "model": "Qwen3.8-Max",
      "org": "Alibaba",
-     "score": 1515,
-     "votes": 3082,
+     "score": 1514,
+     "votes": 3200,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Gemini 4 Neon (xHigh)",
-     "org": "Google",
-     "score": 1515,
-     "votes": 819,
+     "model": "Claude Opus 4.7",
+     "org": "Anthropic",
+     "score": 1512,
+     "votes": 4866,
      "license": "Proprietary"
     },
     {
      "rank": 11,
      "model": "Claude Opus 5 (Max)",
      "org": "Anthropic",
-     "score": 1512,
-     "votes": 2656,
+     "score": 1511,
+     "votes": 2647,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Muse Spark 1.2 (xHigh)",
-     "org": "Meta",
-     "score": 1512,
-     "votes": 1559,
+     "model": "Claude Opus 4.6",
+     "org": "Anthropic",
+     "score": 1511,
+     "votes": 6533,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Claude Opus 4.7",
-     "org": "Anthropic",
-     "score": 1511,
-     "votes": 4871,
+     "model": "Muse Spark 1.2 (xHigh)",
+     "org": "Meta",
+     "score": 1510,
+     "votes": 1598,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Claude Opus 4.6",
-     "org": "Anthropic",
-     "score": 1511,
-     "votes": 6540,
+     "model": "Gemini 3 Pro",
+     "org": "Google",
+     "score": 1510,
+     "votes": 2634,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Gemini 3 Pro",
-     "org": "Google",
+     "model": "Kimi K3 (Max)",
+     "org": "Moonshot",
      "score": 1510,
-     "votes": 2635,
-     "license": "Proprietary"
+     "votes": 3456,
+     "license": "Kimi K3 license"
     }
    ]
   },
@@ -1298,54 +1298,54 @@
    "url": "https://arena.ai/leaderboard/chat/text/math",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "OpenAI",
-     "score": 1590,
-     "votes": 217,
+     "score": 1579,
+     "votes": 272,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Gemini 4 Argon (High)",
-     "org": "Google",
-     "score": 1532,
-     "votes": 2342,
+     "model": "Claude Sonnet 5.6 (Medium)",
+     "org": "Anthropic",
+     "score": 1539,
+     "votes": 154,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Claude Fable 5.1 (Max)",
-     "org": "Anthropic",
-     "score": 1527,
-     "votes": 1327,
+     "model": "Gemini 4 Argon (High)",
+     "org": "Google",
+     "score": 1533,
+     "votes": 2341,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Gemini 4 Carbon (High)",
+     "model": "Gemini 4 Neon (xHigh)",
      "org": "Google",
-     "score": 1526,
-     "votes": 548,
+     "score": 1529,
+     "votes": 691,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Gemini 4 Neon (xHigh)",
+     "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1524,
-     "votes": 592,
+     "score": 1527,
+     "votes": 654,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Claude Opus 5 (High)",
+     "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
-     "score": 1521,
-     "votes": 3469,
+     "score": 1526,
+     "votes": 1358,
      "license": "Proprietary"
     },
     {
@@ -1353,23 +1353,23 @@
      "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
      "score": 1521,
-     "votes": 2217,
+     "votes": 2213,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Claude Fable 5.2 (Max)",
+     "model": "Claude Opus 5 (High)",
      "org": "Anthropic",
-     "score": 1518,
-     "votes": 541,
+     "score": 1521,
+     "votes": 3464,
      "license": "Proprietary"
     },
     {
      "rank": 9,
      "model": "Gemini 4 Hydrogen (xHigh)",
      "org": "Google",
-     "score": 1516,
-     "votes": 642,
+     "score": 1519,
+     "votes": 757,
      "license": "Proprietary"
     },
     {
@@ -1377,7 +1377,7 @@
      "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
      "score": 1516,
-     "votes": 4295,
+     "votes": 4281,
      "license": "Proprietary"
     },
     {
@@ -1385,7 +1385,7 @@
      "model": "Gemini 3.8 Flash (High)",
      "org": "Google",
      "score": 1514,
-     "votes": 5525,
+     "votes": 6372,
      "license": "Proprietary"
     },
     {
@@ -1393,31 +1393,31 @@
      "model": "Claude Opus 5 (Max)",
      "org": "Anthropic",
      "score": 1513,
-     "votes": 1685,
+     "votes": 1676,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Claude Opus 5.5 (High)",
+     "model": "Claude Fable 5.2 (Max)",
      "org": "Anthropic",
-     "score": 1509,
-     "votes": 1239,
+     "score": 1512,
+     "votes": 605,
      "license": "Proprietary"
     },
     {
      "rank": 14,
      "model": "Muse Wonder (Max)",
      "org": "Meta",
-     "score": 1508,
-     "votes": 1266,
+     "score": 1509,
+     "votes": 1380,
      "license": "Proprietary"
     },
     {
      "rank": 15,
      "model": "GLM-5.3-Flash",
      "org": "Z.ai",
-     "score": 1508,
-     "votes": 3530,
+     "score": 1509,
+     "votes": 3888,
      "license": "MIT"
     }
    ]
@@ -1427,46 +1427,46 @@
    "url": "https://arena.ai/leaderboard/chat/text/instruction-following",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1534,
-     "votes": 4167,
+     "score": 1539,
+     "votes": 5251,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "GPT-6.3 Astra (Max)",
      "org": "OpenAI",
-     "score": 1529,
-     "votes": 1300,
+     "score": 1534,
+     "votes": 1686,
      "license": "Proprietary"
     },
     {
      "rank": 3,
      "model": "Gemini 4 Argon (High)",
      "org": "Google",
-     "score": 1529,
-     "votes": 16245,
+     "score": 1530,
+     "votes": 16103,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "Gemini 4 Neon (xHigh)",
      "org": "Google",
-     "score": 1514,
-     "votes": 4930,
+     "score": 1521,
+     "votes": 6205,
      "license": "Proprietary"
     },
     {
      "rank": 5,
      "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
-     "score": 1512,
-     "votes": 8525,
+     "score": 1511,
+     "votes": 9029,
      "license": "Proprietary"
     },
     {
@@ -1474,7 +1474,7 @@
      "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
      "score": 1511,
-     "votes": 26950,
+     "votes": 26922,
      "license": "Proprietary"
     },
     {
@@ -1482,71 +1482,71 @@
      "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
      "score": 1509,
-     "votes": 15868,
+     "votes": 15852,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Claude Opus 4.7 (High)",
+     "model": "Claude Opus 5.6 (Medium)",
      "org": "Anthropic",
-     "score": 1503,
-     "votes": 22222,
+     "score": 1504,
+     "votes": 1677,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Claude Fable 5.2 (Max)",
+     "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
-     "score": 1501,
-     "votes": 3257,
+     "score": 1502,
+     "votes": 22207,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Claude Fable 5.1 (Max)",
+     "model": "Claude Fable 5.2 (Max)",
      "org": "Anthropic",
-     "score": 1500,
-     "votes": 8371,
+     "score": 1499,
+     "votes": 3689,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Claude Opus 4.6",
-     "org": "Anthropic",
-     "score": 1498,
-     "votes": 29590,
+     "model": "Muse Wonder (Max)",
+     "org": "Meta",
+     "score": 1499,
+     "votes": 10096,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Muse Wonder (Max)",
-     "org": "Meta",
+     "model": "Claude Opus 4.6",
+     "org": "Anthropic",
      "score": 1498,
-     "votes": 8837,
+     "votes": 29552,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Claude Opus 5 (High)",
+     "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
-     "score": 1497,
-     "votes": 25669,
+     "score": 1498,
+     "votes": 8750,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Gemini 4 Hydrogen (xHigh)",
-     "org": "Google",
+     "model": "Claude Opus 5 (High)",
+     "org": "Anthropic",
      "score": 1496,
-     "votes": 4766,
+     "votes": 25587,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Claude Opus 5 (Max)",
+     "model": "Claude Sonnet 5.6 (Medium)",
      "org": "Anthropic",
-     "score": 1493,
-     "votes": 12240,
+     "score": 1496,
+     "votes": 1733,
      "license": "Proprietary"
     }
    ]
@@ -1556,46 +1556,46 @@
    "url": "https://arena.ai/leaderboard/chat/text/multi-turn",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "OpenAI",
      "score": 1573,
-     "votes": 578,
+     "votes": 801,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Gemini 4 Argon (High)",
+     "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1543,
-     "votes": 6507,
+     "score": 1545,
+     "votes": 2228,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Gemini 4 Carbon (High)",
+     "model": "Gemini 4 Argon (High)",
      "org": "Google",
-     "score": 1542,
-     "votes": 1727,
+     "score": 1543,
+     "votes": 6497,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "Muse Wonder (Max)",
      "org": "Meta",
-     "score": 1524,
-     "votes": 3705,
+     "score": 1525,
+     "votes": 4272,
      "license": "Proprietary"
     },
     {
      "rank": 5,
      "model": "Gemini 4 Neon (xHigh)",
      "org": "Google",
-     "score": 1523,
-     "votes": 2141,
+     "score": 1520,
+     "votes": 2708,
      "license": "Proprietary"
     },
     {
@@ -1603,23 +1603,23 @@
      "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
      "score": 1517,
-     "votes": 7373,
+     "votes": 7354,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Claude Opus 4.7 (High)",
+     "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
      "score": 1516,
-     "votes": 11238,
+     "votes": 14270,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Claude Opus 4.6 (High)",
+     "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
-     "score": 1516,
-     "votes": 14275,
+     "score": 1515,
+     "votes": 11232,
      "license": "Proprietary"
     },
     {
@@ -1627,7 +1627,7 @@
      "model": "Claude Opus 4.7",
      "org": "Anthropic",
      "score": 1514,
-     "votes": 11533,
+     "votes": 11514,
      "license": "Proprietary"
     },
     {
@@ -1635,39 +1635,39 @@
      "model": "Gemini Helium (xHigh)",
      "org": "Google",
      "score": 1513,
-     "votes": 755,
+     "votes": 808,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Muse Spark 1.2 (xHigh)",
-     "org": "Meta",
+     "model": "Claude Opus 4.6",
+     "org": "Anthropic",
      "score": 1509,
-     "votes": 3827,
+     "votes": 15503,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Claude Opus 4.6",
-     "org": "Anthropic",
-     "score": 1509,
-     "votes": 15511,
+     "model": "Muse Spark 1.2 (xHigh)",
+     "org": "Meta",
+     "score": 1508,
+     "votes": 4157,
      "license": "Proprietary"
     },
     {
      "rank": 13,
      "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
-     "score": 1507,
-     "votes": 3486,
+     "score": 1505,
+     "votes": 3753,
      "license": "Proprietary"
     },
     {
      "rank": 14,
      "model": "Gemini 3.8 Flash (High)",
      "org": "Google",
-     "score": 1506,
-     "votes": 16490,
+     "score": 1504,
+     "votes": 21099,
      "license": "Proprietary"
     },
     {
@@ -1675,7 +1675,7 @@
      "model": "Kimi K3 (Max)",
      "org": "Moonshot",
      "score": 1501,
-     "votes": 7969,
+     "votes": 8485,
      "license": "Kimi K3 license"
     }
    ]
@@ -1685,22 +1685,22 @@
    "url": "https://arena.ai/leaderboard/chat/text/creative-writing",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
-     "model": "Gemini 4 Carbon (High)",
-     "org": "Google",
-     "score": 1545,
-     "votes": 2831,
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1547,
+     "votes": 1157,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "GPT-6.3 Astra (Max)",
-     "org": "OpenAI",
-     "score": 1534,
-     "votes": 874,
+     "model": "Gemini 4 Carbon (High)",
+     "org": "Google",
+     "score": 1547,
+     "votes": 3719,
      "license": "Proprietary"
     },
     {
@@ -1708,103 +1708,103 @@
      "model": "Gemini 4 Argon (High)",
      "org": "Google",
      "score": 1526,
-     "votes": 10569,
+     "votes": 10488,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "Claude Fable 5.2 (Max)",
      "org": "Anthropic",
-     "score": 1523,
-     "votes": 2313,
+     "score": 1524,
+     "votes": 2732,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Claude Opus 5.5 (High)",
-     "org": "Anthropic",
-     "score": 1515,
-     "votes": 5761,
+     "model": "Gemini 4 Neon (xHigh)",
+     "org": "Google",
+     "score": 1518,
+     "votes": 4009,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Gemini 4 Neon (xHigh)",
-     "org": "Google",
+     "model": "Claude Opus 5.5 (High)",
+     "org": "Anthropic",
      "score": 1513,
-     "votes": 3054,
+     "votes": 6182,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Claude Fable 5 (High)",
+     "model": "Claude Opus 5.6 (Medium)",
      "org": "Anthropic",
-     "score": 1502,
-     "votes": 9706,
+     "score": 1505,
+     "votes": 1254,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Gemini 4 Hydrogen (xHigh)",
+     "model": "Gemini Helium (xHigh)",
      "org": "Google",
-     "score": 1500,
-     "votes": 2967,
+     "score": 1504,
+     "votes": 1274,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Claude Opus 4.6 (High)",
+     "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
-     "score": 1498,
-     "votes": 15463,
+     "score": 1502,
+     "votes": 9674,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Gemini Helium (xHigh)",
+     "model": "Gemini 4 Hydrogen (xHigh)",
      "org": "Google",
-     "score": 1497,
-     "votes": 1284,
+     "score": 1501,
+     "votes": 3962,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Claude Fable 5.1 (Max)",
+     "model": "Claude Sonnet 5.6 (Medium)",
      "org": "Anthropic",
-     "score": 1492,
-     "votes": 6229,
+     "score": 1499,
+     "votes": 1293,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Gemini 3.8 Flash (High)",
-     "org": "Google",
-     "score": 1491,
-     "votes": 25086,
+     "model": "Claude Opus 4.6 (High)",
+     "org": "Anthropic",
+     "score": 1498,
+     "votes": 15406,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Claude Opus 4.7 (High)",
-     "org": "Anthropic",
-     "score": 1489,
-     "votes": 11475,
+     "model": "Gemini 3.8 Flash (High)",
+     "org": "Google",
+     "score": 1493,
+     "votes": 32554,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Gemini 3.7 Flash (High)",
-     "org": "Google",
-     "score": 1487,
-     "votes": 7324,
+     "model": "Claude Fable 5.1 (Max)",
+     "org": "Anthropic",
+     "score": 1491,
+     "votes": 6595,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Muse Wonder (Max)",
-     "org": "Meta",
-     "score": 1485,
-     "votes": 5682,
+     "model": "Claude Opus 4.7 (High)",
+     "org": "Anthropic",
+     "score": 1490,
+     "votes": 11461,
      "license": "Proprietary"
     }
    ]
@@ -1814,46 +1814,46 @@
    "url": "https://arena.ai/leaderboard/chat/text/coding",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "OpenAI",
-     "score": 1575,
-     "votes": 574,
+     "score": 1584,
+     "votes": 830,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Gemini 4 Argon (High)",
+     "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1557,
-     "votes": 9454,
+     "score": 1559,
+     "votes": 2977,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Gemini 4 Carbon (High)",
+     "model": "Gemini 4 Argon (High)",
      "org": "Google",
-     "score": 1555,
-     "votes": 2408,
+     "score": 1558,
+     "votes": 9376,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "Gemini 4 Neon (xHigh)",
      "org": "Google",
-     "score": 1553,
-     "votes": 2865,
+     "score": 1552,
+     "votes": 3526,
      "license": "Proprietary"
     },
     {
      "rank": 5,
      "model": "Muse Wonder (Max)",
      "org": "Meta",
-     "score": 1551,
-     "votes": 5512,
+     "score": 1552,
+     "votes": 6177,
      "license": "Proprietary"
     },
     {
@@ -1861,7 +1861,7 @@
      "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
      "score": 1551,
-     "votes": 18208,
+     "votes": 18168,
      "license": "Proprietary"
     },
     {
@@ -1869,7 +1869,7 @@
      "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
      "score": 1551,
-     "votes": 11537,
+     "votes": 11505,
      "license": "Proprietary"
     },
     {
@@ -1877,63 +1877,63 @@
      "model": "GPT-6 Astra (Max)",
      "org": "OpenAI",
      "score": 1550,
-     "votes": 5687,
+     "votes": 5790,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Gemini Helium (xHigh)",
-     "org": "Google",
-     "score": 1549,
-     "votes": 825,
+     "model": "Claude Opus 4.6 (High)",
+     "org": "Anthropic",
+     "score": 1547,
+     "votes": 21533,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Claude Opus 4.6 (High)",
+     "model": "Claude Opus 4.7",
      "org": "Anthropic",
-     "score": 1548,
-     "votes": 21555,
+     "score": 1547,
+     "votes": 18373,
      "license": "Proprietary"
     },
     {
      "rank": 11,
      "model": "Claude Opus 4.6",
      "org": "Anthropic",
-     "score": 1547,
-     "votes": 24351,
+     "score": 1546,
+     "votes": 24292,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Claude Opus 4.7",
-     "org": "Anthropic",
+     "model": "GPT-6.1 Sol (Max)",
+     "org": "OpenAI",
      "score": 1546,
-     "votes": 18431,
+     "votes": 4411,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "GPT-6.1 Sol (Max)",
-     "org": "OpenAI",
+     "model": "Gemini Helium (xHigh)",
+     "org": "Google",
      "score": 1545,
-     "votes": 4338,
+     "votes": 858,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Claude Opus 5.5 (High)",
-     "org": "Anthropic",
-     "score": 1543,
-     "votes": 5065,
-     "license": "Proprietary"
+     "model": "Kimi K3.1 Pro (Max)",
+     "org": "Moonshot",
+     "score": 1542,
+     "votes": 3352,
+     "license": "Kimi K3.1 Pro License"
     },
     {
      "rank": 15,
      "model": "Muse Spark 1.2 (xHigh)",
      "org": "Meta",
-     "score": 1542,
-     "votes": 5699,
+     "score": 1541,
+     "votes": 6004,
      "license": "Proprietary"
     }
    ]
@@ -1943,46 +1943,46 @@
    "url": "https://arena.ai/leaderboard/chat/text/hard-prompts",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "OpenAI",
-     "score": 1568,
-     "votes": 2429,
+     "score": 1571,
+     "votes": 3259,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1552,
-     "votes": 7463,
+     "score": 1556,
+     "votes": 9484,
      "license": "Proprietary"
     },
     {
      "rank": 3,
      "model": "Gemini 4 Argon (High)",
      "org": "Google",
-     "score": 1548,
-     "votes": 28215,
+     "score": 1549,
+     "votes": 28005,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "Gemini 4 Neon (xHigh)",
      "org": "Google",
-     "score": 1540,
-     "votes": 8662,
+     "score": 1543,
+     "votes": 10941,
      "license": "Proprietary"
     },
     {
      "rank": 5,
      "model": "Muse Wonder (Max)",
      "org": "Meta",
-     "score": 1532,
-     "votes": 15639,
+     "score": 1534,
+     "votes": 17846,
      "license": "Proprietary"
     },
     {
@@ -1990,7 +1990,7 @@
      "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
      "score": 1530,
-     "votes": 53175,
+     "votes": 53092,
      "license": "Proprietary"
     },
     {
@@ -1998,7 +1998,7 @@
      "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
      "score": 1529,
-     "votes": 29210,
+     "votes": 29146,
      "license": "Proprietary"
     },
     {
@@ -2006,7 +2006,7 @@
      "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
      "score": 1526,
-     "votes": 15157,
+     "votes": 16082,
      "license": "Proprietary"
     },
     {
@@ -2014,7 +2014,7 @@
      "model": "Claude Opus 4.6",
      "org": "Anthropic",
      "score": 1526,
-     "votes": 57367,
+     "votes": 57283,
      "license": "Proprietary"
     },
     {
@@ -2022,48 +2022,48 @@
      "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
      "score": 1525,
-     "votes": 42696,
+     "votes": 42638,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Claude Fable 5.2 (Max)",
+     "model": "Claude Opus 5.6 (Medium)",
      "org": "Anthropic",
      "score": 1522,
-     "votes": 6117,
+     "votes": 2884,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Claude Fable 5.1 (Max)",
+     "model": "Claude Fable 5.2 (Max)",
      "org": "Anthropic",
      "score": 1520,
-     "votes": 15792,
+     "votes": 6906,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Claude Opus 4.7",
-     "org": "Anthropic",
+     "model": "Gemini 3.8 Flash (High)",
+     "org": "Google",
      "score": 1519,
-     "votes": 43420,
+     "votes": 87588,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Gemini 3.8 Flash (High)",
-     "org": "Google",
-     "score": 1517,
-     "votes": 69455,
+     "model": "Claude Opus 4.7",
+     "org": "Anthropic",
+     "score": 1519,
+     "votes": 43317,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Kimi K3 (Max)",
-     "org": "Moonshot",
-     "score": 1516,
-     "votes": 32791,
-     "license": "Kimi K3 license"
+     "model": "Claude Fable 5.1 (Max)",
+     "org": "Anthropic",
+     "score": 1519,
+     "votes": 16463,
+     "license": "Proprietary"
     }
    ]
   },
@@ -2072,30 +2072,30 @@
    "url": "https://arena.ai/leaderboard/chat/text/hard-prompts-english",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "OpenAI",
-     "score": 1573,
-     "votes": 822,
+     "score": 1571,
+     "votes": 1112,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1549,
-     "votes": 2598,
+     "score": 1556,
+     "votes": 3314,
      "license": "Proprietary"
     },
     {
      "rank": 3,
      "model": "Gemini 4 Argon (High)",
      "org": "Google",
-     "score": 1542,
-     "votes": 10330,
+     "score": 1543,
+     "votes": 10256,
      "license": "Proprietary"
     },
     {
@@ -2103,7 +2103,7 @@
      "model": "Muse Wonder (Max)",
      "org": "Meta",
      "score": 1539,
-     "votes": 5802,
+     "votes": 6586,
      "license": "Proprietary"
     },
     {
@@ -2111,39 +2111,39 @@
      "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
      "score": 1535,
-     "votes": 23729,
+     "votes": 23696,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Claude Fable 5 (High)",
-     "org": "Anthropic",
-     "score": 1532,
-     "votes": 12460,
+     "model": "Gemini 4 Neon (xHigh)",
+     "org": "Google",
+     "score": 1535,
+     "votes": 3854,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Claude Opus 4.6",
+     "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
-     "score": 1531,
-     "votes": 25949,
+     "score": 1533,
+     "votes": 12439,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Claude Opus 5.5 (High)",
+     "model": "Claude Opus 4.6",
      "org": "Anthropic",
-     "score": 1530,
-     "votes": 5527,
+     "score": 1531,
+     "votes": 25904,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Gemini 4 Neon (xHigh)",
-     "org": "Google",
+     "model": "Claude Opus 5.5 (High)",
+     "org": "Anthropic",
      "score": 1529,
-     "votes": 3042,
+     "votes": 5825,
      "license": "Proprietary"
     },
     {
@@ -2151,7 +2151,7 @@
      "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
      "score": 1528,
-     "votes": 20418,
+     "votes": 20383,
      "license": "Proprietary"
     },
     {
@@ -2159,39 +2159,39 @@
      "model": "Claude Opus 4.7",
      "org": "Anthropic",
      "score": 1521,
-     "votes": 20727,
+     "votes": 20674,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Claude Fable 5.2 (Max)",
+     "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
      "score": 1520,
-     "votes": 2066,
+     "votes": 6259,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Claude Fable 5.1 (Max)",
-     "org": "Anthropic",
-     "score": 1520,
-     "votes": 6020,
-     "license": "Proprietary"
+     "model": "Kimi K3.1 Pro (Max)",
+     "org": "Moonshot",
+     "score": 1518,
+     "votes": 3310,
+     "license": "Kimi K3.1 Pro License"
     },
     {
      "rank": 14,
-     "model": "Kimi K3.1 Pro (Max)",
-     "org": "Moonshot",
-     "score": 1519,
-     "votes": 2724,
-     "license": "Kimi K3.1 Pro License"
+     "model": "Gemini 3.8 Flash (High)",
+     "org": "Google",
+     "score": 1518,
+     "votes": 32105,
+     "license": "Proprietary"
     },
     {
      "rank": 15,
      "model": "Claude Opus 4.8 (High)",
      "org": "Anthropic",
-     "score": 1516,
-     "votes": 18423,
+     "score": 1517,
+     "votes": 18395,
      "license": "Proprietary"
     }
    ]
@@ -2201,38 +2201,38 @@
    "url": "https://arena.ai/leaderboard/chat/text/longer-query",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1550,
-     "votes": 5162,
+     "score": 1555,
+     "votes": 6590,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Gemini 4 Argon (High)",
-     "org": "Google",
-     "score": 1545,
-     "votes": 19771,
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1551,
+     "votes": 2302,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "GPT-6.3 Astra (Max)",
-     "org": "OpenAI",
-     "score": 1545,
-     "votes": 1790,
+     "model": "Gemini 4 Argon (High)",
+     "org": "Google",
+     "score": 1547,
+     "votes": 19549,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "Gemini 4 Neon (xHigh)",
      "org": "Google",
-     "score": 1530,
-     "votes": 6018,
+     "score": 1536,
+     "votes": 7590,
      "license": "Proprietary"
     },
     {
@@ -2240,87 +2240,87 @@
      "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
      "score": 1523,
-     "votes": 20699,
+     "votes": 20636,
      "license": "Proprietary"
     },
     {
      "rank": 6,
      "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
-     "score": 1522,
-     "votes": 35209,
+     "score": 1521,
+     "votes": 35134,
      "license": "Proprietary"
     },
     {
      "rank": 7,
      "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
-     "score": 1521,
-     "votes": 10577,
+     "score": 1520,
+     "votes": 11204,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Claude Fable 5.2 (Max)",
+     "model": "Claude Opus 4.6",
      "org": "Anthropic",
-     "score": 1517,
-     "votes": 4028,
+     "score": 1516,
+     "votes": 38075,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Claude Opus 4.6",
+     "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
-     "score": 1516,
-     "votes": 38161,
+     "score": 1515,
+     "votes": 29181,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Claude Opus 4.7 (High)",
-     "org": "Anthropic",
+     "model": "Gemini 4 Hydrogen (xHigh)",
+     "org": "Google",
      "score": 1515,
-     "votes": 29226,
+     "votes": 7343,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Gemini 4 Hydrogen (xHigh)",
-     "org": "Google",
+     "model": "Claude Fable 5.2 (Max)",
+     "org": "Anthropic",
      "score": 1515,
-     "votes": 5732,
+     "votes": 4572,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Muse Wonder (Max)",
-     "org": "Meta",
-     "score": 1512,
-     "votes": 11013,
+     "model": "Gemini 3.8 Flash (High)",
+     "org": "Google",
+     "score": 1514,
+     "votes": 61962,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Gemini 3.8 Flash (High)",
-     "org": "Google",
-     "score": 1511,
-     "votes": 49294,
+     "model": "Muse Wonder (Max)",
+     "org": "Meta",
+     "score": 1513,
+     "votes": 12556,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Claude Fable 5.1 (Max)",
+     "model": "Claude Sonnet 5.6 (Medium)",
      "org": "Anthropic",
-     "score": 1510,
-     "votes": 11174,
+     "score": 1512,
+     "votes": 2093,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Claude Opus 4.7",
-     "org": "Anthropic",
-     "score": 1508,
-     "votes": 29992,
+     "model": "Gemini Helium (xHigh)",
+     "org": "Google",
+     "score": 1509,
+     "votes": 2485,
      "license": "Proprietary"
     }
    ]
@@ -2330,70 +2330,70 @@
    "url": "https://arena.ai/leaderboard/chat/text/english",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "OpenAI",
-     "score": 1560,
-     "votes": 1410,
+     "score": 1559,
+     "votes": 1867,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1528,
-     "votes": 4087,
+     "score": 1533,
+     "votes": 5225,
      "license": "Proprietary"
     },
     {
      "rank": 3,
      "model": "Gemini 4 Argon (High)",
      "org": "Google",
-     "score": 1523,
-     "votes": 16067,
+     "score": 1524,
+     "votes": 15972,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "Muse Wonder (Max)",
      "org": "Meta",
-     "score": 1521,
-     "votes": 8967,
+     "score": 1519,
+     "votes": 10205,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Claude Opus 4.6 (High)",
-     "org": "Anthropic",
-     "score": 1513,
-     "votes": 36559,
+     "model": "Gemini 4 Neon (xHigh)",
+     "org": "Google",
+     "score": 1518,
+     "votes": 5952,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Claude Fable 5 (High)",
+     "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
      "score": 1513,
-     "votes": 19032,
+     "votes": 36506,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Gemini 4 Neon (xHigh)",
-     "org": "Google",
+     "model": "Claude Fable 5 (High)",
+     "org": "Anthropic",
      "score": 1513,
-     "votes": 4685,
+     "votes": 18995,
      "license": "Proprietary"
     },
     {
      "rank": 8,
      "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
-     "score": 1512,
-     "votes": 8635,
+     "score": 1511,
+     "votes": 9135,
      "license": "Proprietary"
     },
     {
@@ -2401,31 +2401,31 @@
      "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
      "score": 1510,
-     "votes": 29591,
+     "votes": 29543,
      "license": "Proprietary"
     },
     {
      "rank": 10,
      "model": "Claude Opus 4.6",
      "org": "Anthropic",
-     "score": 1507,
-     "votes": 39174,
+     "score": 1506,
+     "votes": 39103,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Claude Fable 5.2 (Max)",
-     "org": "Anthropic",
-     "score": 1506,
-     "votes": 3481,
+     "model": "Muse Spark 1.3 (Max)",
+     "org": "Meta",
+     "score": 1504,
+     "votes": 15537,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Muse Spark 1.3 (Max)",
-     "org": "Meta",
-     "score": 1504,
-     "votes": 14314,
+     "model": "Claude Fable 5.2 (Max)",
+     "org": "Anthropic",
+     "score": 1502,
+     "votes": 3965,
      "license": "Proprietary"
     },
     {
@@ -2433,23 +2433,23 @@
      "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
      "score": 1501,
-     "votes": 10236,
+     "votes": 10645,
      "license": "Proprietary"
     },
     {
      "rank": 14,
      "model": "Claude Opus 4.7",
      "org": "Anthropic",
-     "score": 1500,
-     "votes": 29925,
+     "score": 1501,
+     "votes": 29857,
      "license": "Proprietary"
     },
     {
      "rank": 15,
      "model": "Gemini 3.8 Flash (High)",
      "org": "Google",
-     "score": 1498,
-     "votes": 39892,
+     "score": 1500,
+     "votes": 49579,
      "license": "Proprietary"
     }
    ]
@@ -2459,22 +2459,22 @@
    "url": "https://arena.ai/leaderboard/chat/text/non-english",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "OpenAI",
-     "score": 1536,
-     "votes": 2733,
+     "score": 1538,
+     "votes": 3596,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1518,
-     "votes": 7980,
+     "score": 1521,
+     "votes": 10111,
      "license": "Proprietary"
     },
     {
@@ -2482,55 +2482,55 @@
      "model": "Gemini 4 Argon (High)",
      "org": "Google",
      "score": 1515,
-     "votes": 28492,
+     "votes": 28230,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "Gemini 4 Neon (xHigh)",
      "org": "Google",
-     "score": 1507,
-     "votes": 9140,
+     "score": 1509,
+     "votes": 11428,
      "license": "Proprietary"
     },
     {
      "rank": 5,
      "model": "Muse Wonder (Max)",
      "org": "Meta",
-     "score": 1500,
-     "votes": 15771,
+     "score": 1502,
+     "votes": 18085,
      "license": "Proprietary"
     },
     {
      "rank": 6,
      "model": "Claude Fable 5.2 (Max)",
      "org": "Anthropic",
-     "score": 1496,
-     "votes": 6823,
+     "score": 1495,
+     "votes": 7735,
      "license": "Proprietary"
     },
     {
      "rank": 7,
      "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
-     "score": 1494,
-     "votes": 15598,
+     "score": 1493,
+     "votes": 16573,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Claude Fable 5.1 (Max)",
+     "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
      "score": 1492,
-     "votes": 16918,
+     "votes": 25886,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Claude Fable 5 (High)",
+     "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
      "score": 1492,
-     "votes": 25967,
+     "votes": 17688,
      "license": "Proprietary"
     },
     {
@@ -2538,7 +2538,7 @@
      "model": "Gemini Helium (xHigh)",
      "org": "Google",
      "score": 1492,
-     "votes": 3642,
+     "votes": 3590,
      "license": "Proprietary"
     },
     {
@@ -2546,39 +2546,39 @@
      "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
      "score": 1490,
-     "votes": 34167,
+     "votes": 34120,
      "license": "Proprietary"
     },
     {
      "rank": 12,
      "model": "Muse Spark 1.2 (xHigh)",
      "org": "Meta",
-     "score": 1488,
-     "votes": 15512,
+     "score": 1489,
+     "votes": 16547,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Claude Opus 4.6 (High)",
-     "org": "Anthropic",
-     "score": 1488,
-     "votes": 47181,
+     "model": "Gemini 3.8 Flash (High)",
+     "org": "Google",
+     "score": 1489,
+     "votes": 87557,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Muse Spark 1.3 (Max)",
-     "org": "Meta",
-     "score": 1487,
-     "votes": 24396,
+     "model": "Claude Opus 4.6 (High)",
+     "org": "Anthropic",
+     "score": 1488,
+     "votes": 47067,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Gemini 3.8 Flash (High)",
-     "org": "Google",
-     "score": 1487,
-     "votes": 68743,
+     "model": "Muse Spark 1.3 (Max)",
+     "org": "Meta",
+     "score": 1488,
+     "votes": 26546,
      "license": "Proprietary"
     }
    ]
@@ -2588,38 +2588,38 @@
    "url": "https://arena.ai/leaderboard/chat/text/chinese",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
-     "model": "Gemini 4 Argon (High)",
+     "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1586,
-     "votes": 3581,
+     "score": 1590,
+     "votes": 1197,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Gemini 4 Carbon (High)",
+     "model": "Gemini 4 Argon (High)",
      "org": "Google",
-     "score": 1581,
-     "votes": 1011,
+     "score": 1588,
+     "votes": 3476,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "GPT-6.3 Astra (Max)",
-     "org": "OpenAI",
-     "score": 1578,
-     "votes": 312,
+     "model": "Gemini 4 Neon (xHigh)",
+     "org": "Google",
+     "score": 1574,
+     "votes": 1223,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Gemini 4 Hydrogen (xHigh)",
-     "org": "Google",
-     "score": 1575,
-     "votes": 909,
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1568,
+     "votes": 355,
      "license": "Proprietary"
     },
     {
@@ -2627,23 +2627,23 @@
      "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
      "score": 1568,
-     "votes": 2082,
+     "votes": 2093,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Gemini 4 Neon (xHigh)",
-     "org": "Google",
-     "score": 1565,
-     "votes": 1060,
+     "model": "Claude Opus 5.5 (High)",
+     "org": "Anthropic",
+     "score": 1567,
+     "votes": 2093,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Claude Opus 5.5 (High)",
-     "org": "Anthropic",
-     "score": 1564,
-     "votes": 2062,
+     "model": "Gemini 4 Hydrogen (xHigh)",
+     "org": "Google",
+     "score": 1565,
+     "votes": 1094,
      "license": "Proprietary"
     },
     {
@@ -2651,63 +2651,63 @@
      "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
      "score": 1556,
-     "votes": 3282,
+     "votes": 3239,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Claude Fable 5.2 (Max)",
-     "org": "Anthropic",
-     "score": 1554,
-     "votes": 792,
+     "model": "Gemini Helium (xHigh)",
+     "org": "Google",
+     "score": 1552,
+     "votes": 398,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Claude Opus 5 (High)",
-     "org": "Anthropic",
-     "score": 1549,
-     "votes": 5755,
+     "model": "Gemini 3.7 Flash (High)",
+     "org": "Google",
+     "score": 1550,
+     "votes": 2524,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Claude Opus 4.6 (High)",
-     "org": "Anthropic",
+     "model": "Gemini 3.8 Flash (High)",
+     "org": "Google",
      "score": 1549,
-     "votes": 5815,
+     "votes": 10076,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Gemini 3.7 Flash (High)",
-     "org": "Google",
-     "score": 1548,
-     "votes": 2562,
+     "model": "Claude Opus 4.6 (High)",
+     "org": "Anthropic",
+     "score": 1549,
+     "votes": 5773,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Gemini Helium (xHigh)",
-     "org": "Google",
-     "score": 1547,
-     "votes": 429,
+     "model": "Claude Opus 5 (High)",
+     "org": "Anthropic",
+     "score": 1549,
+     "votes": 5663,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Gemini 3.8 Flash (High)",
-     "org": "Google",
-     "score": 1547,
-     "votes": 8630,
+     "model": "Claude Sonnet 5.6 (Medium)",
+     "org": "Anthropic",
+     "score": 1548,
+     "votes": 324,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Claude Opus 5 (Max)",
-     "org": "Anthropic",
-     "score": 1546,
-     "votes": 2743,
+     "model": "Muse Wonder (Max)",
+     "org": "Meta",
+     "score": 1547,
+     "votes": 2108,
      "license": "Proprietary"
     }
    ]
@@ -2717,66 +2717,74 @@
    "url": "https://arena.ai/leaderboard/chat/text/french",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
-     "model": "Claude Fable 5.2 (Max)",
-     "org": "Anthropic",
-     "score": 1556,
-     "votes": 370,
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1555,
+     "votes": 192,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Gemini 4 Argon (High)",
-     "org": "Google",
-     "score": 1548,
-     "votes": 1616,
+     "model": "Claude Fable 5.2 (Max)",
+     "org": "Anthropic",
+     "score": 1550,
+     "votes": 406,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Gemini 4 Neon (xHigh)",
+     "model": "Gemini 4 Argon (High)",
      "org": "Google",
-     "score": 1534,
-     "votes": 441,
+     "score": 1547,
+     "votes": 1639,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Muse Wonder (Max)",
-     "org": "Meta",
-     "score": 1532,
-     "votes": 907,
+     "model": "Gemini 4 Carbon (High)",
+     "org": "Google",
+     "score": 1540,
+     "votes": 508,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Muse Spark 1.2 (xHigh)",
+     "model": "Muse Wonder (Max)",
      "org": "Meta",
-     "score": 1527,
-     "votes": 845,
+     "score": 1531,
+     "votes": 1020,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Claude Fable 5 (High)",
-     "org": "Anthropic",
-     "score": 1527,
-     "votes": 1566,
+     "model": "Gemini 4 Neon (xHigh)",
+     "org": "Google",
+     "score": 1531,
+     "votes": 527,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Gemini 4 Carbon (High)",
-     "org": "Google",
-     "score": 1525,
-     "votes": 425,
+     "model": "Muse Spark 1.2 (xHigh)",
+     "org": "Meta",
+     "score": 1528,
+     "votes": 884,
      "license": "Proprietary"
     },
     {
      "rank": 8,
+     "model": "Claude Fable 5 (High)",
+     "org": "Anthropic",
+     "score": 1527,
+     "votes": 1565,
+     "license": "Proprietary"
+    },
+    {
+     "rank": 9,
      "model": "Muse Spark",
      "org": "Meta",
      "score": 1519,
@@ -2784,59 +2792,51 @@
      "license": "Proprietary"
     },
     {
-     "rank": 9,
-     "model": "Claude Opus 4.7 (High)",
-     "org": "Anthropic",
-     "score": 1517,
-     "votes": 2233,
-     "license": "Proprietary"
-    },
-    {
      "rank": 10,
-     "model": "Claude Opus 5.5 (High)",
-     "org": "Anthropic",
-     "score": 1515,
-     "votes": 866,
+     "model": "Muse Ember 1.0 (Max)",
+     "org": "Meta",
+     "score": 1518,
+     "votes": 548,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Muse Spark 1.1",
-     "org": "Meta",
-     "score": 1514,
-     "votes": 1559,
+     "model": "Claude Opus 4.7 (High)",
+     "org": "Anthropic",
+     "score": 1517,
+     "votes": 2231,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "GLM-5.3 (Max)",
-     "org": "Z.ai",
-     "score": 1513,
-     "votes": 1480,
-     "license": "MIT"
+     "model": "Muse Spark 1.3 (Max)",
+     "org": "Meta",
+     "score": 1516,
+     "votes": 1408,
+     "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Muse Spark 1.3 (Max)",
-     "org": "Meta",
-     "score": 1512,
-     "votes": 1325,
+     "model": "Claude Opus 5.5 (High)",
+     "org": "Anthropic",
+     "score": 1515,
+     "votes": 907,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Muse Ember 1.0 (Max)",
+     "model": "Muse Spark 1.1",
      "org": "Meta",
-     "score": 1511,
-     "votes": 450,
+     "score": 1514,
+     "votes": 1555,
      "license": "Proprietary"
     },
     {
      "rank": 15,
      "model": "Gemini 3.6 Flash (High)",
      "org": "Google",
-     "score": 1511,
-     "votes": 1118,
+     "score": 1512,
+     "votes": 1117,
      "license": "Proprietary"
     }
    ]
@@ -2846,82 +2846,98 @@
    "url": "https://arena.ai/leaderboard/chat/text/german",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "Gemini 4 Argon (High)",
      "org": "Google",
-     "score": 1555,
-     "votes": 600,
+     "score": 1552,
+     "votes": 626,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Gemini 3 Pro",
+     "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1521,
-     "votes": 810,
+     "score": 1541,
+     "votes": 178,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Muse Wonder (Max)",
-     "org": "Meta",
-     "score": 1518,
-     "votes": 316,
+     "model": "Gemini 3 Pro",
+     "org": "Google",
+     "score": 1522,
+     "votes": 810,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Muse Spark",
+     "model": "Muse Wonder (Max)",
      "org": "Meta",
-     "score": 1512,
-     "votes": 236,
-     "license": "Proprietary"
-    },
-    {
-     "rank": 5,
-     "model": "Claude Opus 5.5 (High)",
-     "org": "Anthropic",
-     "score": 1512,
+     "score": 1519,
      "votes": 351,
      "license": "Proprietary"
     },
     {
-     "rank": 6,
-     "model": "GLM-5.3 (Max)",
-     "org": "Z.ai",
-     "score": 1510,
-     "votes": 626,
-     "license": "MIT"
-    },
-    {
-     "rank": 7,
-     "model": "Gemini 3.7 Flash (High)",
-     "org": "Google",
-     "score": 1509,
-     "votes": 508,
+     "rank": 5,
+     "model": "Muse Spark",
+     "org": "Meta",
+     "score": 1513,
+     "votes": 237,
      "license": "Proprietary"
     },
     {
-     "rank": 8,
-     "model": "Claude Opus 4.6 (High)",
+     "rank": 6,
+     "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
-     "score": 1508,
-     "votes": 1356,
+     "score": 1511,
+     "votes": 362,
+     "license": "Proprietary"
+    },
+    {
+     "rank": 7,
+     "model": "GLM-5.3 (Max)",
+     "org": "Z.ai",
+     "score": 1509,
+     "votes": 668,
+     "license": "MIT"
+    },
+    {
+     "rank": 8,
+     "model": "Gemini 3.7 Flash (High)",
+     "org": "Google",
+     "score": 1509,
+     "votes": 510,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Claude Opus 4.7 (High)",
+     "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
-     "score": 1506,
-     "votes": 1018,
+     "score": 1507,
+     "votes": 1365,
      "license": "Proprietary"
     },
     {
      "rank": 10,
+     "model": "Claude Opus 4.7 (High)",
+     "org": "Anthropic",
+     "score": 1506,
+     "votes": 1022,
+     "license": "Proprietary"
+    },
+    {
+     "rank": 11,
+     "model": "Muse Spark 1.3 (Max)",
+     "org": "Meta",
+     "score": 1505,
+     "votes": 611,
+     "license": "Proprietary"
+    },
+    {
+     "rank": 12,
      "model": "GPT-5.6 Sol (xHigh)",
      "org": "OpenAI",
      "score": 1504,
@@ -2929,15 +2945,15 @@
      "license": "Proprietary"
     },
     {
-     "rank": 11,
-     "model": "Muse Spark 1.3 (Max)",
+     "rank": 13,
+     "model": "Muse Ember 1.0 (Max)",
      "org": "Meta",
-     "score": 1504,
-     "votes": 571,
+     "score": 1501,
+     "votes": 185,
      "license": "Proprietary"
     },
     {
-     "rank": 12,
+     "rank": 14,
      "model": "Claude Opus 5 (Max)",
      "org": "Anthropic",
      "score": 1501,
@@ -2945,27 +2961,11 @@
      "license": "Proprietary"
     },
     {
-     "rank": 13,
+     "rank": 15,
      "model": "Gemini 3.8 Flash (High)",
      "org": "Google",
      "score": 1501,
-     "votes": 1436,
-     "license": "Proprietary"
-    },
-    {
-     "rank": 14,
-     "model": "Gemini 3 Flash",
-     "org": "Google",
-     "score": 1499,
-     "votes": 570,
-     "license": "Proprietary"
-    },
-    {
-     "rank": 15,
-     "model": "Claude Fable 5 (High)",
-     "org": "Anthropic",
-     "score": 1498,
-     "votes": 724,
+     "votes": 1660,
      "license": "Proprietary"
     }
    ]
@@ -2975,62 +2975,62 @@
    "url": "https://arena.ai/leaderboard/chat/text/spanish",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1543,
-     "votes": 433,
+     "score": 1546,
+     "votes": 506,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Gemini 4 Argon (High)",
-     "org": "Google",
-     "score": 1510,
-     "votes": 1731,
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1537,
+     "votes": 193,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Kimi K3.1 Pro (Max)",
-     "org": "Moonshot",
-     "score": 1504,
-     "votes": 585,
-     "license": "Kimi K3.1 Pro License"
+     "model": "Gemini 4 Argon (High)",
+     "org": "Google",
+     "score": 1511,
+     "votes": 1736,
+     "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Gemini Helium (xHigh)",
-     "org": "Google",
-     "score": 1501,
-     "votes": 190,
+     "model": "Claude Opus 4.7 (High)",
+     "org": "Anthropic",
+     "score": 1500,
+     "votes": 2026,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Muse Wonder (Max)",
-     "org": "Meta",
-     "score": 1500,
-     "votes": 938,
+     "model": "Claude Fable 5.1 (Max)",
+     "org": "Anthropic",
+     "score": 1499,
+     "votes": 989,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Claude Opus 4.7 (High)",
-     "org": "Anthropic",
-     "score": 1499,
-     "votes": 2022,
-     "license": "Proprietary"
+     "model": "Kimi K3.1 Pro (Max)",
+     "org": "Moonshot",
+     "score": 1498,
+     "votes": 660,
+     "license": "Kimi K3.1 Pro License"
     },
     {
      "rank": 7,
-     "model": "Claude Fable 5.1 (Max)",
-     "org": "Anthropic",
-     "score": 1498,
-     "votes": 960,
+     "model": "Muse Wonder (Max)",
+     "org": "Meta",
+     "score": 1497,
+     "votes": 1034,
      "license": "Proprietary"
     },
     {
@@ -3038,63 +3038,63 @@
      "model": "Claude Opus 4.6",
      "org": "Anthropic",
      "score": 1497,
-     "votes": 2982,
+     "votes": 2976,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Gemini 4 Neon (xHigh)",
-     "org": "Google",
-     "score": 1495,
-     "votes": 547,
+     "model": "Claude Fable 5 (High)",
+     "org": "Anthropic",
+     "score": 1494,
+     "votes": 1435,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Claude Fable 5 (High)",
-     "org": "Anthropic",
-     "score": 1494,
-     "votes": 1436,
+     "model": "Gemini 4 Neon (xHigh)",
+     "org": "Google",
+     "score": 1493,
+     "votes": 645,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Claude Opus 4.6 (High)",
+     "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
-     "score": 1492,
-     "votes": 2885,
+     "score": 1493,
+     "votes": 925,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Claude Opus 5.5 (High)",
+     "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
-     "score": 1492,
-     "votes": 894,
+     "score": 1493,
+     "votes": 2882,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Claude Opus 5 (Max)",
-     "org": "Anthropic",
-     "score": 1492,
-     "votes": 1069,
-     "license": "Proprietary"
-    },
-    {
-     "rank": 14,
      "model": "Kimi K3 (Max)",
      "org": "Moonshot",
-     "score": 1488,
-     "votes": 1706,
+     "score": 1492,
+     "votes": 1784,
      "license": "Kimi K3 license"
     },
     {
+     "rank": 14,
+     "model": "Claude Opus 5 (Max)",
+     "org": "Anthropic",
+     "score": 1491,
+     "votes": 1067,
+     "license": "Proprietary"
+    },
+    {
      "rank": 15,
-     "model": "Muse Spark 1.3 (Max)",
-     "org": "Meta",
-     "score": 1486,
-     "votes": 1381,
+     "model": "Gemini Helium (xHigh)",
+     "org": "Google",
+     "score": 1489,
+     "votes": 204,
      "license": "Proprietary"
     }
    ]
@@ -3104,78 +3104,78 @@
    "url": "https://arena.ai/leaderboard/chat/text/russian",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
-     "model": "Gemini 4 Carbon (High)",
-     "org": "Google",
-     "score": 1544,
-     "votes": 2194,
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1553,
+     "votes": 1162,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "GPT-6.3 Astra (Max)",
-     "org": "OpenAI",
-     "score": 1542,
-     "votes": 819,
+     "model": "Gemini 4 Carbon (High)",
+     "org": "Google",
+     "score": 1545,
+     "votes": 2932,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Gemini 4 Neon (xHigh)",
+     "model": "Gemini 4 Argon (High)",
      "org": "Google",
-     "score": 1540,
-     "votes": 2598,
+     "score": 1538,
+     "votes": 7528,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Gemini 4 Argon (High)",
+     "model": "Gemini 4 Neon (xHigh)",
      "org": "Google",
      "score": 1537,
-     "votes": 7563,
+     "votes": 3420,
      "license": "Proprietary"
     },
     {
      "rank": 5,
      "model": "Muse Wonder (Max)",
      "org": "Meta",
-     "score": 1520,
-     "votes": 4115,
+     "score": 1522,
+     "votes": 4890,
      "license": "Proprietary"
     },
     {
      "rank": 6,
      "model": "Claude Fable 5.2 (Max)",
      "org": "Anthropic",
-     "score": 1517,
-     "votes": 2076,
+     "score": 1518,
+     "votes": 2397,
      "license": "Proprietary"
     },
     {
      "rank": 7,
      "model": "Gemini 3.7 Flash (High)",
      "org": "Google",
-     "score": 1517,
-     "votes": 4296,
+     "score": 1516,
+     "votes": 4268,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Claude Fable 5 (High)",
-     "org": "Anthropic",
+     "model": "Gemini Helium (xHigh)",
+     "org": "Google",
      "score": 1514,
-     "votes": 5215,
+     "votes": 1086,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Gemini Helium (xHigh)",
-     "org": "Google",
-     "score": 1513,
-     "votes": 1057,
+     "model": "Claude Fable 5 (High)",
+     "org": "Anthropic",
+     "score": 1514,
+     "votes": 5209,
      "license": "Proprietary"
     },
     {
@@ -3183,15 +3183,15 @@
      "model": "Gemini 3.8 Flash (High)",
      "org": "Google",
      "score": 1512,
-     "votes": 17550,
+     "votes": 23984,
      "license": "Proprietary"
     },
     {
      "rank": 11,
      "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
-     "score": 1511,
-     "votes": 3968,
+     "score": 1509,
+     "votes": 4296,
      "license": "Proprietary"
     },
     {
@@ -3199,7 +3199,7 @@
      "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
      "score": 1507,
-     "votes": 4211,
+     "votes": 4477,
      "license": "Proprietary"
     },
     {
@@ -3207,7 +3207,7 @@
      "model": "Muse Spark 1.3 (Max)",
      "org": "Meta",
      "score": 1507,
-     "votes": 6223,
+     "votes": 6944,
      "license": "Proprietary"
     },
     {
@@ -3215,15 +3215,15 @@
      "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
      "score": 1506,
-     "votes": 6712,
+     "votes": 6685,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Claude Opus 4.6 (High)",
-     "org": "Anthropic",
+     "model": "Muse Spark 1.2 (xHigh)",
+     "org": "Meta",
      "score": 1504,
-     "votes": 9764,
+     "votes": 4271,
      "license": "Proprietary"
     }
    ]
@@ -3233,126 +3233,126 @@
    "url": "https://arena.ai/leaderboard/chat/text/japanese",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "Gemini 4 Neon (xHigh)",
      "org": "Google",
-     "score": 1580,
-     "votes": 167,
+     "score": 1593,
+     "votes": 196,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
-     "score": 1560,
-     "votes": 445,
+     "score": 1556,
+     "votes": 462,
      "license": "Proprietary"
     },
     {
      "rank": 3,
      "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1546,
-     "votes": 173,
+     "score": 1537,
+     "votes": 204,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Claude Opus 5.5 (High)",
-     "org": "Anthropic",
-     "score": 1534,
-     "votes": 337,
+     "model": "Gemini 4 Argon (High)",
+     "org": "Google",
+     "score": 1527,
+     "votes": 623,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Gemini 4 Argon (High)",
-     "org": "Google",
-     "score": 1529,
-     "votes": 611,
+     "model": "Claude Opus 5.5 (High)",
+     "org": "Anthropic",
+     "score": 1527,
+     "votes": 350,
      "license": "Proprietary"
     },
     {
      "rank": 6,
      "model": "Gemini 3.7 Flash (High)",
      "org": "Google",
-     "score": 1520,
-     "votes": 541,
+     "score": 1522,
+     "votes": 538,
      "license": "Proprietary"
     },
     {
      "rank": 7,
      "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
-     "score": 1519,
-     "votes": 673,
+     "score": 1518,
+     "votes": 670,
      "license": "Proprietary"
     },
     {
      "rank": 8,
      "model": "Kimi K3 (Max)",
      "org": "Moonshot",
-     "score": 1515,
-     "votes": 879,
+     "score": 1516,
+     "votes": 903,
      "license": "Kimi K3 license"
     },
     {
      "rank": 9,
      "model": "Gemini 3.8 Flash (High)",
      "org": "Google",
-     "score": 1511,
-     "votes": 1545,
+     "score": 1513,
+     "votes": 1717,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Claude Opus 5 (Max)",
-     "org": "Anthropic",
-     "score": 1508,
-     "votes": 628,
+     "model": "GPT-5.5 (High)",
+     "org": "OpenAI",
+     "score": 1507,
+     "votes": 881,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "GPT-5.5 (High)",
+     "model": "GPT-6.2 Sol (Max)",
      "org": "OpenAI",
-     "score": 1507,
-     "votes": 884,
+     "score": 1506,
+     "votes": 242,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "GPT-6.2 Sol (Max)",
-     "org": "OpenAI",
-     "score": 1507,
-     "votes": 212,
+     "model": "Claude Opus 5 (Max)",
+     "org": "Anthropic",
+     "score": 1506,
+     "votes": 625,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "GPT-6.2 Astra (Max)",
-     "org": "OpenAI",
+     "model": "Claude Opus 5 (High)",
+     "org": "Anthropic",
      "score": 1506,
-     "votes": 202,
+     "votes": 1210,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Claude Opus 5 (High)",
-     "org": "Anthropic",
-     "score": 1506,
-     "votes": 1214,
+     "model": "Muse Spark 1.3 (Max)",
+     "org": "Meta",
+     "score": 1504,
+     "votes": 583,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Muse Wonder (Max)",
-     "org": "Meta",
-     "score": 1505,
-     "votes": 363,
+     "model": "Gemini 3 Pro",
+     "org": "Google",
+     "score": 1502,
+     "votes": 474,
      "license": "Proprietary"
     }
    ]
@@ -3362,90 +3362,106 @@
    "url": "https://arena.ai/leaderboard/chat/text/korean",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
-     "model": "Gemini 4 Argon (High)",
+     "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1516,
-     "votes": 510,
+     "score": 1529,
+     "votes": 176,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Claude Opus 5.5 (High)",
-     "org": "Anthropic",
-     "score": 1500,
-     "votes": 328,
+     "model": "Gemini 4 Argon (High)",
+     "org": "Google",
+     "score": 1519,
+     "votes": 542,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Claude Fable 5 (High)",
+     "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
-     "score": 1492,
-     "votes": 803,
+     "score": 1503,
+     "votes": 373,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Claude Fable 5.1 (Max)",
-     "org": "Anthropic",
-     "score": 1491,
-     "votes": 365,
+     "model": "Gemini 4 Neon (xHigh)",
+     "org": "Google",
+     "score": 1499,
+     "votes": 201,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Claude Opus 5 (High)",
+     "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
-     "score": 1482,
-     "votes": 1274,
+     "score": 1493,
+     "votes": 805,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Muse Spark 1.3 (Max)",
-     "org": "Meta",
-     "score": 1482,
-     "votes": 544,
+     "model": "Claude Fable 5.1 (Max)",
+     "org": "Anthropic",
+     "score": 1488,
+     "votes": 387,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Claude Opus 5 (Max)",
+     "model": "Claude Opus 5 (High)",
      "org": "Anthropic",
-     "score": 1481,
-     "votes": 640,
+     "score": 1482,
+     "votes": 1272,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Gemini 3.7 Flash (High)",
-     "org": "Google",
-     "score": 1479,
-     "votes": 560,
+     "model": "Muse Spark 1.3 (Max)",
+     "org": "Meta",
+     "score": 1481,
+     "votes": 592,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Claude Opus 4.7",
+     "model": "Claude Opus 5 (Max)",
      "org": "Anthropic",
-     "score": 1475,
-     "votes": 1085,
+     "score": 1481,
+     "votes": 644,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Muse Spark",
-     "org": "Meta",
-     "score": 1475,
-     "votes": 247,
+     "model": "Gemini 3.7 Flash (High)",
+     "org": "Google",
+     "score": 1479,
+     "votes": 558,
      "license": "Proprietary"
     },
     {
      "rank": 11,
+     "model": "Claude Opus 4.7",
+     "org": "Anthropic",
+     "score": 1475,
+     "votes": 1083,
+     "license": "Proprietary"
+    },
+    {
+     "rank": 12,
+     "model": "Muse Spark",
+     "org": "Meta",
+     "score": 1473,
+     "votes": 246,
+     "license": "Proprietary"
+    },
+    {
+     "rank": 13,
      "model": "Muse Spark 1.1",
      "org": "Meta",
      "score": 1473,
@@ -3453,35 +3469,19 @@
      "license": "Proprietary"
     },
     {
-     "rank": 12,
-     "model": "Muse Wonder (Max)",
-     "org": "Meta",
-     "score": 1472,
-     "votes": 296,
-     "license": "Proprietary"
-    },
-    {
-     "rank": 13,
-     "model": "Muse Spark 1.2 (xHigh)",
-     "org": "Meta",
-     "score": 1466,
-     "votes": 364,
-     "license": "Proprietary"
-    },
-    {
      "rank": 14,
-     "model": "GPT-5.6 Sol (xHigh)",
-     "org": "OpenAI",
-     "score": 1464,
-     "votes": 773,
+     "model": "Gemini 4 Hydrogen (xHigh)",
+     "org": "Google",
+     "score": 1470,
+     "votes": 209,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Claude Opus 4.7 (High)",
-     "org": "Anthropic",
-     "score": 1463,
-     "votes": 1026,
+     "model": "Muse Wonder (Max)",
+     "org": "Meta",
+     "score": 1469,
+     "votes": 342,
      "license": "Proprietary"
     }
    ]
@@ -3491,14 +3491,14 @@
    "url": "https://arena.ai/leaderboard/chat/text/polish",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "Gemini 4 Neon (xHigh)",
      "org": "Google",
-     "score": 1548,
-     "votes": 205,
+     "score": 1546,
+     "votes": 249,
      "license": "Proprietary"
     },
     {
@@ -3506,63 +3506,63 @@
      "model": "Gemini 4 Argon (High)",
      "org": "Google",
      "score": 1539,
-     "votes": 647,
+     "votes": 671,
      "license": "Proprietary"
     },
     {
      "rank": 3,
      "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
-     "score": 1527,
-     "votes": 413,
+     "score": 1529,
+     "votes": 431,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "Muse Wonder (Max)",
      "org": "Meta",
-     "score": 1526,
-     "votes": 358,
+     "score": 1529,
+     "votes": 397,
      "license": "Proprietary"
     },
     {
      "rank": 5,
      "model": "Muse Spark 1.2 (xHigh)",
      "org": "Meta",
-     "score": 1525,
-     "votes": 331,
+     "score": 1526,
+     "votes": 343,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Muse Ember 1.0 (Max)",
+     "model": "Muse Spark 1.1",
      "org": "Meta",
-     "score": 1524,
-     "votes": 194,
+     "score": 1520,
+     "votes": 723,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Muse Spark 1.1",
-     "org": "Meta",
+     "model": "Gemini 4 Carbon (High)",
+     "org": "Google",
      "score": 1517,
-     "votes": 729,
+     "votes": 228,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Gemini 4 Carbon (High)",
+     "model": "Gemini 3.8 Flash (High)",
      "org": "Google",
-     "score": 1517,
-     "votes": 193,
+     "score": 1514,
+     "votes": 1842,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Gemini 3.8 Flash (High)",
-     "org": "Google",
+     "model": "Muse Spark 1.3 (Max)",
+     "org": "Meta",
      "score": 1512,
-     "votes": 1589,
+     "votes": 614,
      "license": "Proprietary"
     },
     {
@@ -3575,42 +3575,42 @@
     },
     {
      "rank": 11,
-     "model": "Claude Opus 5.5 (High)",
-     "org": "Anthropic",
-     "score": 1507,
-     "votes": 329,
+     "model": "Gemini 3.5 Flash (High)",
+     "org": "Google",
+     "score": 1506,
+     "votes": 816,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Gemini 3.5 Flash (High)",
-     "org": "Google",
-     "score": 1505,
-     "votes": 814,
+     "model": "Claude Opus 5.5 (High)",
+     "org": "Anthropic",
+     "score": 1506,
+     "votes": 345,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Muse Spark 1.3 (Max)",
-     "org": "Meta",
+     "model": "Gemini 3 Pro",
+     "org": "Google",
      "score": 1505,
-     "votes": 562,
+     "votes": 1351,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Gemini 3 Pro",
-     "org": "Google",
-     "score": 1505,
-     "votes": 1350,
-     "license": "Proprietary"
-    },
-    {
-     "rank": 15,
      "model": "Gemini 3.7 Flash (High)",
      "org": "Google",
      "score": 1505,
      "votes": 545,
+     "license": "Proprietary"
+    },
+    {
+     "rank": 15,
+     "model": "GPT-5.6 Sol (xHigh)",
+     "org": "OpenAI",
+     "score": 1504,
+     "votes": 688,
      "license": "Proprietary"
     }
    ]
@@ -3620,22 +3620,22 @@
    "url": "https://arena.ai/leaderboard/chat/text/exclude-ties",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "OpenAI",
      "score": 1586,
-     "votes": 3196,
+     "votes": 4246,
      "license": "Proprietary"
     },
     {
      "rank": 2,
      "model": "Gemini 4 Carbon (High)",
      "org": "Google",
-     "score": 1554,
-     "votes": 9122,
+     "score": 1559,
+     "votes": 11596,
      "license": "Proprietary"
     },
     {
@@ -3643,47 +3643,47 @@
      "model": "Gemini 4 Argon (High)",
      "org": "Google",
      "score": 1549,
-     "votes": 33826,
+     "votes": 33632,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "Gemini 4 Neon (xHigh)",
      "org": "Google",
-     "score": 1538,
-     "votes": 10353,
+     "score": 1542,
+     "votes": 13102,
      "license": "Proprietary"
     },
     {
      "rank": 5,
      "model": "Muse Wonder (Max)",
      "org": "Meta",
-     "score": 1536,
-     "votes": 18398,
+     "score": 1537,
+     "votes": 21154,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Claude Fable 5.2 (Max)",
+     "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
-     "score": 1526,
-     "votes": 7619,
+     "score": 1523,
+     "votes": 33957,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Claude Fable 5 (High)",
+     "model": "Claude Fable 5.2 (Max)",
      "org": "Anthropic",
      "score": 1523,
-     "votes": 34030,
+     "votes": 8704,
      "license": "Proprietary"
     },
     {
      "rank": 8,
      "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
-     "score": 1523,
-     "votes": 18222,
+     "score": 1522,
+     "votes": 19345,
      "license": "Proprietary"
     },
     {
@@ -3691,7 +3691,7 @@
      "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
      "score": 1522,
-     "votes": 63833,
+     "votes": 63711,
      "license": "Proprietary"
     },
     {
@@ -3699,15 +3699,15 @@
      "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
      "score": 1519,
-     "votes": 48642,
+     "votes": 48576,
      "license": "Proprietary"
     },
     {
      "rank": 11,
      "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
-     "score": 1518,
-     "votes": 20323,
+     "score": 1517,
+     "votes": 21234,
      "license": "Proprietary"
     },
     {
@@ -3715,31 +3715,31 @@
      "model": "Muse Spark 1.3 (Max)",
      "org": "Meta",
      "score": 1516,
-     "votes": 28847,
+     "votes": 31459,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Claude Opus 4.6",
-     "org": "Anthropic",
-     "score": 1515,
-     "votes": 67288,
+     "model": "Gemini 3.8 Flash (High)",
+     "org": "Google",
+     "score": 1516,
+     "votes": 103284,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Gemini 3.8 Flash (High)",
+     "model": "Gemini 4 Hydrogen (xHigh)",
      "org": "Google",
-     "score": 1513,
-     "votes": 81382,
+     "score": 1515,
+     "votes": 12440,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Gemini Helium (xHigh)",
-     "org": "Google",
-     "score": 1512,
-     "votes": 4109,
+     "model": "Claude Opus 4.6",
+     "org": "Anthropic",
+     "score": 1515,
+     "votes": 67163,
      "license": "Proprietary"
     }
    ]
@@ -3749,126 +3749,126 @@
    "url": "https://arena.ai/leaderboard/code/webdev",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-18",
+   "data_date": "2026-12-29",
    "entries": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "OpenAI",
-     "score": 1942,
-     "votes": 1875,
+     "score": 1933,
+     "votes": 2279,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Claude Opus 5.5 (Max)",
+     "model": "Claude Opus 5.6 (Max)",
      "org": "Anthropic",
-     "score": 1819,
-     "votes": 6453,
+     "score": 1914,
+     "votes": 1844,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Claude Fable 5.2 (xHigh)",
+     "model": "Claude Opus 5.6 (High)",
      "org": "Anthropic",
-     "score": 1818,
-     "votes": 3433,
+     "score": 1862,
+     "votes": 2170,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "GPT-6.2 Astra (Max)",
-     "org": "OpenAI",
-     "score": 1777,
-     "votes": 4273,
+     "model": "Claude Opus 5.5 (Max)",
+     "org": "Anthropic",
+     "score": 1821,
+     "votes": 7148,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Claude Sonnet 5.5 (xHigh)",
+     "model": "Claude Fable 5.2 (xHigh)",
      "org": "Anthropic",
-     "score": 1771,
-     "votes": 8650,
+     "score": 1816,
+     "votes": 4090,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "GPT-6 Astra (Max)",
+     "model": "GPT-6.2 Astra (Max)",
      "org": "OpenAI",
-     "score": 1766,
-     "votes": 11196,
+     "score": 1778,
+     "votes": 4575,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Gemini 4 Neon (xHigh)",
-     "org": "Google",
-     "score": 1759,
-     "votes": 4846,
+     "model": "Kimi K3.2 Flash (Max)",
+     "org": "Moonshot",
+     "score": 1772,
+     "votes": 3545,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Gemini 4 Carbon (High)",
-     "org": "Google",
-     "score": 1757,
-     "votes": 5014,
+     "model": "Claude Sonnet 5.5 (xHigh)",
+     "org": "Anthropic",
+     "score": 1769,
+     "votes": 9305,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Gemini Helium (xHigh)",
-     "org": "Google",
-     "score": 1755,
-     "votes": 3062,
+     "model": "GPT-6 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1766,
+     "votes": 11328,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "GPT-6.2 Sol (Max)",
-     "org": "OpenAI",
-     "score": 1755,
-     "votes": 4300,
+     "model": "Gemini 4 Neon (xHigh)",
+     "org": "Google",
+     "score": 1760,
+     "votes": 5624,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "GPT-6.1 Sol (Max)",
-     "org": "OpenAI",
-     "score": 1751,
-     "votes": 8249,
+     "model": "Gemini 4 Carbon (High)",
+     "org": "Google",
+     "score": 1758,
+     "votes": 6001,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Claude Fable 5.1 (Max)",
-     "org": "Anthropic",
-     "score": 1743,
-     "votes": 12220,
+     "model": "GPT-6.2 Sol (Max)",
+     "org": "OpenAI",
+     "score": 1756,
+     "votes": 4585,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "MAI-Code-2.1",
-     "org": "Microsoft AI",
-     "score": 1740,
-     "votes": 771,
+     "model": "Gemini Helium (xHigh)",
+     "org": "Google",
+     "score": 1754,
+     "votes": 3089,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Qwen4-Max (xHigh)",
-     "org": "Alibaba",
-     "score": 1738,
-     "votes": 2944,
+     "model": "GPT-6.1 Sol (Max)",
+     "org": "OpenAI",
+     "score": 1750,
+     "votes": 8788,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "MiniMax-M4",
-     "org": "MiniMax",
-     "score": 1732,
-     "votes": 2791,
+     "model": "MAI-Code-2.1",
+     "org": "Microsoft AI",
+     "score": 1742,
+     "votes": 1562,
      "license": "Proprietary"
     }
    ]
@@ -3878,126 +3878,126 @@
    "url": "https://arena.ai/leaderboard/code/image-to-webdev",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-30",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
-     "model": "Claude Opus 5.5 (Max)",
-     "org": "Anthropic",
-     "score": 1765,
-     "votes": 1609,
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1872,
+     "votes": 1763,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Claude Sonnet 5.5 (xHigh)",
+     "model": "Claude Opus 5.5 (Max)",
      "org": "Anthropic",
-     "score": 1744,
-     "votes": 2913,
+     "score": 1768,
+     "votes": 2026,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Claude Fable 5.1 (Max)",
-     "org": "Anthropic",
-     "score": 1724,
-     "votes": 3964,
+     "model": "GPT-6.2 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1749,
+     "votes": 959,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "GPT-6 Astra (Max)",
-     "org": "OpenAI",
-     "score": 1718,
-     "votes": 4580,
+     "model": "Claude Sonnet 5.5 (xHigh)",
+     "org": "Anthropic",
+     "score": 1741,
+     "votes": 3520,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "GPT-6.1 Sol (Max)",
-     "org": "OpenAI",
-     "score": 1699,
-     "votes": 3336,
+     "model": "Claude Fable 5.1 (Max)",
+     "org": "Anthropic",
+     "score": 1720,
+     "votes": 4366,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "GPT-6.1 Terra (Max)",
+     "model": "GPT-6 Astra (Max)",
      "org": "OpenAI",
-     "score": 1684,
-     "votes": 1380,
+     "score": 1717,
+     "votes": 5097,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Qwen4-Max (xHigh)",
-     "org": "Alibaba",
-     "score": 1676,
-     "votes": 1482,
+     "model": "GPT-6.2 Sol (Max)",
+     "org": "OpenAI",
+     "score": 1715,
+     "votes": 1041,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Claude Opus 5 (Max)",
-     "org": "Anthropic",
-     "score": 1664,
-     "votes": 5009,
+     "model": "Kimi K3.2 Flash (Max)",
+     "org": "Moonshot",
+     "score": 1706,
+     "votes": 1633,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "GPT-6 Sol (Max)",
-     "org": "OpenAI",
-     "score": 1662,
-     "votes": 4342,
+     "model": "MiniMax-M4",
+     "org": "MiniMax",
+     "score": 1703,
+     "votes": 582,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Qwen3.8-Max (0902)",
-     "org": "Alibaba",
-     "score": 1639,
-     "votes": 1076,
+     "model": "GPT-6.1 Sol (Max)",
+     "org": "OpenAI",
+     "score": 1702,
+     "votes": 3849,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Muse Spark 1.3 (Max)",
-     "org": "Meta",
-     "score": 1635,
-     "votes": 7165,
+     "model": "Qwen4-Max (xHigh)",
+     "org": "Alibaba",
+     "score": 1682,
+     "votes": 2095,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Kimi K3.1 Pro (Max)",
-     "org": "Moonshot",
-     "score": 1633,
-     "votes": 1878,
-     "license": "Kimi K3.1 Pro License"
+     "model": "GPT-6.1 Terra (Max)",
+     "org": "OpenAI",
+     "score": 1680,
+     "votes": 1912,
+     "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Hy4",
-     "org": "Tencent",
-     "score": 1621,
-     "votes": 1772,
+     "model": "GPT-6 Sol (Max)",
+     "org": "OpenAI",
+     "score": 1665,
+     "votes": 4937,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Claude Fable 5 (High)",
+     "model": "Claude Opus 5 (Max)",
      "org": "Anthropic",
-     "score": 1620,
-     "votes": 6169,
+     "score": 1664,
+     "votes": 4973,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Qwen3.8-Max",
+     "model": "Qwen3.8-Max (0902)",
      "org": "Alibaba",
-     "score": 1616,
-     "votes": 4011,
+     "score": 1640,
+     "votes": 1068,
      "license": "Proprietary"
     }
    ]
@@ -7103,26 +7103,34 @@
    "url": "https://arena.ai/leaderboard/video/text-to-video",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-16",
+   "data_date": "2026-12-22",
    "entries": [
     {
      "rank": 1,
      "model": "Muse Video 2",
      "org": "Meta",
-     "score": 1595,
-     "votes": 1285,
+     "score": 1612,
+     "votes": 2524,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Gemini Omni 1.2 Flash",
-     "org": "Google",
-     "score": 1539,
-     "votes": 57301,
+     "model": "Dreamina Seedance 2.6 (720p)",
+     "org": "Bytedance",
+     "score": 1583,
+     "votes": 1784,
      "license": "Proprietary"
     },
     {
      "rank": 3,
+     "model": "Gemini Omni 1.2 Flash",
+     "org": "Google",
+     "score": 1539,
+     "votes": 63147,
+     "license": "Proprietary"
+    },
+    {
+     "rank": 4,
      "model": "Gemini Omni 1.1 Flash",
      "org": "Google",
      "score": 1513,
@@ -7130,71 +7138,71 @@
      "license": "Proprietary"
     },
     {
-     "rank": 4,
+     "rank": 5,
      "model": "Gemini Omni Flash",
      "org": "Google",
      "score": 1511,
-     "votes": 66087,
-     "license": "Proprietary"
-    },
-    {
-     "rank": 5,
-     "model": "kling-4.0-20261103",
-     "org": "KlingAI",
-     "score": 1507,
-     "votes": 1353,
+     "votes": 66699,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Grok Imagine Video 1.5",
-     "org": "SpaceXAI",
-     "score": 1488,
-     "votes": 1249,
+     "model": "kling-4.0-20261103",
+     "org": "KlingAI",
+     "score": 1507,
+     "votes": 1350,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Dreamina Seedance 2.5 (720p)",
-     "org": "Bytedance",
-     "score": 1486,
-     "votes": 43039,
+     "model": "Grok Imagine Video 1.5",
+     "org": "SpaceXAI",
+     "score": 1487,
+     "votes": 1249,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Dreamina Seedance 2.0 (720p)",
+     "model": "Dreamina Seedance 2.5 (720p)",
      "org": "Bytedance",
-     "score": 1480,
-     "votes": 85381,
+     "score": 1487,
+     "votes": 43592,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Wan 3.0",
-     "org": "Alibaba",
-     "score": 1476,
-     "votes": 3055,
+     "model": "Dreamina Seedance 2.0 (720p)",
+     "org": "Bytedance",
+     "score": 1479,
+     "votes": 85333,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "SkyReels V4",
-     "org": "SkyReels",
-     "score": 1458,
-     "votes": 1057,
+     "model": "Wan 3.0",
+     "org": "Alibaba",
+     "score": 1476,
+     "votes": 3053,
      "license": "Proprietary"
     },
     {
      "rank": 11,
      "model": "FLUX 3 Video",
      "org": "Black Forest Labs",
-     "score": 1457,
-     "votes": 45018,
+     "score": 1458,
+     "votes": 47317,
      "license": "Proprietary"
     },
     {
      "rank": 12,
+     "model": "SkyReels V4",
+     "org": "SkyReels",
+     "score": 1457,
+     "votes": 1057,
+     "license": "Proprietary"
+    },
+    {
+     "rank": 13,
      "model": "Muse Video",
      "org": "Meta",
      "score": 1457,
@@ -7202,27 +7210,19 @@
      "license": "Proprietary"
     },
     {
-     "rank": 13,
+     "rank": 14,
      "model": "MiniMax H3",
      "org": "MiniMax",
-     "score": 1455,
-     "votes": 46991,
+     "score": 1453,
+     "votes": 49191,
      "license": "minimax-h3-community-license-agreement"
     },
     {
-     "rank": 14,
+     "rank": 15,
      "model": "HappyHorse 1.0",
      "org": "Alibaba-ATH",
      "score": 1429,
-     "votes": 22879,
-     "license": "Proprietary"
-    },
-    {
-     "rank": 15,
-     "model": "Sora 2 Pro",
-     "org": "OpenAI",
-     "score": 1368,
-     "votes": 55860,
+     "votes": 22875,
      "license": "Proprietary"
     }
    ]
@@ -7232,126 +7232,126 @@
    "url": "https://arena.ai/leaderboard/video/image-to-video",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-16",
+   "data_date": "2026-12-22",
    "entries": [
     {
      "rank": 1,
      "model": "Muse Video 2",
      "org": "Meta",
-     "score": 1580,
-     "votes": 2245,
+     "score": 1584,
+     "votes": 5746,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Gemini Omni 1.2 Flash",
-     "org": "Google",
-     "score": 1508,
-     "votes": 129827,
+     "model": "Dreamina Seedance 2.6 (720p)",
+     "org": "Bytedance",
+     "score": 1571,
+     "votes": 2205,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "kling-4.0-20261103",
-     "org": "KlingAI",
-     "score": 1497,
-     "votes": 1376,
+     "model": "Gemini Omni 1.2 Flash",
+     "org": "Google",
+     "score": 1511,
+     "votes": 144345,
      "license": "Proprietary"
     },
     {
      "rank": 4,
      "model": "MiniMax H3",
      "org": "MiniMax",
-     "score": 1493,
-     "votes": 177479,
+     "score": 1498,
+     "votes": 179080,
      "license": "minimax-h3-community-license-agreement"
     },
     {
      "rank": 5,
-     "model": "Dreamina Seedance 2.5 (720p)",
-     "org": "Bytedance",
-     "score": 1489,
-     "votes": 61728,
+     "model": "kling-4.0-20261103",
+     "org": "KlingAI",
+     "score": 1498,
+     "votes": 1372,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Gemini Omni 1.1 Flash",
-     "org": "Google",
-     "score": 1488,
-     "votes": 3713,
+     "model": "Dreamina Seedance 2.5 (720p)",
+     "org": "Bytedance",
+     "score": 1497,
+     "votes": 62577,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Wan 3.0",
-     "org": "Alibaba",
-     "score": 1483,
-     "votes": 3434,
+     "model": "Gemini Omni 1.1 Flash",
+     "org": "Google",
+     "score": 1489,
+     "votes": 3714,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Dreamina Seedance 2.0 (720p)",
-     "org": "Bytedance",
-     "score": 1482,
-     "votes": 163694,
+     "model": "Wan 3.0",
+     "org": "Alibaba",
+     "score": 1484,
+     "votes": 3430,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "SkyReels V4",
-     "org": "SkyReels",
-     "score": 1477,
-     "votes": 1539,
+     "model": "Dreamina Seedance 2.0 (720p)",
+     "org": "Bytedance",
+     "score": 1483,
+     "votes": 163621,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Gemini Omni Flash",
-     "org": "Google",
-     "score": 1469,
-     "votes": 176638,
+     "model": "SkyReels V4",
+     "org": "SkyReels",
+     "score": 1478,
+     "votes": 1533,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "HiDream-O1-Video-1.0",
-     "org": "HiDream",
-     "score": 1456,
-     "votes": 29563,
+     "model": "Gemini Omni Flash",
+     "org": "Google",
+     "score": 1470,
+     "votes": 178100,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Grok Imagine Video 1.5 (720p)",
-     "org": "SpaceXAI",
-     "score": 1455,
-     "votes": 246979,
+     "model": "HiDream-O1-Video-1.0",
+     "org": "HiDream",
+     "score": 1457,
+     "votes": 29555,
      "license": "Proprietary"
     },
     {
      "rank": 13,
      "model": "FLUX 3 Video (20260811)",
      "org": "Black Forest Labs",
-     "score": 1454,
-     "votes": 116975,
+     "score": 1457,
+     "votes": 123018,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "HappyHorse 1.0",
-     "org": "Alibaba-ATH",
-     "score": 1444,
-     "votes": 73189,
+     "model": "Grok Imagine Video 1.5 (720p)",
+     "org": "SpaceXAI",
+     "score": 1451,
+     "votes": 248620,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Wan 2.7",
-     "org": "Alibaba",
-     "score": 1429,
-     "votes": 116590,
+     "model": "HappyHorse 1.0",
+     "org": "Alibaba-ATH",
+     "score": 1444,
+     "votes": 73162,
      "license": "Proprietary"
     }
    ]
@@ -7361,110 +7361,118 @@
    "url": "https://arena.ai/leaderboard/video/video-edit",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-12-16",
+   "data_date": "2026-12-22",
    "entries": [
     {
      "rank": 1,
      "model": "Muse Video 2",
      "org": "Meta",
-     "score": 1451,
-     "votes": 842,
+     "score": 1454,
+     "votes": 1023,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Wan 3.0",
-     "org": "Alibaba",
-     "score": 1424,
-     "votes": 2057,
+     "model": "Dreamina Seedance 2.6 (720p)",
+     "org": "Bytedance",
+     "score": 1443,
+     "votes": 751,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Dreamina Seedance 2.5 (720p)",
-     "org": "Bytedance",
-     "score": 1413,
-     "votes": 8154,
+     "model": "Wan 3.0",
+     "org": "Alibaba",
+     "score": 1425,
+     "votes": 2058,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Gemini Omni 1.2 Flash",
-     "org": "Google",
-     "score": 1391,
-     "votes": 4946,
+     "model": "Dreamina Seedance 2.5 (720p)",
+     "org": "Bytedance",
+     "score": 1409,
+     "votes": 8501,
      "license": "Proprietary"
     },
     {
      "rank": 5,
      "model": "MiniMax H3",
      "org": "MiniMax",
-     "score": 1390,
-     "votes": 13158,
+     "score": 1389,
+     "votes": 14088,
      "license": "minimax-h3-community-license-agreement"
     },
     {
      "rank": 6,
-     "model": "Gemini Omni Flash",
+     "model": "Gemini Omni 1.2 Flash",
      "org": "Google",
-     "score": 1384,
-     "votes": 7372,
+     "score": 1388,
+     "votes": 5652,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "SkyReels V4",
-     "org": "SkyReels",
-     "score": 1363,
-     "votes": 698,
+     "model": "Gemini Omni Flash",
+     "org": "Google",
+     "score": 1384,
+     "votes": 7632,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Dreamina Seedance 2.0 (720p)",
-     "org": "Bytedance",
-     "score": 1363,
-     "votes": 9338,
+     "model": "SkyReels V4",
+     "org": "SkyReels",
+     "score": 1362,
+     "votes": 697,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "HappyHorse 1.0",
-     "org": "Alibaba-ATH",
-     "score": 1305,
-     "votes": 3253,
+     "model": "Dreamina Seedance 2.0 (720p)",
+     "org": "Bytedance",
+     "score": 1360,
+     "votes": 9551,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Kling O3 Pro",
-     "org": "KlingAI",
-     "score": 1269,
-     "votes": 19044,
+     "model": "HappyHorse 1.0",
+     "org": "Alibaba-ATH",
+     "score": 1305,
+     "votes": 3251,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Grok Imagine Video",
-     "org": "SpaceXAI",
-     "score": 1247,
-     "votes": 19789,
+     "model": "Kling O3 Pro",
+     "org": "KlingAI",
+     "score": 1271,
+     "votes": 19710,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Kling O1 Pro",
-     "org": "KlingAI",
-     "score": 1189,
-     "votes": 19957,
+     "model": "Grok Imagine Video",
+     "org": "SpaceXAI",
+     "score": 1248,
+     "votes": 19973,
      "license": "Proprietary"
     },
     {
      "rank": 13,
+     "model": "Kling O1 Pro",
+     "org": "KlingAI",
+     "score": 1191,
+     "votes": 20251,
+     "license": "Proprietary"
+    },
+    {
+     "rank": 14,
      "model": "Runway Gen-4 Aleph",
      "org": "Runway",
      "score": 1181,
-     "votes": 10160,
+     "votes": 10153,
      "license": "Proprietary"
     }
    ]
@@ -7474,54 +7482,54 @@
    "url": "https://arena.ai/leaderboard/chat/document",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-30",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
-     "model": "Claude Fable 5.1 (Max)",
-     "org": "Anthropic",
-     "score": 1514,
-     "votes": 1443,
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1578,
+     "votes": 533,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Claude Opus 5 (High)",
+     "model": "Claude Fable 5.1 (Max)",
      "org": "Anthropic",
-     "score": 1509,
-     "votes": 16105,
+     "score": 1513,
+     "votes": 1436,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Claude Opus 4.6 (High)",
+     "model": "Claude Opus 5 (High)",
      "org": "Anthropic",
-     "score": 1507,
-     "votes": 29352,
+     "score": 1509,
+     "votes": 15997,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Claude Opus 4.6",
+     "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
-     "score": 1506,
-     "votes": 47120,
+     "score": 1507,
+     "votes": 29260,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Claude Fable 5 (High)",
+     "model": "Claude Opus 4.6",
      "org": "Anthropic",
-     "score": 1496,
-     "votes": 12299,
+     "score": 1507,
+     "votes": 46990,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Claude Opus 4.7 (High)",
+     "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
-     "score": 1495,
-     "votes": 23250,
+     "score": 1496,
+     "votes": 12283,
      "license": "Proprietary"
     },
     {
@@ -7529,71 +7537,71 @@
      "model": "Claude Opus 4.7",
      "org": "Anthropic",
      "score": 1495,
-     "votes": 23563,
+     "votes": 23502,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "GPT-5.5 (High)",
-     "org": "OpenAI",
-     "score": 1485,
-     "votes": 27210,
+     "model": "Claude Opus 4.7 (High)",
+     "org": "Anthropic",
+     "score": 1495,
+     "votes": 23171,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Gemini 3.8 Flash (High)",
-     "org": "Google",
-     "score": 1484,
-     "votes": 9219,
+     "model": "GPT-5.5 (High)",
+     "org": "OpenAI",
+     "score": 1485,
+     "votes": 27117,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Claude Sonnet 4.6",
-     "org": "Anthropic",
-     "score": 1482,
-     "votes": 60926,
+     "model": "Gemini 3.7 Flash (High)",
+     "org": "Google",
+     "score": 1484,
+     "votes": 12055,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "GPT-5.5",
-     "org": "OpenAI",
-     "score": 1481,
-     "votes": 27656,
+     "model": "Claude Sonnet 4.6",
+     "org": "Anthropic",
+     "score": 1482,
+     "votes": 60782,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "GPT-5.6 Sol (xHigh)",
-     "org": "OpenAI",
-     "score": 1480,
-     "votes": 11429,
+     "model": "Gemini 3.8 Flash (High)",
+     "org": "Google",
+     "score": 1482,
+     "votes": 11458,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Gemini 3.7 Flash (High)",
-     "org": "Google",
-     "score": 1479,
-     "votes": 10005,
+     "model": "GPT-5.5",
+     "org": "OpenAI",
+     "score": 1481,
+     "votes": 27592,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Claude Opus 4.8 (High)",
-     "org": "Anthropic",
-     "score": 1474,
-     "votes": 12037,
+     "model": "GPT-5.6 Sol (xHigh)",
+     "org": "OpenAI",
+     "score": 1478,
+     "votes": 12455,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "GPT-5.4",
-     "org": "OpenAI",
-     "score": 1472,
-     "votes": 35077,
+     "model": "Claude Opus 4.8 (High)",
+     "org": "Anthropic",
+     "score": 1474,
+     "votes": 11993,
      "license": "Proprietary"
     }
    ]
@@ -7732,126 +7740,126 @@
    "url": "https://arena.ai/leaderboard/chat/vision",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-25",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
-     "model": "Claude Fable 5 (High)",
-     "org": "Anthropic",
-     "score": 1309,
-     "votes": 15428,
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1361,
+     "votes": 1118,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Claude Fable 5.2 (Max)",
+     "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
-     "score": 1302,
-     "votes": 1776,
+     "score": 1309,
+     "votes": 15279,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Claude Opus 4.7",
-     "org": "Anthropic",
-     "score": 1299,
-     "votes": 25450,
+     "model": "Muse Wonder (Max)",
+     "org": "Meta",
+     "score": 1307,
+     "votes": 9007,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Claude Opus 4.6 (High)",
+     "model": "Claude Fable 5.2 (Max)",
      "org": "Anthropic",
-     "score": 1298,
-     "votes": 22041,
+     "score": 1303,
+     "votes": 4977,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Claude Opus 4.7 (High)",
+     "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
      "score": 1298,
-     "votes": 22504,
+     "votes": 21887,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Qwen3.8-Max",
-     "org": "Alibaba",
-     "score": 1295,
-     "votes": 11466,
+     "model": "Claude Opus 4.7 (High)",
+     "org": "Anthropic",
+     "score": 1298,
+     "votes": 22331,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Gemini 3.7 Flash (High)",
-     "org": "Google",
-     "score": 1294,
-     "votes": 6769,
+     "model": "Claude Opus 4.7",
+     "org": "Anthropic",
+     "score": 1296,
+     "votes": 27473,
      "license": "Proprietary"
     },
     {
      "rank": 8,
      "model": "Muse Spark",
      "org": "Meta",
-     "score": 1294,
-     "votes": 5824,
+     "score": 1295,
+     "votes": 5793,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Claude Opus 4.6",
-     "org": "Anthropic",
-     "score": 1293,
-     "votes": 26527,
+     "model": "Gemini 3.8 Flash (High)",
+     "org": "Google",
+     "score": 1294,
+     "votes": 16934,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Muse Spark 1.2 (xHigh)",
-     "org": "Meta",
+     "model": "Qwen3.8-Max",
+     "org": "Alibaba",
      "score": 1293,
-     "votes": 1921,
+     "votes": 12228,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Claude Opus 5.5 (High)",
-     "org": "Anthropic",
-     "score": 1292,
-     "votes": 6457,
+     "model": "Gemini 3.7 Flash (High)",
+     "org": "Google",
+     "score": 1293,
+     "votes": 6654,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Gemini 3.8 Flash (High)",
-     "org": "Google",
-     "score": 1292,
-     "votes": 10812,
+     "model": "Claude Opus 4.6",
+     "org": "Anthropic",
+     "score": 1293,
+     "votes": 26322,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Muse Spark 1.3 (xHigh)",
-     "org": "Meta",
-     "score": 1290,
-     "votes": 10812,
+     "model": "Claude Opus 5.5 (High)",
+     "org": "Anthropic",
+     "score": 1292,
+     "votes": 8556,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "GPT-6.1 Sol (Max)",
-     "org": "OpenAI",
-     "score": 1289,
-     "votes": 5555,
+     "model": "Muse Spark 1.2 (xHigh)",
+     "org": "Meta",
+     "score": 1292,
+     "votes": 1893,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Gemini 3 Pro",
-     "org": "Google",
-     "score": 1289,
-     "votes": 13465,
+     "model": "Muse Spark 1.3 (Max)",
+     "org": "Meta",
+     "score": 1291,
+     "votes": 13748,
      "license": "Proprietary"
     }
    ]
@@ -7861,30 +7869,30 @@
    "url": "https://arena.ai/leaderboard/chat/vision/english",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-25",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
-     "model": "Claude Fable 5 (High)",
-     "org": "Anthropic",
-     "score": 1306,
-     "votes": 6063,
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1350,
+     "votes": 306,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Claude Opus 4.7",
+     "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
-     "score": 1302,
-     "votes": 10473,
+     "score": 1305,
+     "votes": 6028,
      "license": "Proprietary"
     },
     {
      "rank": 3,
      "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
-     "score": 1301,
-     "votes": 9612,
+     "score": 1302,
+     "votes": 9555,
      "license": "Proprietary"
     },
     {
@@ -7892,23 +7900,23 @@
      "model": "Claude Opus 4.6 (High)",
      "org": "Anthropic",
      "score": 1301,
-     "votes": 9120,
+     "votes": 9056,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Claude Fable 5.2 (Max)",
+     "model": "Claude Opus 4.7",
      "org": "Anthropic",
      "score": 1300,
-     "votes": 567,
+     "votes": 11034,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Claude Opus 5.5 (High)",
-     "org": "Anthropic",
-     "score": 1295,
-     "votes": 2009,
+     "model": "Muse Wonder (Max)",
+     "org": "Meta",
+     "score": 1296,
+     "votes": 2723,
      "license": "Proprietary"
     },
     {
@@ -7916,71 +7924,71 @@
      "model": "Claude Opus 4.6",
      "org": "Anthropic",
      "score": 1295,
-     "votes": 11188,
+     "votes": 11115,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Muse Spark",
-     "org": "Meta",
-     "score": 1291,
-     "votes": 2409,
-     "license": "Proprietary"
+     "model": "DeepSeek-V4.1-Flash-20261214 (Max)",
+     "org": "DeepSeek",
+     "score": 1295,
+     "votes": 379,
+     "license": "MIT"
     },
     {
      "rank": 9,
-     "model": "Gemini 3.8 Flash (High)",
-     "org": "Google",
-     "score": 1290,
-     "votes": 3490,
+     "model": "Muse Spark",
+     "org": "Meta",
+     "score": 1292,
+     "votes": 2404,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Qwen3.8-Max",
-     "org": "Alibaba",
-     "score": 1288,
-     "votes": 3713,
+     "model": "Claude Opus 5.5 (High)",
+     "org": "Anthropic",
+     "score": 1291,
+     "votes": 2605,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "GPT-5.6 Sol (xHigh)",
+     "model": "GPT-6.1 Sol (Max)",
      "org": "OpenAI",
-     "score": 1288,
-     "votes": 4136,
+     "score": 1290,
+     "votes": 2308,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Gemini 3.7 Flash (High)",
-     "org": "Google",
-     "score": 1287,
-     "votes": 2311,
+     "model": "GPT-6 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1290,
+     "votes": 2772,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "GPT-6.1 Sol (Max)",
-     "org": "OpenAI",
-     "score": 1286,
-     "votes": 1802,
+     "model": "Qwen3.8-Max",
+     "org": "Alibaba",
+     "score": 1289,
+     "votes": 3918,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "GPT-6 Astra (Max)",
-     "org": "OpenAI",
-     "score": 1284,
-     "votes": 2281,
+     "model": "Claude Fable 5.2 (Max)",
+     "org": "Anthropic",
+     "score": 1289,
+     "votes": 1473,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Claude Fable 5.1 (Max)",
-     "org": "Anthropic",
-     "score": 1284,
-     "votes": 2585,
+     "model": "Gemini 3.8 Flash (High)",
+     "org": "Google",
+     "score": 1288,
+     "votes": 5191,
      "license": "Proprietary"
     }
    ]
@@ -7990,126 +7998,126 @@
    "url": "https://arena.ai/leaderboard/chat/vision/chinese",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-25",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
-     "model": "Claude Opus 5 (High)",
-     "org": "Anthropic",
-     "score": 1364,
-     "votes": 1145,
-     "license": "Proprietary"
+     "model": "GLM-5.4 (Max)",
+     "org": "Z.ai",
+     "score": 1404,
+     "votes": 161,
+     "license": "GLM-5.4 License"
     },
     {
      "rank": 2,
-     "model": "Muse Spark 1.3 (xHigh)",
-     "org": "Meta",
-     "score": 1364,
-     "votes": 598,
+     "model": "Claude Fable 5.2 (Max)",
+     "org": "Anthropic",
+     "score": 1403,
+     "votes": 239,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Gemini 3.7 Flash (High)",
-     "org": "Google",
-     "score": 1362,
-     "votes": 402,
+     "model": "Muse Wonder (Max)",
+     "org": "Meta",
+     "score": 1375,
+     "votes": 458,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Gemini 3.8 Flash (High)",
-     "org": "Google",
-     "score": 1361,
-     "votes": 577,
+     "model": "Muse Spark 1.3 (xHigh)",
+     "org": "Meta",
+     "score": 1369,
+     "votes": 883,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Claude Fable 5 (High)",
+     "model": "Claude Opus 5 (High)",
      "org": "Anthropic",
-     "score": 1361,
-     "votes": 826,
+     "score": 1364,
+     "votes": 1122,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Claude Sonnet 5.5 (xHigh)",
+     "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
-     "score": 1355,
-     "votes": 347,
+     "score": 1362,
+     "votes": 814,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "Qwen3.8-Max",
-     "org": "Alibaba",
-     "score": 1351,
-     "votes": 617,
+     "model": "Claude Fable 5.1 (Max)",
+     "org": "Anthropic",
+     "score": 1360,
+     "votes": 508,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Claude Fable 5.1 (Max)",
-     "org": "Anthropic",
-     "score": 1350,
-     "votes": 440,
+     "model": "Gemini 3.7 Flash (High)",
+     "org": "Google",
+     "score": 1360,
+     "votes": 381,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Claude Opus 4.6 (High)",
-     "org": "Anthropic",
-     "score": 1349,
-     "votes": 1472,
-     "license": "Proprietary"
+     "model": "Kimi K3 (Max)",
+     "org": "Moonshot",
+     "score": 1356,
+     "votes": 1428,
+     "license": "Kimi K3 license"
     },
     {
      "rank": 10,
-     "model": "Claude Opus 4.6",
+     "model": "Claude Sonnet 5.5 (xHigh)",
      "org": "Anthropic",
-     "score": 1349,
-     "votes": 1651,
+     "score": 1353,
+     "votes": 447,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Muse Spark 1.3 (Max)",
-     "org": "Meta",
-     "score": 1349,
-     "votes": 543,
+     "model": "Claude Opus 5.5 (High)",
+     "org": "Anthropic",
+     "score": 1352,
+     "votes": 454,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Claude Opus 4.7",
-     "org": "Anthropic",
-     "score": 1346,
-     "votes": 1642,
+     "model": "Gemini 3.8 Flash (High)",
+     "org": "Google",
+     "score": 1352,
+     "votes": 861,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Gemini 3.5 Flash (Medium)",
-     "org": "Google",
-     "score": 1345,
-     "votes": 912,
+     "model": "Claude Opus 4.6 (High)",
+     "org": "Anthropic",
+     "score": 1351,
+     "votes": 1450,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Claude Opus 5.5 (High)",
+     "model": "Claude Opus 4.6",
      "org": "Anthropic",
-     "score": 1344,
-     "votes": 325,
+     "score": 1349,
+     "votes": 1619,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Gemini 3.5 Flash (High)",
-     "org": "Google",
-     "score": 1343,
-     "votes": 962,
+     "model": "Qwen3.8-Max",
+     "org": "Alibaba",
+     "score": 1349,
+     "votes": 673,
      "license": "Proprietary"
     }
    ]
@@ -8119,13 +8127,13 @@
    "url": "https://arena.ai/leaderboard/chat/vision/captioning",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-25",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
      "model": "Gemini 3.1 Pro Preview",
      "org": "Google",
-     "score": 1279,
+     "score": 1281,
      "votes": 136,
      "license": "Proprietary"
     },
@@ -8133,24 +8141,24 @@
      "rank": 2,
      "model": "Gemini 3 Pro",
      "org": "Google",
-     "score": 1277,
-     "votes": 219,
+     "score": 1276,
+     "votes": 216,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "GPT-5.2 (High)",
+     "model": "GPT-5.1 (High)",
      "org": "OpenAI",
-     "score": 1260,
-     "votes": 93,
+     "score": 1256,
+     "votes": 97,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "GPT-5.1 (High)",
+     "model": "GPT-5.2 (High)",
      "org": "OpenAI",
-     "score": 1250,
-     "votes": 102,
+     "score": 1253,
+     "votes": 91,
      "license": "Proprietary"
     },
     {
@@ -8158,88 +8166,88 @@
      "model": "Gemini 2.5 Pro",
      "org": "Google",
      "score": 1249,
-     "votes": 795,
+     "votes": 792,
      "license": "Proprietary"
     },
     {
      "rank": 6,
      "model": "Gemini 3 Flash",
      "org": "Google",
-     "score": 1238,
-     "votes": 187,
+     "score": 1240,
+     "votes": 183,
      "license": "Proprietary"
     },
     {
      "rank": 7,
      "model": "Gemma 4 26B A4B",
      "org": "Google",
-     "score": 1228,
+     "score": 1227,
      "votes": 61,
      "license": "Apache 2.0"
     },
     {
      "rank": 8,
-     "model": "Gemini 3.1 Flash-Lite Preview",
-     "org": "Google",
-     "score": 1217,
-     "votes": 72,
+     "model": "ChatGPT-4o Latest (20250326)",
+     "org": "OpenAI",
+     "score": 1215,
+     "votes": 270,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "ChatGPT-4o Latest (20250326)",
-     "org": "OpenAI",
-     "score": 1216,
-     "votes": 273,
+     "model": "Gemini 3.1 Flash-Lite Preview",
+     "org": "Google",
+     "score": 1213,
+     "votes": 71,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Gemini 3 Flash (Minimal)",
-     "org": "Google",
-     "score": 1211,
-     "votes": 171,
+     "model": "GPT-4.1 (2025-04-14)",
+     "org": "OpenAI",
+     "score": 1212,
+     "votes": 419,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "GPT-4.1 (2025-04-14)",
-     "org": "OpenAI",
+     "model": "Gemini 3 Flash (Minimal)",
+     "org": "Google",
      "score": 1211,
-     "votes": 420,
+     "votes": 170,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Qwen3-VL-235B-A22B-Instruct",
-     "org": "Alibaba",
-     "score": 1211,
-     "votes": 146,
-     "license": "Apache 2.0"
+     "model": "Gemini 2.5 Flash",
+     "org": "Google",
+     "score": 1209,
+     "votes": 575,
+     "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Gemini 2.5 Flash",
-     "org": "Google",
-     "score": 1210,
-     "votes": 579,
-     "license": "Proprietary"
+     "model": "Qwen3-VL-235B-A22B-Instruct",
+     "org": "Alibaba",
+     "score": 1209,
+     "votes": 145,
+     "license": "Apache 2.0"
     },
     {
      "rank": 14,
-     "model": "GPT-5 (High)",
-     "org": "OpenAI",
-     "score": 1196,
-     "votes": 354,
-     "license": "Proprietary"
+     "model": "GLM-5.3-Flash",
+     "org": "Z.ai",
+     "score": 1203,
+     "votes": 8,
+     "license": "MIT"
     },
     {
      "rank": 15,
-     "model": "Kimi K2.5 (Thinking)",
-     "org": "Moonshot",
+     "model": "GPT-5 (High)",
+     "org": "OpenAI",
      "score": 1196,
-     "votes": 123,
-     "license": "Modified MIT"
+     "votes": 353,
+     "license": "Proprietary"
     }
    ]
   },
@@ -8248,126 +8256,126 @@
    "url": "https://arena.ai/leaderboard/chat/vision/creative-writing",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-25",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
-     "model": "Gemini 3 Pro",
-     "org": "Google",
-     "score": 1326,
-     "votes": 1084,
+     "model": "Claude Fable 5.2 (Max)",
+     "org": "Anthropic",
+     "score": 1334,
+     "votes": 493,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Claude Fable 5 (High)",
-     "org": "Anthropic",
-     "score": 1324,
-     "votes": 1233,
+     "model": "Gemini 3 Pro",
+     "org": "Google",
+     "score": 1327,
+     "votes": 1074,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Claude Opus 4.6 (High)",
+     "model": "Claude Fable 5 (High)",
      "org": "Anthropic",
-     "score": 1309,
-     "votes": 1392,
+     "score": 1322,
+     "votes": 1211,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "GPT-6.1 Sol (Max)",
-     "org": "OpenAI",
-     "score": 1309,
-     "votes": 523,
+     "model": "Claude Opus 4.6 (High)",
+     "org": "Anthropic",
+     "score": 1310,
+     "votes": 1374,
      "license": "Proprietary"
     },
     {
      "rank": 5,
      "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
-     "score": 1304,
-     "votes": 1430,
+     "score": 1305,
+     "votes": 1425,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Claude Opus 4.7",
-     "org": "Anthropic",
-     "score": 1301,
-     "votes": 1603,
+     "model": "GPT-6.1 Sol (Max)",
+     "org": "OpenAI",
+     "score": 1303,
+     "votes": 672,
      "license": "Proprietary"
     },
     {
      "rank": 7,
      "model": "Gemini 3.1 Pro Preview",
      "org": "Google",
-     "score": 1300,
-     "votes": 3373,
+     "score": 1302,
+     "votes": 3318,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Gemini 3.7 Flash (High)",
-     "org": "Google",
-     "score": 1300,
-     "votes": 660,
+     "model": "Muse Spark",
+     "org": "Meta",
+     "score": 1302,
+     "votes": 342,
      "license": "Proprietary"
     },
     {
      "rank": 9,
-     "model": "Muse Spark",
-     "org": "Meta",
-     "score": 1300,
-     "votes": 344,
+     "model": "Claude Opus 4.7",
+     "org": "Anthropic",
+     "score": 1301,
+     "votes": 1788,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Claude Opus 4.6",
-     "org": "Anthropic",
+     "model": "Gemini 3.8 Flash (High)",
+     "org": "Google",
      "score": 1299,
-     "votes": 1705,
+     "votes": 1553,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Gemini 3 Flash",
-     "org": "Google",
-     "score": 1296,
-     "votes": 2933,
+     "model": "Claude Opus 4.6",
+     "org": "Anthropic",
+     "score": 1297,
+     "votes": 1693,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "GPT-5.6 Sol (xHigh)",
-     "org": "OpenAI",
-     "score": 1292,
-     "votes": 1128,
+     "model": "Gemini 3.7 Flash (High)",
+     "org": "Google",
+     "score": 1297,
+     "votes": 635,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Muse Spark 1.3 (Max)",
-     "org": "Meta",
-     "score": 1289,
-     "votes": 877,
+     "model": "Gemini 3 Flash",
+     "org": "Google",
+     "score": 1296,
+     "votes": 2930,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "Claude Opus 4.8 (High)",
-     "org": "Anthropic",
-     "score": 1288,
-     "votes": 1379,
+     "model": "GPT-5.6 Sol (xHigh)",
+     "org": "OpenAI",
+     "score": 1295,
+     "votes": 1118,
      "license": "Proprietary"
     },
     {
      "rank": 15,
-     "model": "Gemini 3.8 Flash (High)",
-     "org": "Google",
-     "score": 1287,
-     "votes": 978,
+     "model": "Muse Wonder (Max)",
+     "org": "Meta",
+     "score": 1293,
+     "votes": 802,
      "license": "Proprietary"
     }
    ]
@@ -8377,127 +8385,127 @@
    "url": "https://arena.ai/leaderboard/chat/vision/diagram",
    "metric": "Arena score (Elo)",
    "higher_is_better": true,
-   "data_date": "2026-11-25",
+   "data_date": "2026-12-28",
    "entries": [
     {
      "rank": 1,
-     "model": "Claude Fable 5 (High)",
-     "org": "Anthropic",
-     "score": 1351,
-     "votes": 4120,
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "OpenAI",
+     "score": 1427,
+     "votes": 220,
      "license": "Proprietary"
     },
     {
      "rank": 2,
-     "model": "Gemini 3.8 Flash (High)",
-     "org": "Google",
-     "score": 1336,
-     "votes": 2717,
+     "model": "Claude Fable 5 (High)",
+     "org": "Anthropic",
+     "score": 1352,
+     "votes": 4077,
      "license": "Proprietary"
     },
     {
      "rank": 3,
-     "model": "Claude Opus 4.7 (High)",
-     "org": "Anthropic",
-     "score": 1334,
-     "votes": 6180,
+     "model": "Muse Wonder (Max)",
+     "org": "Meta",
+     "score": 1342,
+     "votes": 1961,
      "license": "Proprietary"
     },
     {
      "rank": 4,
-     "model": "Claude Opus 5.5 (High)",
-     "org": "Anthropic",
-     "score": 1332,
-     "votes": 1568,
+     "model": "Gemini 3.8 Flash (High)",
+     "org": "Google",
+     "score": 1338,
+     "votes": 3863,
      "license": "Proprietary"
     },
     {
      "rank": 5,
-     "model": "Claude Opus 4.6",
+     "model": "Claude Opus 5.5 (High)",
      "org": "Anthropic",
-     "score": 1330,
-     "votes": 7163,
+     "score": 1334,
+     "votes": 2020,
      "license": "Proprietary"
     },
     {
      "rank": 6,
-     "model": "Claude Opus 4.7",
+     "model": "Claude Opus 4.7 (High)",
      "org": "Anthropic",
-     "score": 1330,
-     "votes": 6949,
+     "score": 1333,
+     "votes": 6143,
      "license": "Proprietary"
     },
     {
      "rank": 7,
-     "model": "GPT-6.1 Sol (Max)",
-     "org": "OpenAI",
-     "score": 1329,
-     "votes": 1304,
+     "model": "Claude Opus 4.6",
+     "org": "Anthropic",
+     "score": 1331,
+     "votes": 7116,
      "license": "Proprietary"
     },
     {
      "rank": 8,
-     "model": "Muse Spark 1.3 (Max)",
-     "org": "Meta",
-     "score": 1326,
-     "votes": 2440,
-     "license": "Proprietary"
+     "model": "GLM-5.4 (Max)",
+     "org": "Z.ai",
+     "score": 1330,
+     "votes": 793,
+     "license": "GLM-5.4 License"
     },
     {
      "rank": 9,
-     "model": "Claude Opus 5 (High)",
+     "model": "Claude Fable 5.2 (Max)",
      "org": "Anthropic",
-     "score": 1325,
-     "votes": 4876,
+     "score": 1330,
+     "votes": 973,
      "license": "Proprietary"
     },
     {
      "rank": 10,
-     "model": "Claude Fable 5.1 (Max)",
-     "org": "Anthropic",
-     "score": 1324,
-     "votes": 1767,
+     "model": "GPT-6.1 Sol (Max)",
+     "org": "OpenAI",
+     "score": 1328,
+     "votes": 1680,
      "license": "Proprietary"
     },
     {
      "rank": 11,
-     "model": "Claude Opus 4.6 (High)",
-     "org": "Anthropic",
-     "score": 1324,
-     "votes": 5917,
+     "model": "Muse Spark 1.3 (Max)",
+     "org": "Meta",
+     "score": 1327,
+     "votes": 3214,
      "license": "Proprietary"
     },
     {
      "rank": 12,
-     "model": "Qwen3.8-Max",
-     "org": "Alibaba",
-     "score": 1322,
-     "votes": 2824,
+     "model": "Claude Opus 4.7",
+     "org": "Anthropic",
+     "score": 1327,
+     "votes": 7374,
      "license": "Proprietary"
     },
     {
      "rank": 13,
-     "model": "Gemini 3.7 Flash (High)",
-     "org": "Google",
-     "score": 1321,
-     "votes": 1679,
+     "model": "Claude Opus 5 (High)",
+     "org": "Anthropic",
+     "score": 1327,
+     "votes": 4841,
      "license": "Proprietary"
     },
     {
      "rank": 14,
-     "model": "GPT-5.5",
-     "org": "OpenAI",
-     "score": 1321,
-     "votes": 8048,
-     "license": "Proprietary"
+     "model": "DeepSeek-V4.1-Flash-20261214 (Max)",
+     "org": "DeepSeek",
+     "score": 1327,
+     "votes": 250,
+     "license": "MIT"
     },
     {
      "rank": 15,
-     "model": "GPT-5.6 Sol (xHigh)",
-     "org": "OpenAI",
-     "score": 1319,
-     "votes": 3072,
-     "license": "Proprietary"
+     "model": "Kimi K3 (Max)",
+     "org": "Moonshot",
+     "score": 1326,
+     "votes": 6212,
+     "license": "Kimi K3 license"
     }
    ]
   }

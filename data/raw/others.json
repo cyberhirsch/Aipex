@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-21",
+ "retrieved": "2026-12-30",
  "sources": [
   {
    "source": "Artificial Analysis",
@@ -10,19 +10,37 @@
      "url": "https://artificialanalysis.ai/leaderboards/models",
      "metric": "Artificial Analysis Intelligence Index",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (page snapshot; Intelligence Index v5.1)",
+     "data_date": "2026-12-30 (page snapshot; Intelligence Index v5.1.1)",
      "entries": [
       {
        "rank": 1,
+       "model": "Claude Opus 5.6 (Max, Default Fallback)",
+       "org": "Anthropic",
+       "score": 65.23,
+       "license": "proprietary",
+       "estimated": false,
+       "slug": "claude-opus-5-6"
+      },
+      {
+       "rank": 2,
+       "model": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+       "org": "Anthropic",
+       "score": 62.06,
+       "license": "proprietary",
+       "estimated": false,
+       "slug": "claude-opus-5-6-xhigh"
+      },
+      {
+       "rank": 3,
        "model": "Claude Fable 5.2 (Max, Default Fallback)",
        "org": "Anthropic",
-       "score": 61.62,
+       "score": 61.89,
        "license": "proprietary",
        "estimated": false,
        "slug": "claude-fable-5-2"
       },
       {
-       "rank": 2,
+       "rank": 4,
        "model": "GPT-6.3 Astra (Max)",
        "org": "OpenAI",
        "score": 61.46,
@@ -31,25 +49,52 @@
        "slug": "gpt-6-3-astra"
       },
       {
-       "rank": 3,
+       "rank": 5,
+       "model": "Claude Opus 5.6 (High, Default Fallback)",
+       "org": "Anthropic",
+       "score": 61.2,
+       "license": "proprietary",
+       "estimated": false,
+       "slug": "claude-opus-5-6-high"
+      },
+      {
+       "rank": 6,
+       "model": "GPT-6.3 Astra (Persistent)",
+       "org": "OpenAI",
+       "score": 60.75,
+       "license": "proprietary",
+       "estimated": false,
+       "slug": "gpt-6-3-astra-persistent"
+      },
+      {
+       "rank": 7,
        "model": "Gemini 4 Neon (Xhigh)",
        "org": "Google",
-       "score": 59.1,
+       "score": 59.39,
        "license": "proprietary",
        "estimated": false,
        "slug": "gemini-4-neon"
       },
       {
-       "rank": 4,
+       "rank": 8,
+       "model": "Claude Sonnet 5.6 (Max, Default Fallback)",
+       "org": "Anthropic",
+       "score": 59.31,
+       "license": "proprietary",
+       "estimated": false,
+       "slug": "claude-sonnet-5-6"
+      },
+      {
+       "rank": 9,
        "model": "Claude Fable 5.2 (Xhigh, Default Fallback)",
        "org": "Anthropic",
-       "score": 58.99,
+       "score": 59.04,
        "license": "proprietary",
        "estimated": false,
        "slug": "claude-fable-5-2-xhigh"
       },
       {
-       "rank": 5,
+       "rank": 10,
        "model": "GPT-6.3 Astra (Xhigh)",
        "org": "OpenAI",
        "score": 58.93,
@@ -58,7 +103,25 @@
        "slug": "gpt-6-3-astra-xhigh"
       },
       {
-       "rank": 6,
+       "rank": 11,
+       "model": "Claude Opus 5.6 (Medium, Default Fallback)",
+       "org": "Anthropic",
+       "score": 58.91,
+       "license": "proprietary",
+       "estimated": false,
+       "slug": "claude-opus-5-6-medium"
+      },
+      {
+       "rank": 12,
+       "model": "Claude Opus 5.6 (Low, Default Fallback)",
+       "org": "Anthropic",
+       "score": 58.71,
+       "license": "proprietary",
+       "estimated": false,
+       "slug": "claude-opus-5-6-low"
+      },
+      {
+       "rank": 13,
        "model": "Claude Fable 5.2 (High, Default Fallback)",
        "org": "Anthropic",
        "score": 58.05,
@@ -67,7 +130,7 @@
        "slug": "claude-fable-5-2-high"
       },
       {
-       "rank": 7,
+       "rank": 14,
        "model": "GPT-6.3 Astra (High)",
        "org": "OpenAI",
        "score": 57.64,
@@ -76,76 +139,13 @@
        "slug": "gpt-6-3-astra-high"
       },
       {
-       "rank": 8,
-       "model": "Gemini 4 Neon (High)",
-       "org": "Google",
-       "score": 56.83,
-       "license": "proprietary",
-       "estimated": false,
-       "slug": "gemini-4-neon-high"
-      },
-      {
-       "rank": 9,
-       "model": "Claude Opus 5.5 (Max, Default Fallback)",
-       "org": "Anthropic",
-       "score": 55.13,
-       "license": "proprietary",
-       "estimated": false,
-       "slug": "claude-opus-5-5"
-      },
-      {
-       "rank": 10,
-       "model": "Gemini 4 Carbon (High)",
-       "org": "Google",
-       "score": 55.12,
-       "license": "proprietary",
-       "estimated": false,
-       "slug": "gemini-4-carbon"
-      },
-      {
-       "rank": 11,
-       "model": "Gemini Helium (Xhigh)",
-       "org": "Google",
-       "score": 54.76,
-       "license": "proprietary",
-       "estimated": false,
-       "slug": "gemini-helium"
-      },
-      {
-       "rank": 12,
-       "model": "GPT-6.2 Sol (Max)",
-       "org": "OpenAI",
-       "score": 53.81,
-       "license": "proprietary",
-       "estimated": false,
-       "slug": "gpt-6-2-sol"
-      },
-      {
-       "rank": 13,
-       "model": "GPT-6.3 Astra (Medium)",
-       "org": "OpenAI",
-       "score": 53.68,
-       "license": "proprietary",
-       "estimated": false,
-       "slug": "gpt-6-3-astra-medium"
-      },
-      {
-       "rank": 14,
-       "model": "Claude Opus 5.5 (Xhigh, Default Fallback)",
-       "org": "Anthropic",
-       "score": 53.57,
-       "license": "proprietary",
-       "estimated": false,
-       "slug": "claude-opus-5-5-xhigh"
-      },
-      {
        "rank": 15,
-       "model": "Claude Fable 5.2 (Medium, Default Fallback)",
+       "model": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
        "org": "Anthropic",
-       "score": 53.54,
+       "score": 57.4,
        "license": "proprietary",
        "estimated": false,
-       "slug": "claude-fable-5-2-medium"
+       "slug": "claude-sonnet-5-6-xhigh"
       }
      ]
     },
@@ -154,64 +154,100 @@
      "url": "https://artificialanalysis.ai/leaderboards/models?is_open_weights=true",
      "metric": "Artificial Analysis Intelligence Index",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (page snapshot; Intelligence Index v5.1)",
+     "data_date": "2026-12-30 (page snapshot; Intelligence Index v5.1.1)",
      "entries": [
       {
        "rank": 1,
-       "model": "Kimi K3.1 Pro",
+       "model": "Kimi K3.1 Pro (Max)",
        "org": "Kimi",
-       "score": 43.06,
+       "score": 43.16,
        "license": "open weights",
        "estimated": false,
        "slug": "kimi-k3-1-pro"
       },
       {
        "rank": 2,
+       "model": "Ling 3.3 Flash",
+       "org": "InclusionAI",
+       "score": 41.1,
+       "license": "open weights",
+       "estimated": false,
+       "slug": "ling-3-3-flash"
+      },
+      {
+       "rank": 3,
        "model": "DeepSeek V4.1 Flash 1214 (Max)",
        "org": "DeepSeek",
-       "score": 37.67,
+       "score": 39.57,
        "license": "open weights",
        "estimated": false,
        "slug": "deepseek-v4-1-flash"
       },
       {
-       "rank": 3,
-       "model": "Mistral 5 Flash (Max)",
-       "org": "Mistral",
-       "score": 36.67,
-       "license": "open weights",
-       "estimated": false,
-       "slug": "mistral-5-0-flash"
-      },
-      {
        "rank": 4,
        "model": "DeepSeek V4.1 Flash 1214 (High)",
        "org": "DeepSeek",
-       "score": 35.59,
+       "score": 37.43,
        "license": "open weights",
        "estimated": false,
        "slug": "deepseek-v4-1-flash-1214-high"
       },
       {
        "rank": 5,
+       "model": "GLM-5.4 (Max)",
+       "org": "Z.ai",
+       "score": 37.17,
+       "license": "open weights",
+       "estimated": false,
+       "slug": "glm-5-4"
+      },
+      {
+       "rank": 6,
+       "model": "Mistral 5 Flash (Max)",
+       "org": "Mistral",
+       "score": 36.74,
+       "license": "open weights",
+       "estimated": false,
+       "slug": "mistral-5-0-flash"
+      },
+      {
+       "rank": 7,
+       "model": "DeepSeek V4.1 Flash 1214 (Low)",
+       "org": "DeepSeek",
+       "score": 35.37,
+       "license": "open weights",
+       "estimated": false,
+       "slug": "deepseek-v4-1-flash-low"
+      },
+      {
+       "rank": 8,
        "model": "Amazon Ergo",
        "org": "Amazon",
-       "score": 34.83,
+       "score": 35.07,
        "license": "open weights",
        "estimated": false,
        "slug": "amazon-ergo"
       },
       {
-       "rank": 6,
+       "rank": 9,
        "model": "Mistral 5 Nano (Max)",
        "org": "Mistral",
-       "score": 33.28,
+       "score": 33.52,
        "license": "open weights",
        "estimated": false,
        "slug": "mistral-5-0-nano"
       },
       {
-       "rank": 7,
+       "rank": 10,
+       "model": "Xing4.1-flash",
+       "org": "China Telecom AI",
+       "score": 32.63,
+       "license": "open weights",
+       "estimated": false,
+       "slug": "xing4-1-flash"
+      },
+      {
+       "rank": 11,
        "model": "Tencent Hy4",
        "org": "Tencent",
        "score": 32.22,
@@ -220,7 +256,7 @@
        "slug": "tencent-hy4"
       },
       {
-       "rank": 8,
+       "rank": 12,
        "model": "Muse Glimmer 1.5 (Xhigh)",
        "org": "Meta",
        "score": 30.96,
@@ -229,16 +265,7 @@
        "slug": "muse-glimmer-1-5"
       },
       {
-       "rank": 9,
-       "model": "Ling 3.2 Flash",
-       "org": "InclusionAI",
-       "score": 29.47,
-       "license": "open weights",
-       "estimated": false,
-       "slug": "ling-3-2-flash"
-      },
-      {
-       "rank": 10,
+       "rank": 13,
        "model": "ERNIE 5.5 Flash Preview",
        "org": "Baidu",
        "score": 28.91,
@@ -247,49 +274,22 @@
        "slug": "ernie-5-5-flash"
       },
       {
-       "rank": 11,
+       "rank": 14,
        "model": "Inkling 2 Small",
        "org": "Thinking Machines",
-       "score": 27.76,
+       "score": 27.88,
        "license": "open weights",
        "estimated": false,
        "slug": "inkling-2-small"
       },
       {
-       "rank": 12,
+       "rank": 15,
        "model": "MiMo-V2.6-Pro",
        "org": "Xiaomi",
-       "score": 27.43,
+       "score": 27.48,
        "license": "open weights",
        "estimated": false,
        "slug": "mimo-v2-6-pro"
-      },
-      {
-       "rank": 13,
-       "model": "GLM-5.3-Flash (Max)",
-       "org": "Z.ai",
-       "score": 25.9,
-       "license": "open weights",
-       "estimated": false,
-       "slug": "glm-5-3-flash"
-      },
-      {
-       "rank": 14,
-       "model": "Mistral Large 4 (High)",
-       "org": "Mistral",
-       "score": 24.4,
-       "license": "open weights",
-       "estimated": false,
-       "slug": "mistral-large-4"
-      },
-      {
-       "rank": 15,
-       "model": "Qwen4 35B A3B (Xhigh)",
-       "org": "Alibaba",
-       "score": 23.92,
-       "license": "open weights",
-       "estimated": false,
-       "slug": "qwen4-35b-a3b"
       }
      ]
     },
@@ -298,7 +298,7 @@
      "url": "https://artificialanalysis.ai/agents/coding-agents",
      "metric": "AA Coding Agent Index (FrontierCode-AA 2.0, Terminal-Bench 4.1, SWE-Atlas-QnA-AA), %",
      "higher_is_better": true,
-     "data_date": "2026-12-21",
+     "data_date": "2026-12-30",
      "note": "AA no longer publishes a separate per-LLM Coding Index; /models/capabilities/coding redirects here. Entries are harness+model pairs.",
      "entries": [
       {
@@ -325,16 +325,46 @@
       },
       {
        "rank": 3,
+       "model": "Claude Code - Claude Opus 5.6 (max)",
+       "org": "Anthropic",
+       "model_orgs": [
+        "Anthropic"
+       ],
+       "score": 59.8,
+       "license": "proprietary"
+      },
+      {
+       "rank": 4,
+       "model": "Claude Code - Claude Opus 5.6 (xhigh)",
+       "org": "Anthropic",
+       "model_orgs": [
+        "Anthropic"
+       ],
+       "score": 59.7,
+       "license": "proprietary"
+      },
+      {
+       "rank": 5,
        "model": "Antigravity CLI - Gemini 4 Neon (xhigh)",
        "org": "Google",
        "model_orgs": [
         "Google"
        ],
-       "score": 58.6,
+       "score": 58.8,
        "license": "proprietary"
       },
       {
-       "rank": 4,
+       "rank": 6,
+       "model": "Claude Code - Claude Opus 5.6 (high)",
+       "org": "Anthropic",
+       "model_orgs": [
+        "Anthropic"
+       ],
+       "score": 58.7,
+       "license": "proprietary"
+      },
+      {
+       "rank": 7,
        "model": "Claude Code - Claude Fable 5.2 (xhigh)",
        "org": "Anthropic",
        "model_orgs": [
@@ -344,7 +374,7 @@
        "license": "proprietary"
       },
       {
-       "rank": 5,
+       "rank": 8,
        "model": "Devin Fusion CLI - Claude Opus 5.5 Max + GPT-6 Luna High",
        "org": "Cognition",
        "model_orgs": [
@@ -355,7 +385,7 @@
        "license": "proprietary"
       },
       {
-       "rank": 6,
+       "rank": 9,
        "model": "Claude Code - Claude Fable 5.2 (high)",
        "org": "Anthropic",
        "model_orgs": [
@@ -365,7 +395,7 @@
        "license": "proprietary"
       },
       {
-       "rank": 7,
+       "rank": 10,
        "model": "Claude Code - Claude Opus 5.5 (max)",
        "org": "Anthropic",
        "model_orgs": [
@@ -375,83 +405,53 @@
        "license": "proprietary"
       },
       {
-       "rank": 8,
+       "rank": 11,
+       "model": "Claude Code - Claude Opus 5.6 (medium)",
+       "org": "Anthropic",
+       "model_orgs": [
+        "Anthropic"
+       ],
+       "score": 57.6,
+       "license": "proprietary"
+      },
+      {
+       "rank": 12,
+       "model": "Claude Code - Claude Opus 5.6 (low)",
+       "org": "Anthropic",
+       "model_orgs": [
+        "Anthropic"
+       ],
+       "score": 57.5,
+       "license": "proprietary"
+      },
+      {
+       "rank": 13,
+       "model": "Claude Code - Claude Sonnet 5.6 (max)",
+       "org": "Anthropic",
+       "model_orgs": [
+        "Anthropic"
+       ],
+       "score": 57.3,
+       "license": "proprietary"
+      },
+      {
+       "rank": 14,
+       "model": "Claude Code - Claude Sonnet 5.6 (xhigh)",
+       "org": "Anthropic",
+       "model_orgs": [
+        "Anthropic"
+       ],
+       "score": 57.2,
+       "license": "proprietary"
+      },
+      {
+       "rank": 15,
        "model": "Claude Code - Claude Sonnet 5.5 (max)",
        "org": "Anthropic",
        "model_orgs": [
         "Anthropic"
        ],
        "score": 56.3,
-       "license": "proprietary"
-      },
-      {
-       "rank": 9,
-       "model": "Claude Code - Claude Fable 5.2 (max)",
-       "org": "Anthropic",
-       "model_orgs": [
-        "Anthropic"
-       ],
-       "score": 55.7,
-       "license": "proprietary"
-      },
-      {
-       "rank": 10,
-       "model": "Antigravity CLI - Gemini 4 Carbon (high)",
-       "org": "Google",
-       "model_orgs": [
-        "Google"
-       ],
-       "score": 55.5,
-       "license": "proprietary"
-      },
-      {
-       "rank": 11,
-       "model": "Codex - GPT-6.3 Astra (max)",
-       "org": "OpenAI",
-       "model_orgs": [
-        "OpenAI"
-       ],
-       "score": 55.3,
-       "license": "proprietary"
-      },
-      {
-       "rank": 12,
-       "model": "Antigravity CLI - Gemini 4 Neon (high)",
-       "org": "Google",
-       "model_orgs": [
-        "Google"
-       ],
-       "score": 55.2,
-       "license": "proprietary"
-      },
-      {
-       "rank": 13,
-       "model": "Muse Code - Muse Wonder Full (max)",
-       "org": "Meta",
-       "model_orgs": [
-        "Meta"
-       ],
-       "score": 54.5,
-       "license": "proprietary"
-      },
-      {
-       "rank": 14,
-       "model": "Codex - GPT-6.3 Astra (xhigh)",
-       "org": "OpenAI",
-       "model_orgs": [
-        "OpenAI"
-       ],
-       "score": 53.6,
-       "license": "proprietary"
-      },
-      {
-       "rank": 15,
-       "model": "Codex - GPT-6.3 Astra (high)",
-       "org": "OpenAI",
-       "model_orgs": [
-        "OpenAI"
-       ],
-       "score": 53.6,
        "license": "proprietary"
       }
      ]
@@ -461,18 +461,18 @@
      "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
      "metric": "Elo (blind arena votes)",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (page snapshot)",
+     "data_date": "2026-12-30 (page snapshot)",
      "entries": [
       {
        "rank": 1,
        "model": "GPT Image 2.6 Sunburst (max)",
        "org": "OpenAI",
-       "score": 1265.7,
+       "score": 1265.4,
        "ci95": [
-        1252.7,
-        1278.7
+        1252.42,
+        1278.42
        ],
-       "appearances": 6265,
+       "appearances": 6391,
        "release_date": "2026-11-04",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -480,12 +480,12 @@
        "rank": 2,
        "model": "GPT Image 2.6 Flare (max)",
        "org": "OpenAI",
-       "score": 1227.8,
+       "score": 1228.9,
        "ci95": [
-        1216.78,
-        1238.78
+        1217.86,
+        1239.86
        ],
-       "appearances": 8156,
+       "appearances": 8303,
        "release_date": "2026-11-04",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -493,12 +493,12 @@
        "rank": 3,
        "model": "GPT Image 2.5 Sunburst (max)",
        "org": "OpenAI",
-       "score": 1227.3,
+       "score": 1228.6,
        "ci95": [
-        1217.35,
-        1237.35
+        1218.61,
+        1238.61
        ],
-       "appearances": 14591,
+       "appearances": 14711,
        "release_date": "2026-09-08",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -506,12 +506,12 @@
        "rank": 4,
        "model": "GPT Image 2.5 Flare (max)",
        "org": "OpenAI",
-       "score": 1212.9,
+       "score": 1214.1,
        "ci95": [
-        1202.94,
-        1222.94
+        1204.12,
+        1224.12
        ],
-       "appearances": 13967,
+       "appearances": 14110,
        "release_date": "2026-09-08",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -519,12 +519,12 @@
        "rank": 5,
        "model": "Nano Banana 3",
        "org": "Google",
-       "score": 1212.7,
+       "score": 1213.5,
        "ci95": [
-        1199.7,
-        1225.7
+        1200.55,
+        1226.55
        ],
-       "appearances": 5354,
+       "appearances": 5504,
        "release_date": "2026-12-08",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -532,12 +532,12 @@
        "rank": 6,
        "model": "MAI-Image-2.7",
        "org": "Microsoft AI",
-       "score": 1205.8,
+       "score": 1206.0,
        "ci95": [
-        1193.83,
-        1217.83
+        1193.95,
+        1217.95
        ],
-       "appearances": 6373,
+       "appearances": 6512,
        "release_date": "2026-11-17",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -545,117 +545,117 @@
        "rank": 7,
        "model": "GPT Image 2 (high)",
        "org": "OpenAI",
-       "score": 1198.5,
+       "score": 1199.5,
        "ci95": [
-        1187.48,
-        1209.48
+        1188.5,
+        1210.5
        ],
-       "appearances": 14462,
+       "appearances": 14598,
        "release_date": "2026-04-21",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 8,
-       "model": "FLUX 3.1 Image (Fast)",
-       "org": "Black Forest Labs",
-       "score": 1185.1,
+       "model": "Qwen-Image-3.5",
+       "org": "Alibaba",
+       "score": 1189.5,
        "ci95": [
-        1173.06,
-        1197.06
+        1177.54,
+        1201.54
        ],
-       "appearances": 6577,
-       "release_date": "2026-12-03",
+       "appearances": 6103,
+       "release_date": "2026-12-29",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 9,
-       "model": "FLUX 3.1 Image (Quality)",
-       "org": "Black Forest Labs",
-       "score": 1182.4,
+       "model": "Muse Image 2",
+       "org": "Meta",
+       "score": 1185.7,
        "ci95": [
-        1170.42,
-        1194.42
+        1170.73,
+        1200.73
        ],
-       "appearances": 6630,
-       "release_date": "2026-12-03",
+       "appearances": 3212,
+       "release_date": "2026-12-16",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 10,
-       "model": "Kling Image 4.0",
-       "org": "KlingAI",
-       "score": 1177.2,
+       "model": "FLUX 3.1 Image (Fast)",
+       "org": "Black Forest Labs",
+       "score": 1185.4,
        "ci95": [
-        1165.15,
-        1189.15
+        1173.44,
+        1197.44
        ],
-       "appearances": 6467,
-       "release_date": "2026-11-17",
+       "appearances": 6718,
+       "release_date": "2026-12-03",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 11,
-       "model": "Nano Banana 2.1",
-       "org": "Google",
-       "score": 1170.9,
+       "model": "FLUX 3.1 Image (Quality)",
+       "org": "Black Forest Labs",
+       "score": 1183.0,
        "ci95": [
-        1159.87,
-        1181.87
+        1170.96,
+        1194.96
        ],
-       "appearances": 7695,
-       "release_date": "2026-10-06",
+       "appearances": 6782,
+       "release_date": "2026-12-03",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 12,
-       "model": "MAI-Image-2.6",
-       "org": "Microsoft AI",
-       "score": 1168.2,
+       "model": "Kling Image 4.0",
+       "org": "KlingAI",
+       "score": 1178.4,
        "ci95": [
-        1157.15,
-        1179.15
+        1167.36,
+        1189.36
        ],
-       "appearances": 9906,
-       "release_date": "2026-08-10",
-       "license": "proprietary/closed (no open-weights link shown)"
-      },
-      {
-       "rank": 13,
-       "model": "Grok Imagine Image 2.0",
-       "org": "SpaceXAI",
-       "score": 1164.7,
-       "ci95": [
-        1153.72,
-        1175.72
-       ],
-       "appearances": 8912,
-       "release_date": "2026-08-07",
-       "license": "proprietary/closed (no open-weights link shown)"
-      },
-      {
-       "rank": 14,
-       "model": "MAI-Image-2.7-Flash",
-       "org": "Microsoft AI",
-       "score": 1160.5,
-       "ci95": [
-        1149.45,
-        1171.45
-       ],
-       "appearances": 6917,
+       "appearances": 6621,
        "release_date": "2026-11-17",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
-       "rank": 15,
-       "model": "Canva Craft",
-       "org": "Canva",
-       "score": 1155.6,
+       "rank": 13,
+       "model": "Nano Banana 2.1",
+       "org": "Google",
+       "score": 1169.4,
        "ci95": [
-        1143.57,
-        1167.57
+        1158.44,
+        1180.44
        ],
-       "appearances": 6286,
-       "release_date": "2026-10-22",
+       "appearances": 7831,
+       "release_date": "2026-10-06",
+       "license": "proprietary/closed (no open-weights link shown)"
+      },
+      {
+       "rank": 14,
+       "model": "MAI-Image-2.6",
+       "org": "Microsoft AI",
+       "score": 1168.8,
+       "ci95": [
+        1157.77,
+        1179.77
+       ],
+       "appearances": 10045,
+       "release_date": "2026-08-10",
+       "license": "proprietary/closed (no open-weights link shown)"
+      },
+      {
+       "rank": 15,
+       "model": "Grok Imagine Image 2.0",
+       "org": "SpaceXAI",
+       "score": 1166,
+       "ci95": [
+        1155,
+        1177
+       ],
+       "appearances": 9050,
+       "release_date": "2026-08-07",
        "license": "proprietary/closed (no open-weights link shown)"
       }
      ]
@@ -665,18 +665,18 @@
      "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
      "metric": "Elo (blind arena votes)",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (page snapshot)",
+     "data_date": "2026-12-30 (page snapshot)",
      "entries": [
       {
        "rank": 1,
        "model": "Ming-Image-0.2-Design",
        "org": "InclusionAI",
-       "score": 1093.0,
+       "score": 1094.5,
        "ci95": [
-        1081.03,
-        1105.03
+        1082.45,
+        1106.45
        ],
-       "appearances": 5610,
+       "appearances": 5764,
        "release_date": "2026-11-25",
        "license": "open weights: https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
       },
@@ -689,7 +689,7 @@
         1051.25,
         1077.25
        ],
-       "appearances": 4214,
+       "appearances": 4365,
        "release_date": "2026-11-10",
        "license": "open weights: https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
       },
@@ -697,12 +697,12 @@
        "rank": 3,
        "model": "Qwen-Image-2.1",
        "org": "Alibaba",
-       "score": 1045.3,
+       "score": 1045.8,
        "ci95": [
-        1034.34,
-        1056.34
+        1034.75,
+        1056.75
        ],
-       "appearances": 7236,
+       "appearances": 7390,
        "release_date": "2026-09-20",
        "license": "open weights: https://huggingface.co/Qwen/Qwen-Image-2.1"
       },
@@ -710,12 +710,12 @@
        "rank": 4,
        "model": "FLUX 3 Image Klein",
        "org": "Black Forest Labs",
-       "score": 1038.0,
+       "score": 1037.4,
        "ci95": [
-        1027.03,
-        1049.03
+        1026.42,
+        1048.42
        ],
-       "appearances": 6709,
+       "appearances": 6852,
        "release_date": "2026-10-15",
        "license": "open weights: https://huggingface.co/black-forest-labs/flux-3-image-klein"
       },
@@ -723,12 +723,12 @@
        "rank": 5,
        "model": "Fibo 2.0",
        "org": "Bria",
-       "score": 1036.3,
+       "score": 1035.9,
        "ci95": [
-        1025.34,
-        1047.34
+        1024.89,
+        1046.89
        ],
-       "appearances": 6610,
+       "appearances": 6737,
        "release_date": "2026-10-20",
        "license": "open weights: https://huggingface.co/briaai/Fibo-2.0-dev"
       },
@@ -736,12 +736,12 @@
        "rank": 6,
        "model": "Ideogram 4.0 (Quality)",
        "org": "Ideogram",
-       "score": 1024.4,
+       "score": 1023.9,
        "ci95": [
-        1014.3900000000001,
-        1034.39
+        1014.8600000000001,
+        1032.86
        ],
-       "appearances": 12156,
+       "appearances": 12289,
        "release_date": "2026-06-03",
        "license": "open weights: https://huggingface.co/collections/ideogram-ai/ideogram-4"
       },
@@ -749,12 +749,12 @@
        "rank": 7,
        "model": "Ming-Image-0.1-Design",
        "org": "InclusionAI",
-       "score": 1001.8,
+       "score": 1002.5,
        "ci95": [
-        992.77,
-        1010.77
+        993.52,
+        1011.52
        ],
-       "appearances": 21706,
+       "appearances": 21857,
        "release_date": "2026-09-22",
        "license": "open weights: https://huggingface.co/inclusionAI/Ming-Image-0.1-Design"
       },
@@ -762,12 +762,12 @@
        "rank": 8,
        "model": "Ideogram 4.0",
        "org": "Ideogram",
-       "score": 1001.5,
+       "score": 1000.9,
        "ci95": [
-        991.45,
-        1011.45
+        991.89,
+        1009.89
        ],
-       "appearances": 11573,
+       "appearances": 11698,
        "release_date": "2026-06-03",
        "license": "open weights: https://huggingface.co/collections/ideogram-ai/ideogram-4"
       },
@@ -780,7 +780,7 @@
         1000,
         1000
        ],
-       "appearances": 19599,
+       "appearances": 19737,
        "release_date": "2025-11-25",
        "license": "open weights: https://huggingface.co/black-forest-labs/FLUX.2-dev"
       },
@@ -788,12 +788,12 @@
        "rank": 10,
        "model": "FLUX.2 [dev] Turbo",
        "org": "Fal",
-       "score": 998.5,
+       "score": 999.5,
        "ci95": [
-        988.5,
-        1008.5
+        989.5,
+        1009.5
        ],
-       "appearances": 7840,
+       "appearances": 7977,
        "release_date": "2025-12-21",
        "license": "open weights: https://huggingface.co/fal/FLUX.2-dev-Turbo"
       },
@@ -801,12 +801,12 @@
        "rank": 11,
        "model": "Cosmos3-Super-Text2Image (agentic)",
        "org": "NVIDIA",
-       "score": 996,
+       "score": 996.9,
        "ci95": [
-        987,
-        1005
+        987.91,
+        1005.91
        ],
-       "appearances": 13083,
+       "appearances": 13248,
        "release_date": "2026-05-31",
        "license": "open weights: https://huggingface.co/nvidia/Cosmos3-Super-Text2Image"
       },
@@ -814,51 +814,51 @@
        "rank": 12,
        "model": "Cosmos3-Super-Text2Image",
        "org": "NVIDIA",
-       "score": 985.6,
+       "score": 986.4,
        "ci95": [
-        975.57,
-        995.57
+        977.44,
+        995.44
        ],
-       "appearances": 12395,
+       "appearances": 12537,
        "release_date": "2026-05-31",
        "license": "open weights: https://huggingface.co/nvidia/Cosmos3-Super-Text2Image"
       },
       {
        "rank": 13,
-       "model": "Ideogram 4.0 Fast (Quality)",
+       "model": "Ideogram 4.0 Instant",
        "org": "Fal",
-       "score": 983.6,
+       "score": 983.3,
        "ci95": [
-        972.59,
-        994.59
+        972.28,
+        994.28
        ],
-       "appearances": 7456,
+       "appearances": 7196,
        "release_date": "2026-07-13",
-       "license": "open weights: https://huggingface.co/fal/ideogram-v4-fast"
+       "license": "open weights: https://huggingface.co/fal/ideogram-v4-instant"
       },
       {
        "rank": 14,
-       "model": "Ideogram 4.0 Instant",
+       "model": "Ideogram 4.0 Fast (Quality)",
        "org": "Fal",
-       "score": 983.2,
+       "score": 983.1,
        "ci95": [
-        972.17,
-        994.17
+        972.15,
+        994.15
        ],
-       "appearances": 7041,
+       "appearances": 7607,
        "release_date": "2026-07-13",
-       "license": "open weights: https://huggingface.co/fal/ideogram-v4-instant"
+       "license": "open weights: https://huggingface.co/fal/ideogram-v4-fast"
       },
       {
        "rank": 15,
        "model": "FLUX.2 [dev] Flash",
        "org": "Fal",
-       "score": 980.8,
+       "score": 981.4,
        "ci95": [
-        969.78,
-        991.78
+        970.35,
+        992.35
        ],
-       "appearances": 6903,
+       "appearances": 7065,
        "release_date": "2025-12-21",
        "license": "open weights: https://huggingface.co/fal/FLUX.2-dev-Turbo"
       }
@@ -869,18 +869,18 @@
      "url": "https://artificialanalysis.ai/image/leaderboard/editing",
      "metric": "Elo (blind arena votes)",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (page snapshot)",
+     "data_date": "2026-12-30 (page snapshot)",
      "entries": [
       {
        "rank": 1,
        "model": "MAI-Image-2.7",
        "org": "Microsoft AI",
-       "score": 1219.4,
+       "score": 1219.2,
        "ci95": [
-        1206.38,
-        1232.38
+        1207.21,
+        1231.21
        ],
-       "appearances": 6670,
+       "appearances": 6977,
        "release_date": "2026-11-17",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -888,12 +888,12 @@
        "rank": 2,
        "model": "GPT Image 2.6 Sunburst (max)",
        "org": "OpenAI",
-       "score": 1212.3,
+       "score": 1214.5,
        "ci95": [
-        1200.27,
-        1224.27
+        1202.5,
+        1226.5
        ],
-       "appearances": 7835,
+       "appearances": 8093,
        "release_date": "2026-11-04",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -901,12 +901,12 @@
        "rank": 3,
        "model": "GPT Image 2.5 Sunburst (max)",
        "org": "OpenAI",
-       "score": 1206.3,
+       "score": 1207.3,
        "ci95": [
-        1196.33,
-        1216.33
+        1197.27,
+        1217.27
        ],
-       "appearances": 20260,
+       "appearances": 20533,
        "release_date": "2026-09-08",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -914,156 +914,156 @@
        "rank": 4,
        "model": "GPT Image 2.6 Flare (max)",
        "org": "OpenAI",
-       "score": 1206.2,
+       "score": 1207.2,
        "ci95": [
-        1194.19,
-        1218.19
+        1195.15,
+        1219.15
        ],
-       "appearances": 8094,
+       "appearances": 8402,
        "release_date": "2026-11-04",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 5,
-       "model": "GPT Image 2.5 Flare (max)",
-       "org": "OpenAI",
-       "score": 1189.9,
+       "model": "Qwen-Image-3.5",
+       "org": "Alibaba",
+       "score": 1195.9,
        "ci95": [
-        1179.94,
-        1199.94
+        1183.9,
+        1207.9
        ],
-       "appearances": 21112,
-       "release_date": "2026-09-08",
+       "appearances": 6104,
+       "release_date": "2026-12-29",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 6,
-       "model": "Nano Banana 3",
-       "org": "Google",
-       "score": 1189.2,
+       "model": "GPT Image 2.5 Flare (max)",
+       "org": "OpenAI",
+       "score": 1190.8,
        "ci95": [
-        1176.22,
-        1202.22
+        1180.8,
+        1200.8
        ],
-       "appearances": 5606,
-       "release_date": "2026-12-08",
+       "appearances": 21409,
+       "release_date": "2026-09-08",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 7,
-       "model": "Kling Image 4.0",
-       "org": "KlingAI",
-       "score": 1181.4,
+       "model": "Nano Banana 3",
+       "org": "Google",
+       "score": 1190.1,
        "ci95": [
-        1169.44,
-        1193.44
+        1177.09,
+        1203.09
        ],
-       "appearances": 6976,
-       "release_date": "2026-11-17",
+       "appearances": 5921,
+       "release_date": "2026-12-08",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 8,
        "model": "MAI-Image-2.7-Flash",
        "org": "Microsoft AI",
-       "score": 1180.7,
+       "score": 1180.6,
        "ci95": [
-        1168.7,
-        1192.7
+        1168.61,
+        1192.61
        ],
-       "appearances": 7168,
+       "appearances": 7469,
        "release_date": "2026-11-17",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 9,
-       "model": "FLUX 3.1 Image (Quality)",
-       "org": "Black Forest Labs",
-       "score": 1168.0,
+       "model": "Kling Image 4.0",
+       "org": "KlingAI",
+       "score": 1180.3,
        "ci95": [
-        1156.05,
-        1180.05
+        1168.26,
+        1192.26
        ],
-       "appearances": 7067,
-       "release_date": "2026-12-03",
+       "appearances": 7301,
+       "release_date": "2026-11-17",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 10,
-       "model": "FLUX 3.1 Image (Fast)",
+       "model": "FLUX 3.1 Image (Quality)",
        "org": "Black Forest Labs",
-       "score": 1161.8,
+       "score": 1166.5,
        "ci95": [
-        1149.78,
-        1173.78
+        1154.53,
+        1178.53
        ],
-       "appearances": 6893,
+       "appearances": 7375,
        "release_date": "2026-12-03",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 11,
-       "model": "Krea 3 (Ultra)",
-       "org": "Krea",
-       "score": 1157.8,
+       "model": "FLUX 3.1 Image (Fast)",
+       "org": "Black Forest Labs",
+       "score": 1162.8,
        "ci95": [
-        1145.76,
-        1169.76
+        1150.81,
+        1174.81
        ],
-       "appearances": 7405,
-       "release_date": "2026-10-15",
+       "appearances": 7179,
+       "release_date": "2026-12-03",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 12,
-       "model": "MAI-Image-2.6",
-       "org": "Microsoft AI",
-       "score": 1154.8,
+       "model": "Muse Image 2",
+       "org": "Meta",
+       "score": 1160.7,
        "ci95": [
-        1143.84,
-        1165.84
+        1145.67,
+        1175.67
        ],
-       "appearances": 18698,
-       "release_date": "2026-08-10",
+       "appearances": 3482,
+       "release_date": "2026-12-16",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 13,
-       "model": "Seedream 5.5",
-       "org": "ByteDance Seed",
-       "score": 1154.5,
+       "model": "Krea 3 (Ultra)",
+       "org": "Krea",
+       "score": 1157.9,
        "ci95": [
-        1142.55,
-        1166.55
+        1145.9,
+        1169.9
        ],
-       "appearances": 6394,
-       "release_date": "2026-11-09",
+       "appearances": 7687,
+       "release_date": "2026-10-15",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 14,
-       "model": "Nano Banana 2.1",
-       "org": "Google",
-       "score": 1149.7,
+       "model": "MAI-Image-2.6",
+       "org": "Microsoft AI",
+       "score": 1154.2,
        "ci95": [
-        1138.68,
-        1160.68
+        1143.17,
+        1165.17
        ],
-       "appearances": 8853,
-       "release_date": "2026-10-06",
+       "appearances": 18994,
+       "release_date": "2026-08-10",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 15,
-       "model": "MAI-Image-2.6-Flash",
-       "org": "Microsoft AI",
-       "score": 1146.9,
+       "model": "Seedream 5.5",
+       "org": "ByteDance Seed",
+       "score": 1153.4,
        "ci95": [
-        1135.91,
-        1157.91
+        1141.37,
+        1165.37
        ],
-       "appearances": 12767,
-       "release_date": "2026-09-04",
+       "appearances": 6707,
+       "release_date": "2026-11-09",
        "license": "proprietary/closed (no open-weights link shown)"
       }
      ]
@@ -1073,18 +1073,18 @@
      "url": "https://artificialanalysis.ai/image/leaderboard/editing",
      "metric": "Elo (blind arena votes)",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (page snapshot)",
+     "data_date": "2026-12-30 (page snapshot)",
      "entries": [
       {
        "rank": 1,
        "model": "H3-Image",
        "org": "MiniMax",
-       "score": 1129.3,
+       "score": 1130.7,
        "ci95": [
-        1115.3,
-        1143.3
+        1117.66,
+        1143.66
        ],
-       "appearances": 4573,
+       "appearances": 4870,
        "release_date": "2026-11-10",
        "license": "open weights: https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
       },
@@ -1092,12 +1092,12 @@
        "rank": 2,
        "model": "Fibo 2.0",
        "org": "Bria",
-       "score": 1088.0,
+       "score": 1088.5,
        "ci95": [
-        1076.01,
-        1100.01
+        1076.46,
+        1100.46
        ],
-       "appearances": 7029,
+       "appearances": 7312,
        "release_date": "2026-10-20",
        "license": "open weights: https://huggingface.co/briaai/Fibo-2.0-dev"
       },
@@ -1105,12 +1105,12 @@
        "rank": 3,
        "model": "Qwen-Image-2.1",
        "org": "Alibaba",
-       "score": 1083.5,
+       "score": 1081.5,
        "ci95": [
-        1071.46,
-        1095.46
+        1070.55,
+        1092.55
        ],
-       "appearances": 8334,
+       "appearances": 8637,
        "release_date": "2026-09-20",
        "license": "open weights: https://huggingface.co/Qwen/Qwen-Image-2.1"
       },
@@ -1118,12 +1118,12 @@
        "rank": 4,
        "model": "FLUX 3 Image Klein",
        "org": "Black Forest Labs",
-       "score": 1063.2,
+       "score": 1063.7,
        "ci95": [
-        1051.17,
-        1075.17
+        1051.68,
+        1075.68
        ],
-       "appearances": 6904,
+       "appearances": 7216,
        "release_date": "2026-10-15",
        "license": "open weights: https://huggingface.co/black-forest-labs/flux-3-image-klein"
       },
@@ -1131,12 +1131,12 @@
        "rank": 5,
        "model": "FLUX.2 [dev] Turbo",
        "org": "Fal",
-       "score": 1011.2,
+       "score": 1010.9,
        "ci95": [
-        997.1799999999998,
-        1025.18
+        996.9099999999999,
+        1024.91
        ],
-       "appearances": 4584,
+       "appearances": 4885,
        "release_date": "2025-12-21",
        "license": "open weights: https://huggingface.co/fal/FLUX.2-dev-Turbo"
       },
@@ -1144,12 +1144,12 @@
        "rank": 6,
        "model": "FLUX.2 [klein] 9B",
        "org": "Black Forest Labs",
-       "score": 1009.6,
+       "score": 1008.1,
        "ci95": [
-        998.61,
-        1020.61
+        997.14,
+        1019.14
        ],
-       "appearances": 9119,
+       "appearances": 9404,
        "release_date": "2026-01-15",
        "license": "open weights: https://huggingface.co/black-forest-labs/FLUX.2-klein-9B"
       },
@@ -1157,12 +1157,12 @@
        "rank": 7,
        "model": "FLUX.2 [dev] Flash",
        "org": "Fal",
-       "score": 1005.4,
+       "score": 1003.8,
        "ci95": [
-        991.39,
-        1019.39
+        989.82,
+        1017.82
        ],
-       "appearances": 4615,
+       "appearances": 4879,
        "release_date": "2025-12-21",
        "license": "open weights: https://huggingface.co/fal/FLUX.2-dev-Turbo"
       },
@@ -1175,7 +1175,7 @@
         1000,
         1000
        ],
-       "appearances": 10895,
+       "appearances": 11210,
        "release_date": "2025-11-25",
        "license": "open weights: https://huggingface.co/black-forest-labs/FLUX.2-dev"
       },
@@ -1183,12 +1183,12 @@
        "rank": 9,
        "model": "FLUX.2 [klein] 4B",
        "org": "Black Forest Labs",
-       "score": 934,
+       "score": 934.8,
        "ci95": [
-        920,
-        948
+        920.82,
+        948.82
        ],
-       "appearances": 5562,
+       "appearances": 5878,
        "release_date": "2026-01-15",
        "license": "open weights: https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
       }
@@ -1199,201 +1199,201 @@
      "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
      "metric": "Elo (blind arena votes)",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (page snapshot)",
+     "data_date": "2026-12-30 (page snapshot)",
      "entries": [
       {
        "rank": 1,
-       "model": "Muse Video 2 (720p)",
-       "org": "Meta",
-       "score": 1259.5,
+       "model": "Kling 4.5 Preview",
+       "org": "KlingAI",
+       "score": 1270.3,
        "ci95": [
-        1246.52,
-        1272.52
+        1256.34,
+        1284.34
        ],
-       "appearances": 6090,
-       "release_date": "2026-12-16",
+       "appearances": 4963,
+       "release_date": "2026-12-14",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 2,
-       "model": "PixVerse V7",
-       "org": "PixVerse",
-       "score": 1209.0,
+       "model": "Muse Video 2 (720p)",
+       "org": "Meta",
+       "score": 1261.6,
        "ci95": [
-        1196.04,
-        1222.04
+        1248.58,
+        1274.58
        ],
-       "appearances": 5755,
-       "release_date": "2026-12-15",
+       "appearances": 6425,
+       "release_date": "2026-12-16",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 3,
-       "model": "HappyWan",
-       "org": "Alibaba",
-       "score": 1197.0,
+       "model": "Dreamina Seedance 2.6",
+       "org": "ByteDance Seed",
+       "score": 1236.2,
        "ci95": [
-        1183.04,
-        1211.04
+        1222.22,
+        1250.22
        ],
-       "appearances": 4154,
-       "release_date": "2026-12-07",
+       "appearances": 4603,
+       "release_date": "2026-12-16",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 4,
-       "model": "Agnes Video 3.0 Preview",
-       "org": "Sapiens AI",
-       "score": 1173.7,
+       "model": "PixVerse V7",
+       "org": "PixVerse",
+       "score": 1207.4,
        "ci95": [
-        1161.73,
-        1185.73
+        1194.4,
+        1220.4
        ],
-       "appearances": 7273,
-       "release_date": "2026-12-08",
+       "appearances": 6080,
+       "release_date": "2026-12-15",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 5,
-       "model": "Utopai X",
-       "org": "Utopai Studios",
-       "score": 1171.4,
+       "model": "HappyWan",
+       "org": "Alibaba",
+       "score": 1195.4,
        "ci95": [
-        1160.38,
-        1182.38
+        1181.37,
+        1209.37
        ],
-       "appearances": 10173,
-       "release_date": "2026-09-30",
+       "appearances": 4485,
+       "release_date": "2026-12-07",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 6,
-       "model": "Wan 3.0",
-       "org": "Alibaba",
-       "score": 1169.3,
+       "model": "Agnes Video 3.0 Preview",
+       "org": "Sapiens AI",
+       "score": 1174.9,
        "ci95": [
-        1158.29,
-        1180.29
+        1162.89,
+        1186.89
        ],
-       "appearances": 10785,
-       "release_date": "2026-08-19",
+       "appearances": 7571,
+       "release_date": "2026-12-08",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 7,
+       "model": "Utopai X",
+       "org": "Utopai Studios",
+       "score": 1172.8,
+       "ci95": [
+        1161.85,
+        1183.85
+       ],
+       "appearances": 10521,
+       "release_date": "2026-09-30",
+       "license": "proprietary/closed (no open-weights link shown)"
+      },
+      {
+       "rank": 8,
+       "model": "Wan 3.0",
+       "org": "Alibaba",
+       "score": 1169.5,
+       "ci95": [
+        1158.46,
+        1180.46
+       ],
+       "appearances": 11122,
+       "release_date": "2026-08-19",
+       "license": "proprietary/closed (no open-weights link shown)"
+      },
+      {
+       "rank": 9,
        "model": "MiniMax H3 (768p)",
        "org": "MiniMax",
-       "score": 1161.2,
+       "score": 1160.9,
        "ci95": [
-        1150.15,
-        1172.15
+        1149.94,
+        1171.94
        ],
-       "appearances": 10907,
+       "appearances": 11276,
        "release_date": "2026-07-30",
        "license": "open weights: https://huggingface.co/MiniMaxAI/MiniMax-H3"
       },
       {
-       "rank": 8,
+       "rank": 10,
        "model": "Hyperflow H3",
        "org": "Video Rebirth",
-       "score": 1155.9,
+       "score": 1155.3,
        "ci95": [
-        1143.89,
-        1167.89
+        1144.28,
+        1166.28
        ],
-       "appearances": 7531,
+       "appearances": 7877,
        "release_date": "2026-09-17",
        "license": "open weights: https://huggingface.co/videorebirth/hyperflow"
       },
       {
-       "rank": 9,
+       "rank": 11,
        "model": "Dreamina Seedance 2.5",
        "org": "ByteDance Seed",
-       "score": 1151.4,
+       "score": 1151.8,
        "ci95": [
-        1140.39,
-        1162.39
+        1140.8,
+        1162.8
        ],
-       "appearances": 10831,
+       "appearances": 11157,
        "release_date": "2026-07-31",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
-       "rank": 10,
+       "rank": 12,
        "model": "FLUX 3 Max",
        "org": "Fal",
-       "score": 1148.6,
+       "score": 1150.5,
        "ci95": [
-        1136.59,
-        1160.59
+        1138.51,
+        1162.51
        ],
-       "appearances": 7233,
+       "appearances": 7582,
        "release_date": "2026-10-19",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
-       "rank": 11,
-       "model": "MAGI-2",
-       "org": "Sand.ai",
-       "score": 1148.5,
-       "ci95": [
-        1136.54,
-        1160.54
-       ],
-       "appearances": 7020,
-       "release_date": "2026-11-24",
-       "license": "proprietary/closed (no open-weights link shown)"
-      },
-      {
-       "rank": 12,
+       "rank": 13,
        "model": "MiniMax H3 Max",
        "org": "Fal",
-       "score": 1148.3,
+       "score": 1149.7,
        "ci95": [
-        1136.34,
-        1160.34
+        1137.71,
+        1161.71
        ],
-       "appearances": 7235,
+       "appearances": 7527,
        "release_date": "2026-08-26",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
-       "rank": 13,
-       "model": "Gemini Omni Flash 1.2",
-       "org": "Google",
-       "score": 1147.9,
-       "ci95": [
-        1136.88,
-        1158.88
-       ],
-       "appearances": 8349,
-       "release_date": "2026-11-05",
-       "license": "proprietary/closed (no open-weights link shown)"
-      },
-      {
        "rank": 14,
-       "model": "HeyGen Video 1",
-       "org": "HeyGen",
-       "score": 1146.3,
+       "model": "MAGI-2",
+       "org": "Sand.ai",
+       "score": 1148.7,
        "ci95": [
-        1135.27,
-        1157.27
+        1136.67,
+        1160.67
        ],
-       "appearances": 9875,
-       "release_date": "2026-10-13",
-       "license": "proprietary/closed (no open-weights link shown)"
+       "appearances": 7405,
+       "release_date": "2026-11-24",
+       "license": "open weights: https://huggingface.co/sand-ai/MAGI-2"
       },
       {
        "rank": 15,
-       "model": "Kling 4.0",
-       "org": "KlingAI",
-       "score": 1143.2,
+       "model": "Gemini Omni Flash 1.2",
+       "org": "Google",
+       "score": 1148.2,
        "ci95": [
-        1130.24,
-        1156.24
+        1137.16,
+        1159.16
        ],
-       "appearances": 5527,
-       "release_date": "2026-10-15",
+       "appearances": 8686,
+       "release_date": "2026-11-05",
        "license": "proprietary/closed (no open-weights link shown)"
       }
      ]
@@ -1403,18 +1403,18 @@
      "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
      "metric": "Elo (blind arena votes)",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (page snapshot)",
+     "data_date": "2026-12-30 (page snapshot)",
      "entries": [
       {
        "rank": 1,
        "model": "MiniMax H3 (768p)",
        "org": "MiniMax",
-       "score": 1161.2,
+       "score": 1160.9,
        "ci95": [
-        1150.15,
-        1172.15
+        1149.94,
+        1171.94
        ],
-       "appearances": 10907,
+       "appearances": 11276,
        "release_date": "2026-07-30",
        "license": "open weights: https://huggingface.co/MiniMaxAI/MiniMax-H3"
       },
@@ -1422,77 +1422,90 @@
        "rank": 2,
        "model": "Hyperflow H3",
        "org": "Video Rebirth",
-       "score": 1155.9,
+       "score": 1155.3,
        "ci95": [
-        1143.89,
-        1167.89
+        1144.28,
+        1166.28
        ],
-       "appearances": 7531,
+       "appearances": 7877,
        "release_date": "2026-09-17",
        "license": "open weights: https://huggingface.co/videorebirth/hyperflow"
       },
       {
        "rank": 3,
+       "model": "MAGI-2",
+       "org": "Sand.ai",
+       "score": 1148.7,
+       "ci95": [
+        1136.67,
+        1160.67
+       ],
+       "appearances": 7405,
+       "release_date": "2026-11-24",
+       "license": "open weights: https://huggingface.co/sand-ai/MAGI-2"
+      },
+      {
+       "rank": 4,
        "model": "Pika H3 Flex",
        "org": "Pika Art",
-       "score": 1118.6,
+       "score": 1118.7,
        "ci95": [
-        1107.63,
-        1129.63
+        1107.74,
+        1129.74
        ],
-       "appearances": 7829,
+       "appearances": 8141,
        "release_date": "2026-10-29",
        "license": "open weights: https://huggingface.co/Pika-Labs/Pika-H3-Flex"
       },
       {
-       "rank": 4,
+       "rank": 5,
        "model": "LTX-2.5 Fast",
        "org": "Lightricks",
-       "score": 932.0,
+       "score": 934.0,
        "ci95": [
-        919.97,
-        943.97
+        921.96,
+        945.96
        ],
-       "appearances": 7854,
-       "release_date": "2026-08-11",
-       "license": "open weights: https://huggingface.co/Lightricks/LTX-2.5"
-      },
-      {
-       "rank": 5,
-       "model": "LTX-2.5 Pro",
-       "org": "Lightricks",
-       "score": 931.2,
-       "ci95": [
-        919.19,
-        943.19
-       ],
-       "appearances": 7725,
+       "appearances": 8193,
        "release_date": "2026-08-11",
        "license": "open weights: https://huggingface.co/Lightricks/LTX-2.5"
       },
       {
        "rank": 6,
+       "model": "LTX-2.5 Pro",
+       "org": "Lightricks",
+       "score": 931.5,
+       "ci95": [
+        919.51,
+        943.51
+       ],
+       "appearances": 8051,
+       "release_date": "2026-08-11",
+       "license": "open weights: https://huggingface.co/Lightricks/LTX-2.5"
+      },
+      {
+       "rank": 7,
        "model": "LTX-2.3 Pro",
        "org": "Lightricks",
-       "score": 877.5,
+       "score": 876.8,
        "ci95": [
-        864.46,
-        890.46
+        864.77,
+        888.77
        ],
-       "appearances": 8317,
+       "appearances": 8631,
        "release_date": "2026-03-05",
        "license": "open weights: https://huggingface.co/Lightricks/LTX-2.3"
       },
       {
-       "rank": 7,
+       "rank": 8,
        "model": "LTX-2.3 Fast",
        "org": "Lightricks",
-       "score": 826.4,
+       "score": 828.9,
        "ci95": [
-        813.4,
-        839.4
+        815.87,
+        841.87
        ],
-       "appearances": 8051,
+       "appearances": 8357,
        "release_date": "2026-03-05",
        "license": "open weights: https://huggingface.co/Lightricks/LTX-2.3"
       }
@@ -1503,201 +1516,201 @@
      "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
      "metric": "Elo (blind arena votes)",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (page snapshot)",
+     "data_date": "2026-12-30 (page snapshot)",
      "entries": [
       {
        "rank": 1,
-       "model": "PixVerse V7",
-       "org": "PixVerse",
-       "score": 1186.8,
+       "model": "Kling 4.5 Preview",
+       "org": "KlingAI",
+       "score": 1245.9,
        "ci95": [
-        1173.76,
-        1199.76
+        1230.9,
+        1260.9
        ],
-       "appearances": 6188,
-       "release_date": "2026-12-15",
+       "appearances": 4942,
+       "release_date": "2026-12-14",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 2,
-       "model": "HappyWan",
-       "org": "Alibaba",
-       "score": 1185.6,
+       "model": "Dreamina Seedance 2.6",
+       "org": "ByteDance Seed",
+       "score": 1216.7,
        "ci95": [
-        1169.62,
-        1201.62
+        1201.72,
+        1231.72
        ],
-       "appearances": 3552,
-       "release_date": "2026-12-07",
-       "license": "proprietary/closed (no open-weights link shown)"
-      },
-      {
-       "rank": 3,
-       "model": "Muse Video 2 (720p)",
-       "org": "Meta",
-       "score": 1185.0,
-       "ci95": [
-        1171.95,
-        1197.95
-       ],
-       "appearances": 6383,
+       "appearances": 4527,
        "release_date": "2026-12-16",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
-       "rank": 4,
-       "model": "Dreamina Seedance 2.5",
-       "org": "ByteDance Seed",
-       "score": 1158.2,
+       "rank": 3,
+       "model": "PixVerse V7",
+       "org": "PixVerse",
+       "score": 1186.4,
        "ci95": [
-        1146.22,
-        1170.22
+        1173.38,
+        1199.38
        ],
-       "appearances": 8965,
-       "release_date": "2026-07-31",
+       "appearances": 6422,
+       "release_date": "2026-12-15",
+       "license": "proprietary/closed (no open-weights link shown)"
+      },
+      {
+       "rank": 4,
+       "model": "Muse Video 2 (720p)",
+       "org": "Meta",
+       "score": 1184.7,
+       "ci95": [
+        1171.71,
+        1197.71
+       ],
+       "appearances": 6592,
+       "release_date": "2026-12-16",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 5,
-       "model": "MAGI-2",
-       "org": "Sand.ai",
-       "score": 1155.6,
+       "model": "HappyWan",
+       "org": "Alibaba",
+       "score": 1183.8,
        "ci95": [
-        1143.63,
-        1167.63
+        1168.75,
+        1198.75
        ],
-       "appearances": 7419,
-       "release_date": "2026-11-24",
+       "appearances": 3769,
+       "release_date": "2026-12-07",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 6,
-       "model": "Bach 1.0 Pro",
-       "org": "Video Rebirth",
-       "score": 1151,
+       "model": "Dreamina Seedance 2.5",
+       "org": "ByteDance Seed",
+       "score": 1157.7,
        "ci95": [
-        1138,
-        1164
+        1145.67,
+        1169.67
        ],
-       "appearances": 6169,
-       "release_date": "2026-12-11",
+       "appearances": 9204,
+       "release_date": "2026-07-31",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 7,
-       "model": "Utopai X",
-       "org": "Utopai Studios",
-       "score": 1149.1,
+       "model": "MAGI-2",
+       "org": "Sand.ai",
+       "score": 1155.9,
        "ci95": [
-        1137.09,
-        1161.09
+        1143.93,
+        1167.93
        ],
-       "appearances": 9259,
-       "release_date": "2026-09-30",
-       "license": "proprietary/closed (no open-weights link shown)"
+       "appearances": 7649,
+       "release_date": "2026-11-24",
+       "license": "open weights: https://huggingface.co/sand-ai/MAGI-2"
       },
       {
        "rank": 8,
-       "model": "Boreal-H3",
-       "org": "Creatify",
-       "score": 1140.9,
+       "model": "Bach 1.0 Pro",
+       "org": "Video Rebirth",
+       "score": 1149.8,
        "ci95": [
-        1127.93,
-        1153.93
+        1136.82,
+        1162.82
        ],
-       "appearances": 5173,
-       "release_date": "2026-10-07",
+       "appearances": 6424,
+       "release_date": "2026-12-11",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 9,
-       "model": "Dreamina Seedance 2.0",
-       "org": "ByteDance Seed",
-       "score": 1139.4,
+       "model": "Utopai X",
+       "org": "Utopai Studios",
+       "score": 1148.9,
        "ci95": [
-        1127.4,
-        1151.4
+        1136.91,
+        1160.91
        ],
-       "appearances": 9005,
-       "release_date": "2026-03-18",
+       "appearances": 9459,
+       "release_date": "2026-09-30",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 10,
-       "model": "Kling 4.0",
-       "org": "KlingAI",
-       "score": 1136.8,
+       "model": "Dreamina Seedance 2.0",
+       "org": "ByteDance Seed",
+       "score": 1139.2,
        "ci95": [
-        1122.84,
-        1150.84
+        1127.25,
+        1151.25
        ],
-       "appearances": 5172,
-       "release_date": "2026-10-15",
+       "appearances": 9240,
+       "release_date": "2026-03-18",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 11,
-       "model": "MiniMax H3 (768p)",
-       "org": "MiniMax",
-       "score": 1132.2,
+       "model": "Boreal-H3",
+       "org": "Creatify",
+       "score": 1137.8,
        "ci95": [
-        1120.16,
-        1144.16
+        1124.78,
+        1150.78
        ],
-       "appearances": 8892,
-       "release_date": "2026-07-30",
-       "license": "open weights: https://huggingface.co/MiniMaxAI/MiniMax-H3"
+       "appearances": 5404,
+       "release_date": "2026-10-07",
+       "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 12,
-       "model": "HeyGen Video 1",
-       "org": "HeyGen",
-       "score": 1128.0,
+       "model": "Kling 4.0",
+       "org": "KlingAI",
+       "score": 1133.5,
        "ci95": [
-        1116.02,
-        1140.02
+        1120.55,
+        1146.55
        ],
-       "appearances": 8908,
-       "release_date": "2026-10-13",
+       "appearances": 5405,
+       "release_date": "2026-10-15",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 13,
-       "model": "Dreamina Seedance 2.5 Flash (720p)",
-       "org": "ByteDance Seed",
-       "score": 1126.7,
+       "model": "MiniMax H3 (768p)",
+       "org": "MiniMax",
+       "score": 1131.2,
        "ci95": [
-        1112.73,
-        1140.73
+        1119.2,
+        1143.2
        ],
-       "appearances": 4938,
-       "release_date": "2026-11-12",
-       "license": "proprietary/closed (no open-weights link shown)"
+       "appearances": 9092,
+       "release_date": "2026-07-30",
+       "license": "open weights: https://huggingface.co/MiniMaxAI/MiniMax-H3"
       },
       {
        "rank": 14,
-       "model": "HiDream-O1-Video-1.1",
-       "org": "HiDream",
-       "score": 1124.8,
+       "model": "HeyGen Video 1",
+       "org": "HeyGen",
+       "score": 1127.0,
        "ci95": [
-        1112.78,
-        1136.78
+        1114.95,
+        1138.95
        ],
-       "appearances": 6857,
-       "release_date": "2026-11-25",
+       "appearances": 9141,
+       "release_date": "2026-10-13",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 15,
-       "model": "SkyReels V4",
-       "org": "Skywork AI",
-       "score": 1121.0,
+       "model": "Dreamina Seedance 2.5 Flash (720p)",
+       "org": "ByteDance Seed",
+       "score": 1126.9,
        "ci95": [
-        1108.95,
-        1132.95
+        1113.88,
+        1139.88
        ],
-       "appearances": 7356,
-       "release_date": "2026-03-18",
+       "appearances": 5158,
+       "release_date": "2026-11-12",
        "license": "proprietary/closed (no open-weights link shown)"
       }
      ]
@@ -1707,96 +1720,109 @@
      "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
      "metric": "Elo (blind arena votes)",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (page snapshot)",
+     "data_date": "2026-12-30 (page snapshot)",
      "entries": [
       {
        "rank": 1,
+       "model": "MAGI-2",
+       "org": "Sand.ai",
+       "score": 1155.9,
+       "ci95": [
+        1143.93,
+        1167.93
+       ],
+       "appearances": 7649,
+       "release_date": "2026-11-24",
+       "license": "open weights: https://huggingface.co/sand-ai/MAGI-2"
+      },
+      {
+       "rank": 2,
        "model": "MiniMax H3 (768p)",
        "org": "MiniMax",
-       "score": 1132.2,
+       "score": 1131.2,
        "ci95": [
-        1120.16,
-        1144.16
+        1119.2,
+        1143.2
        ],
-       "appearances": 8892,
+       "appearances": 9092,
        "release_date": "2026-07-30",
        "license": "open weights: https://huggingface.co/MiniMaxAI/MiniMax-H3"
       },
       {
-       "rank": 2,
+       "rank": 3,
        "model": "Hyperflow H3",
        "org": "Video Rebirth",
-       "score": 1120.2,
+       "score": 1120.3,
        "ci95": [
-        1108.18,
-        1132.18
+        1108.35,
+        1132.35
        ],
-       "appearances": 9132,
+       "appearances": 9368,
        "release_date": "2026-09-17",
        "license": "open weights: https://huggingface.co/videorebirth/hyperflow"
       },
       {
-       "rank": 3,
+       "rank": 4,
        "model": "Pika H3 Flex",
        "org": "Pika Art",
-       "score": 1111.8,
+       "score": 1112,
        "ci95": [
-        1099.83,
-        1123.83
+        1100,
+        1124
        ],
-       "appearances": 6850,
+       "appearances": 7086,
        "release_date": "2026-10-29",
        "license": "open weights: https://huggingface.co/Pika-Labs/Pika-H3-Flex"
       },
       {
-       "rank": 4,
+       "rank": 5,
        "model": "LTX-2.5 Pro",
        "org": "Lightricks",
-       "score": 913.7,
+       "score": 914.0,
        "ci95": [
-        900.68,
-        926.68
+        900.97,
+        926.97
        ],
-       "appearances": 7246,
-       "release_date": "2026-08-11",
-       "license": "open weights: https://huggingface.co/Lightricks/LTX-2.5"
-      },
-      {
-       "rank": 5,
-       "model": "LTX-2.5 Fast",
-       "org": "Lightricks",
-       "score": 913.4,
-       "ci95": [
-        900.42,
-        926.42
-       ],
-       "appearances": 7094,
+       "appearances": 7469,
        "release_date": "2026-08-11",
        "license": "open weights: https://huggingface.co/Lightricks/LTX-2.5"
       },
       {
        "rank": 6,
+       "model": "LTX-2.5 Fast",
+       "org": "Lightricks",
+       "score": 912.4,
+       "ci95": [
+        899.4,
+        925.4
+       ],
+       "appearances": 7335,
+       "release_date": "2026-08-11",
+       "license": "open weights: https://huggingface.co/Lightricks/LTX-2.5"
+      },
+      {
+       "rank": 7,
        "model": "LTX-2.3 Pro",
        "org": "Lightricks",
-       "score": 837.2,
+       "score": 836.4,
        "ci95": [
-        823.23,
-        851.23
+        822.44,
+        850.44
        ],
-       "appearances": 7286,
+       "appearances": 7526,
        "release_date": "2026-03-05",
        "license": "open weights: https://huggingface.co/Lightricks/LTX-2.3"
       },
       {
-       "rank": 7,
+       "rank": 8,
        "model": "LTX-2.3 Fast",
        "org": "Lightricks",
-       "score": 827.6,
+       "score": 826.0,
        "ci95": [
-        813.58,
-        841.58
+        812.02,
+        840.02
        ],
-       "appearances": 7255,
+       "appearances": 7463,
        "release_date": "2026-03-05",
        "license": "open weights: https://huggingface.co/Lightricks/LTX-2.3"
       }
@@ -1807,18 +1833,18 @@
      "url": "https://artificialanalysis.ai/video/leaderboard/video-editing",
      "metric": "Elo (blind arena votes)",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (page snapshot)",
+     "data_date": "2026-12-30 (page snapshot)",
      "entries": [
       {
        "rank": 1,
        "model": "Muse Video 2 (720p)",
        "org": "Meta",
-       "score": 1255.0,
+       "score": 1255.8,
        "ci95": [
-        1244.01,
-        1266.01
+        1244.78,
+        1266.78
        ],
-       "appearances": 6429,
+       "appearances": 6727,
        "release_date": "2026-12-16",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -1826,182 +1852,182 @@
        "rank": 2,
        "model": "HappyWan",
        "org": "Alibaba",
-       "score": 1245.2,
+       "score": 1244.1,
        "ci95": [
-        1231.21,
-        1259.21
+        1231.12,
+        1257.12
        ],
-       "appearances": 3884,
+       "appearances": 4166,
        "release_date": "2026-12-07",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 3,
-       "model": "Wan 3.0",
-       "org": "Alibaba",
-       "score": 1216.7,
+       "model": "Dreamina Seedance 2.6",
+       "org": "ByteDance Seed",
+       "score": 1218.1,
        "ci95": [
-        1207.65,
-        1225.65
+        1206.08,
+        1230.08
        ],
-       "appearances": 12559,
-       "release_date": "2026-08-19",
+       "appearances": 4840,
+       "release_date": "2026-12-16",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 4,
-       "model": "Bach 1.0 Pro",
-       "org": "Video Rebirth",
-       "score": 1209.9,
+       "model": "Wan 3.0",
+       "org": "Alibaba",
+       "score": 1218.0,
        "ci95": [
-        1199.88,
-        1219.88
+        1208.95,
+        1226.95
        ],
-       "appearances": 7193,
-       "release_date": "2026-12-11",
+       "appearances": 12858,
+       "release_date": "2026-08-19",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 5,
-       "model": "Gemini Omni Flash 1.2",
-       "org": "Google",
-       "score": 1178.1,
+       "model": "Bach 1.0 Pro",
+       "org": "Video Rebirth",
+       "score": 1209.3,
        "ci95": [
-        1168.08,
-        1188.08
+        1199.34,
+        1219.34
        ],
-       "appearances": 8446,
-       "release_date": "2026-11-05",
+       "appearances": 7499,
+       "release_date": "2026-12-11",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 6,
-       "model": "FLUX 3.1 (Quality)",
-       "org": "Black Forest Labs",
-       "score": 1169.1,
+       "model": "Gemini Omni Flash 1.2",
+       "org": "Google",
+       "score": 1177.6,
        "ci95": [
-        1156.12,
-        1182.12
+        1167.6,
+        1187.6
        ],
-       "appearances": 3642,
-       "release_date": "2026-12-09",
+       "appearances": 8744,
+       "release_date": "2026-11-05",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 7,
        "model": "Dreamina Seedance 2.5",
        "org": "ByteDance Seed",
-       "score": 1168.3,
+       "score": 1168.0,
        "ci95": [
-        1159.33,
-        1177.33
+        1159.03,
+        1177.03
        ],
-       "appearances": 10496,
+       "appearances": 10793,
        "release_date": "2026-07-31",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 8,
+       "model": "FLUX 3.1 (Quality)",
+       "org": "Black Forest Labs",
+       "score": 1167.2,
+       "ci95": [
+        1154.18,
+        1180.18
+       ],
+       "appearances": 3955,
+       "release_date": "2026-12-09",
+       "license": "proprietary/closed (no open-weights link shown)"
+      },
+      {
+       "rank": 9,
        "model": "Hyperflow H3",
        "org": "Video Rebirth",
-       "score": 1164.4,
+       "score": 1164.6,
        "ci95": [
-        1155.4,
-        1173.4
+        1155.58,
+        1173.58
        ],
-       "appearances": 9414,
+       "appearances": 9694,
        "release_date": "2026-09-17",
        "license": "open weights: https://huggingface.co/videorebirth/hyperflow"
       },
       {
-       "rank": 9,
+       "rank": 10,
        "model": "Gemini Omni Flash 1.1",
        "org": "Google",
-       "score": 1154.5,
+       "score": 1155.7,
        "ci95": [
-        1145.47,
-        1163.47
+        1146.69,
+        1164.69
        ],
-       "appearances": 11500,
+       "appearances": 11797,
        "release_date": "2026-08-28",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
-       "rank": 10,
+       "rank": 11,
        "model": "MiniMax H3 (768p)",
        "org": "MiniMax",
-       "score": 1152.2,
+       "score": 1154.9,
        "ci95": [
-        1143.17,
-        1161.17
+        1145.94,
+        1163.94
        ],
-       "appearances": 12313,
+       "appearances": 12645,
        "release_date": "2026-07-30",
        "license": "open weights: https://huggingface.co/MiniMaxAI/MiniMax-H3"
       },
       {
-       "rank": 11,
+       "rank": 12,
        "model": "HappyHorse-1.0",
        "org": "Alibaba-ATH",
-       "score": 1098.0,
+       "score": 1098.1,
        "ci95": [
-        1090.99,
-        1104.99
+        1091.09,
+        1105.09
        ],
-       "appearances": 27096,
+       "appearances": 27416,
        "release_date": "2026-04-07",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
-       "rank": 12,
+       "rank": 13,
        "model": "Wan 2.7",
        "org": "Alibaba",
-       "score": 1081.8,
+       "score": 1081.9,
        "ci95": [
-        1074.83,
-        1088.83
+        1074.89,
+        1088.89
        ],
-       "appearances": 23798,
+       "appearances": 24099,
        "release_date": "2026-04-25",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
-       "rank": 13,
+       "rank": 14,
        "model": "Pika H3 Flex",
        "org": "Pika Art",
-       "score": 1074.5,
+       "score": 1075.5,
        "ci95": [
-        1063.45,
-        1085.45
+        1064.53,
+        1086.53
        ],
-       "appearances": 6447,
+       "appearances": 6726,
        "release_date": "2026-10-29",
        "license": "open weights: https://huggingface.co/Pika-Labs/Pika-H3-Flex"
       },
       {
-       "rank": 14,
+       "rank": 15,
        "model": "Dreamina Seedance 2.0",
        "org": "ByteDance Seed",
-       "score": 1064.4,
+       "score": 1065.2,
        "ci95": [
-        1055.4,
-        1073.4
+        1056.19,
+        1074.19
        ],
-       "appearances": 12227,
+       "appearances": 12547,
        "release_date": "2026-03-18",
-       "license": "proprietary/closed (no open-weights link shown)"
-      },
-      {
-       "rank": 15,
-       "model": "Aleph 2.0",
-       "org": "Runway",
-       "score": 1014.1,
-       "ci95": [
-        1006.11,
-        1022.11
-       ],
-       "appearances": 24236,
-       "release_date": "2026-05-21",
        "license": "proprietary/closed (no open-weights link shown)"
       }
      ]
@@ -2011,201 +2037,201 @@
      "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
      "metric": "Elo (blind arena votes)",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (page snapshot)",
+     "data_date": "2026-12-30 (page snapshot)",
      "entries": [
       {
        "rank": 1,
-       "model": "Qwen-Audio-3.1-TTS-Plus",
+       "model": "Qwen-Audio-4-TTS",
        "org": "Alibaba",
-       "score": 1358.9,
+       "score": 1369.9,
        "ci95": [
-        1341.94,
-        1375.94
+        1351.92,
+        1387.92
        ],
-       "appearances": 1601,
-       "release_date": "2026-10-21",
+       "appearances": 1684,
+       "release_date": "2026-12-29",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 2,
-       "model": "Eleven v4 Turbo",
-       "org": "ElevenLabs",
-       "score": 1346.1,
+       "model": "Qwen-Audio-3.1-TTS-Plus",
+       "org": "Alibaba",
+       "score": 1364.8,
        "ci95": [
-        1333.06,
-        1359.06
+        1347.81,
+        1381.81
        ],
-       "appearances": 3407,
-       "release_date": "2026-09-28",
+       "appearances": 1784,
+       "release_date": "2026-10-21",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 3,
-       "model": "Eleven v4",
-       "org": "ElevenLabs",
-       "score": 1341.4,
+       "model": "Mistral Voxtral 3.1 TTS",
+       "org": "Mistral",
+       "score": 1347.7,
        "ci95": [
-        1328.37,
-        1354.37
+        1330.68,
+        1364.68
        ],
-       "appearances": 3700,
-       "release_date": "2026-09-28",
+       "appearances": 1976,
+       "release_date": "2026-12-21",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 4,
        "model": "Fish Audio S3 Pro",
        "org": "Fish Audio",
-       "score": 1339.9,
+       "score": 1344.6,
        "ci95": [
-        1321.91,
-        1357.91
+        1327.56,
+        1361.56
        ],
-       "appearances": 1479,
+       "appearances": 1688,
        "release_date": "2026-12-02",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 5,
-       "model": "MOSS-TTS-2.0-Pro-Preview",
-       "org": "MOSS AI",
-       "score": 1310.0,
+       "model": "Eleven v4 Turbo",
+       "org": "ElevenLabs",
+       "score": 1344.2,
        "ci95": [
-        1293.96,
-        1325.96
+        1331.15,
+        1357.15
        ],
-       "appearances": 2042,
-       "release_date": "2026-12-15",
+       "appearances": 3608,
+       "release_date": "2026-09-28",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 6,
-       "model": "StepAudio 3 TTS",
-       "org": "StepFun",
-       "score": 1309.3,
+       "model": "Eleven v4",
+       "org": "ElevenLabs",
+       "score": 1343.3,
        "ci95": [
-        1295.27,
-        1323.27
+        1330.35,
+        1356.35
        ],
-       "appearances": 2729,
-       "release_date": "2026-11-19",
+       "appearances": 3922,
+       "release_date": "2026-09-28",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 7,
-       "model": "Simba 3.5",
-       "org": "SpeechifyAI",
-       "score": 1300.3,
+       "model": "Gradium TTS",
+       "org": "Gradium",
+       "score": 1323.7,
        "ci95": [
-        1286.3,
-        1314.3
+        1302.74,
+        1344.74
        ],
-       "appearances": 2801,
-       "release_date": "2026-11-03",
+       "appearances": 461,
+       "release_date": "2026-11-24",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 8,
-       "model": "Sonic 3.6",
-       "org": "Cartesia",
-       "score": 1296.3,
+       "model": "StepAudio 3 TTS",
+       "org": "StepFun",
+       "score": 1310.7,
        "ci95": [
-        1284.32,
-        1308.32
+        1296.68,
+        1324.68
        ],
-       "appearances": 4429,
-       "release_date": "2026-08-17",
+       "appearances": 2934,
+       "release_date": "2026-11-19",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 9,
-       "model": "Gemini 3.8 Flash TTS",
-       "org": "Google",
-       "score": 1287.1,
+       "model": "MOSS-TTS-2.0-Pro-Preview",
+       "org": "MOSS AI",
+       "score": 1309.4,
        "ci95": [
-        1276.08,
-        1298.08
+        1294.44,
+        1324.44
        ],
-       "appearances": 4701,
-       "release_date": "2026-09-23",
+       "appearances": 2235,
+       "release_date": "2026-12-15",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 10,
-       "model": "Lightning V3.1 Pro (Oct 2026)",
-       "org": "Smallest.ai",
-       "score": 1281.9,
+       "model": "Simba 3.5",
+       "org": "SpeechifyAI",
+       "score": 1301.5,
        "ci95": [
-        1268.88,
-        1294.88
+        1287.5,
+        1315.5
        ],
-       "appearances": 3066,
-       "release_date": "2026-10-28",
+       "appearances": 2955,
+       "release_date": "2026-11-03",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 11,
-       "model": "Fish Audio Drama 3",
-       "org": "Fish Audio",
-       "score": 1279.3,
+       "model": "Lightning V3.1 Pro (Oct 2026)",
+       "org": "Smallest.ai",
+       "score": 1301.2,
        "ci95": [
-        1265.35,
-        1293.35
+        1285.23,
+        1317.23
        ],
-       "appearances": 2747,
+       "appearances": 1701,
        "release_date": "2026-10-29",
-       "license": "open weights: https://huggingface.co/fishaudio/drama-3/"
+       "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 12,
-       "model": "Realtime TTS-2",
-       "org": "Inworld",
-       "score": 1276.2,
+       "model": "Sonic 3.6",
+       "org": "Cartesia",
+       "score": 1299.4,
        "ci95": [
-        1264.22,
-        1288.22
+        1288.4,
+        1310.4
        ],
-       "appearances": 3735,
-       "release_date": "2026-08-31",
+       "appearances": 4643,
+       "release_date": "2026-08-17",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 13,
-       "model": "Gemini 3.8 Flash-Lite TTS",
+       "model": "Gemini 3.8 Flash TTS",
        "org": "Google",
-       "score": 1269.9,
+       "score": 1288.1,
        "ci95": [
-        1258.92,
-        1280.92
+        1277.12,
+        1299.12
        ],
-       "appearances": 4580,
+       "appearances": 4874,
        "release_date": "2026-09-23",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 14,
-       "model": "Qwen-Audio-3.0-TTS-Plus",
-       "org": "Alibaba",
-       "score": 1265.9,
+       "model": "Fish Audio Drama 3",
+       "org": "Fish Audio",
+       "score": 1285.1,
        "ci95": [
-        1254.91,
-        1276.91
+        1271.14,
+        1299.14
        ],
-       "appearances": 4028,
-       "release_date": "2026-09-15",
-       "license": "proprietary/closed (no open-weights link shown)"
+       "appearances": 2894,
+       "release_date": "2026-10-29",
+       "license": "open weights: https://huggingface.co/fishaudio/drama-3/"
       },
       {
        "rank": 15,
-       "model": "Simba 3.2",
-       "org": "SpeechifyAI",
-       "score": 1257.3,
+       "model": "Realtime TTS-2",
+       "org": "Inworld",
+       "score": 1280.5,
        "ci95": [
-        1247.29,
-        1267.29
+        1268.45,
+        1292.45
        ],
-       "appearances": 4825,
-       "release_date": "2026-07-01",
+       "appearances": 3866,
+       "release_date": "2026-08-31",
        "license": "proprietary/closed (no open-weights link shown)"
       }
      ]
@@ -2215,18 +2241,18 @@
      "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
      "metric": "Elo (blind arena votes)",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (page snapshot)",
+     "data_date": "2026-12-30 (page snapshot)",
      "entries": [
       {
        "rank": 1,
        "model": "Fish Audio Drama 3",
        "org": "Fish Audio",
-       "score": 1279.3,
+       "score": 1285.1,
        "ci95": [
-        1265.35,
-        1293.35
+        1271.14,
+        1299.14
        ],
-       "appearances": 2747,
+       "appearances": 2894,
        "release_date": "2026-10-29",
        "license": "open weights: https://huggingface.co/fishaudio/drama-3/"
       },
@@ -2234,12 +2260,12 @@
        "rank": 2,
        "model": "Fish Audio Drama 3 Preview",
        "org": "Fish Audio",
-       "score": 1241.4,
+       "score": 1243.1,
        "ci95": [
-        1229.37,
-        1253.37
+        1231.09,
+        1255.09
        ],
-       "appearances": 3621,
+       "appearances": 3721,
        "release_date": "2026-10-14",
        "license": "open weights: https://huggingface.co/fishaudio/drama-3"
       },
@@ -2247,12 +2273,12 @@
        "rank": 3,
        "model": "Breeze TTS 2",
        "org": "BreezeBlue",
-       "score": 1232.3,
+       "score": 1235.8,
        "ci95": [
-        1221.31,
-        1243.31
+        1224.83,
+        1246.83
        ],
-       "appearances": 3742,
+       "appearances": 3852,
        "release_date": "2026-08-23",
        "license": "open weights: https://huggingface.co/BreezeBlue/Breeze-TTS-2"
       },
@@ -2260,12 +2286,12 @@
        "rank": 4,
        "model": "Ming-3.0-tts",
        "org": "Ant Group",
-       "score": 1174.4,
+       "score": 1174.6,
        "ci95": [
-        1162.42,
-        1186.42
+        1163.56,
+        1185.56
        ],
-       "appearances": 3235,
+       "appearances": 3284,
        "release_date": "2026-10-19",
        "license": "open weights: https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B"
       },
@@ -2273,12 +2299,12 @@
        "rank": 5,
        "model": "Phonon 31M (English)",
        "org": "Gradium",
-       "score": 1104.7,
+       "score": 1106.3,
        "ci95": [
-        1092.67,
-        1116.67
+        1094.27,
+        1118.27
        ],
-       "appearances": 2380,
+       "appearances": 2421,
        "release_date": "2026-10-20",
        "license": "open weights: https://huggingface.co/gradium/phonon-31m-en"
       },
@@ -2286,12 +2312,12 @@
        "rank": 6,
        "model": "Fish Audio S2 Pro",
        "org": "Fish Audio",
-       "score": 1100.8,
+       "score": 1101.2,
        "ci95": [
-        1089.79,
-        1111.79
+        1090.24,
+        1112.24
        ],
-       "appearances": 3380,
+       "appearances": 3421,
        "release_date": "2026-03-10",
        "license": "open weights: https://huggingface.co/fishaudio/s2-pro"
       },
@@ -2299,12 +2325,12 @@
        "rank": 7,
        "model": "Step Audio EditX (Mar 2026)",
        "org": "StepFun",
-       "score": 1098.0,
+       "score": 1099.7,
        "ci95": [
-        1087.03,
-        1109.03
+        1088.69,
+        1110.69
        ],
-       "appearances": 2994,
+       "appearances": 3019,
        "release_date": "2026-02-12",
        "license": "open weights: https://huggingface.co/stepfun-ai/Step-Audio-EditX"
       },
@@ -2312,105 +2338,105 @@
        "rank": 8,
        "model": "Voxtral TTS",
        "org": "Mistral",
-       "score": 1095.7,
+       "score": 1094.5,
        "ci95": [
-        1084.65,
-        1106.65
+        1083.49,
+        1105.49
        ],
-       "appearances": 3081,
+       "appearances": 3117,
        "release_date": "2026-03-26",
        "license": "open weights: https://huggingface.co/mistralai/Voxtral-4B-TTS-2603"
       },
       {
        "rank": 9,
-       "model": "Magpie-Multilingual 357M (Feb 2026)",
-       "org": "NVIDIA",
-       "score": 1060.3,
-       "ci95": [
-        1049.28,
-        1071.28
-       ],
-       "appearances": 2788,
-       "release_date": "2026-02-27",
-       "license": "open weights: https://huggingface.co/nvidia/magpie_tts_multilingual_357m"
-      },
-      {
-       "rank": 10,
        "model": "Kokoro 82M v1.0",
        "org": "Kokoro",
-       "score": 1059.6,
+       "score": 1061.5,
        "ci95": [
-        1049.57,
-        1069.57
+        1051.55,
+        1071.55
        ],
-       "appearances": 5799,
+       "appearances": 5820,
        "release_date": "2025-01-27",
        "license": "open weights: https://huggingface.co/hexgrad/Kokoro-82M"
       },
       {
+       "rank": 10,
+       "model": "Magpie-Multilingual 357M (Feb 2026)",
+       "org": "NVIDIA",
+       "score": 1060.1,
+       "ci95": [
+        1049.07,
+        1071.07
+       ],
+       "appearances": 2831,
+       "release_date": "2026-02-27",
+       "license": "open weights: https://huggingface.co/nvidia/magpie_tts_multilingual_357m"
+      },
+      {
        "rank": 11,
+       "model": "Spero v1",
+       "org": "Patientdesk",
+       "score": 1050.2,
+       "ci95": [
+        1032.25,
+        1068.25
+       ],
+       "appearances": 482,
+       "release_date": null,
+       "license": "open weights: https://huggingface.co/cloud0day3/spero-1"
+      },
+      {
+       "rank": 12,
        "model": "Maya1",
        "org": "Maya Research",
-       "score": 1047.4,
+       "score": 1049.2,
        "ci95": [
-        1036.38,
-        1058.38
+        1038.15,
+        1060.15
        ],
-       "appearances": 3672,
+       "appearances": 3681,
        "release_date": "2025-06-25",
        "license": "open weights: https://huggingface.co/maya-research/maya1"
       },
       {
-       "rank": 12,
+       "rank": 13,
        "model": "OpenAudio S1 Mini",
        "org": "Fish Audio",
-       "score": 1042.8,
+       "score": 1043.8,
        "ci95": [
-        1021.77,
-        1063.77
+        1022.77,
+        1064.77
        ],
        "appearances": 1678,
        "release_date": "2025-06-03",
        "license": "open weights: https://huggingface.co/fishaudio/s1-mini"
       },
       {
-       "rank": 13,
+       "rank": 14,
        "model": "Higgs Audio V3 TTS",
        "org": "Boson AI",
-       "score": 1031.5,
+       "score": 1031.0,
        "ci95": [
-        1019.5,
-        1043.5
+        1019.02,
+        1043.02
        ],
-       "appearances": 2638,
+       "appearances": 2663,
        "release_date": "2026-06-04",
        "license": "open weights: https://huggingface.co/bosonai/higgs-audio-v3-tts-4b"
       },
       {
-       "rank": 14,
+       "rank": 15,
        "model": "Chatterbox",
        "org": "Resemble AI",
-       "score": 1021.2,
+       "score": 1023.6,
        "ci95": [
-        1010.24,
-        1032.24
+        1012.6,
+        1034.6
        ],
-       "appearances": 4972,
+       "appearances": 4981,
        "release_date": "2025-05-28",
        "license": "open weights: https://github.com/resemble-ai/chatterbox"
-      },
-      {
-       "rank": 15,
-       "model": "Zonos-v0.1",
-       "org": "Zyphra",
-       "score": 1000,
-       "ci95": [
-        1000,
-        1000
-       ],
-       "appearances": 5085,
-       "release_date": "2025-02-10",
-       "license": "open weights: https://github.com/Zyphra/Zonos"
       }
      ]
     },
@@ -2419,18 +2445,18 @@
      "url": "https://artificialanalysis.ai/music/leaderboard/vocals",
      "metric": "Elo (blind arena votes)",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (page snapshot)",
+     "data_date": "2026-12-30 (page snapshot)",
      "entries": [
       {
        "rank": 1,
        "model": "Mureka V9.6",
        "org": "Mureka",
-       "score": 1165.8,
+       "score": 1167.4,
        "ci95": [
-        1147.79,
-        1183.79
+        1150.42,
+        1184.42
        ],
-       "appearances": 2726,
+       "appearances": 2865,
        "release_date": null,
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -2438,182 +2464,182 @@
        "rank": 2,
        "model": "ACE Music v1",
        "org": "ACE Studio",
-       "score": 1155.0,
+       "score": 1154.8,
        "ci95": [
-        1139.04,
-        1171.04
+        1138.82,
+        1170.82
        ],
-       "appearances": 3736,
+       "appearances": 3882,
        "release_date": null,
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 3,
-       "model": "Suno v6",
+       "model": "Suno v6.1",
        "org": "Suno",
-       "score": 1147.9,
+       "score": 1150.4,
        "ci95": [
-        1132.89,
-        1162.89
+        1128.38,
+        1172.38
        ],
-       "appearances": 4690,
-       "release_date": "2026-09-09",
+       "appearances": 1404,
+       "release_date": null,
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 4,
-       "model": "Suno v6-mini",
+       "model": "Suno v6",
        "org": "Suno",
-       "score": 1139.2,
+       "score": 1148.8,
        "ci95": [
-        1124.19,
-        1154.19
+        1134.76,
+        1162.76
        ],
-       "appearances": 4823,
+       "appearances": 4847,
        "release_date": "2026-09-09",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 5,
-       "model": "Mureka V9.5",
-       "org": "Mureka",
-       "score": 1099.5,
+       "model": "Suno v6-mini",
+       "org": "Suno",
+       "score": 1137.3,
        "ci95": [
-        1084.45,
-        1114.45
+        1123.28,
+        1151.28
        ],
-       "appearances": 4728,
-       "release_date": "2026-08-31",
+       "appearances": 4953,
+       "release_date": "2026-09-09",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 6,
-       "model": "Migu Music v1.0",
-       "org": "Migu",
-       "score": 1086.8,
+       "model": "Suno v6.1-wild",
+       "org": "Suno",
+       "score": 1102.1,
        "ci95": [
-        1070.82,
-        1102.82
+        1080.07,
+        1124.07
        ],
-       "appearances": 3216,
-       "release_date": "2026-11-25",
+       "appearances": 1403,
+       "release_date": null,
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 7,
-       "model": "Mureka V9",
+       "model": "Mureka V9.5",
        "org": "Mureka",
-       "score": 1062.0,
+       "score": 1100.6,
        "ci95": [
-        1047.02,
-        1077.02
+        1086.6,
+        1114.6
        ],
-       "appearances": 4713,
-       "release_date": "2026-03-27",
+       "appearances": 4893,
+       "release_date": "2026-08-31",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 8,
-       "model": "Lyria 3.5",
-       "org": "Google",
-       "score": 1054.0,
+       "model": "Migu Music v1.0",
+       "org": "Migu",
+       "score": 1087.1,
        "ci95": [
-        1039.99,
-        1067.99
+        1071.1,
+        1103.1
        ],
-       "appearances": 4834,
-       "release_date": "2026-07-29",
+       "appearances": 3359,
+       "release_date": "2026-11-25",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 9,
-       "model": "Lyria 3 Pro",
-       "org": "Google",
-       "score": 1050.0,
+       "model": "Mureka V9",
+       "org": "Mureka",
+       "score": 1061.8,
        "ci95": [
-        1035.02,
-        1065.02
+        1047.81,
+        1075.81
        ],
-       "appearances": 4759,
-       "release_date": "2026-03-25",
+       "appearances": 4861,
+       "release_date": "2026-03-27",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 10,
-       "model": "Eleven Music v2.5",
-       "org": "ElevenLabs",
-       "score": 1020.4,
+       "model": "Lyria 3.5",
+       "org": "Google",
+       "score": 1053.8,
        "ci95": [
-        1005.4,
-        1035.4
+        1039.81,
+        1067.81
        ],
-       "appearances": 4865,
-       "release_date": "2026-09-11",
+       "appearances": 4978,
+       "release_date": "2026-07-29",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 11,
-       "model": "Eleven Music v2",
-       "org": "ElevenLabs",
-       "score": 1008.3,
+       "model": "Lyria 3 Pro",
+       "org": "Google",
+       "score": 1049.2,
        "ci95": [
-        993.32,
-        1023.32
+        1035.23,
+        1063.23
        ],
-       "appearances": 4920,
-       "release_date": "2026-05-27",
+       "appearances": 4890,
+       "release_date": "2026-03-25",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 12,
-       "model": "Eleven Music",
+       "model": "Eleven Music v2.5",
        "org": "ElevenLabs",
-       "score": 1001.0,
+       "score": 1020.1,
        "ci95": [
-        986.01,
-        1016.01
+        1006.13,
+        1034.13
        ],
-       "appearances": 4887,
-       "release_date": "2025-08-05",
+       "appearances": 5003,
+       "release_date": "2026-09-11",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 13,
-       "model": "MiniMax Music 3.0",
-       "org": "MiniMax",
-       "score": 1000,
+       "model": "Lyria 4",
+       "org": "Google",
+       "score": 1011.2,
        "ci95": [
-        1000,
-        1000
+        990.21,
+        1032.21
        ],
-       "appearances": 4994,
-       "release_date": "2026-08-13",
+       "appearances": 1624,
+       "release_date": null,
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 14,
-       "model": "MiniMax Music 2.6",
-       "org": "MiniMax",
-       "score": 990.2,
+       "model": "Eleven Music v2",
+       "org": "ElevenLabs",
+       "score": 1009.9,
        "ci95": [
-        975.17,
-        1005.17
+        995.93,
+        1023.93
        ],
-       "appearances": 4855,
-       "release_date": "2026-04-10",
+       "appearances": 5083,
+       "release_date": "2026-05-27",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 15,
-       "model": "MiniMax Music 2.5+",
-       "org": "MiniMax",
-       "score": 987.0,
+       "model": "Eleven Music",
+       "org": "ElevenLabs",
+       "score": 1002.2,
        "ci95": [
-        971.95,
-        1001.95
+        988.17,
+        1016.17
        ],
-       "appearances": 5055,
-       "release_date": "2026-03-04",
+       "appearances": 5043,
+       "release_date": "2025-08-05",
        "license": "proprietary/closed (no open-weights link shown)"
       }
      ]
@@ -2623,153 +2649,192 @@
      "url": "https://artificialanalysis.ai/music/leaderboard/instrumental",
      "metric": "Elo (blind arena votes)",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (page snapshot)",
+     "data_date": "2026-12-30 (page snapshot)",
      "entries": [
       {
        "rank": 1,
-       "model": "Suno v6",
+       "model": "Suno v6.1",
        "org": "Suno",
-       "score": 1144.6,
+       "score": 1148.2,
        "ci95": [
-        1125.56,
-        1163.56
+        1126.22,
+        1170.22
        ],
-       "appearances": 3008,
-       "release_date": "2026-09-09",
-       "license": "proprietary/closed (no open-weights link shown)"
-      },
-      {
-       "rank": 2,
-       "model": "Mureka V9.6",
-       "org": "Mureka",
-       "score": 1144.4,
-       "ci95": [
-        1123.42,
-        1165.42
-       ],
-       "appearances": 2256,
+       "appearances": 1832,
        "release_date": null,
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
-       "rank": 3,
-       "model": "Suno v6-mini",
+       "rank": 2,
+       "model": "Suno v6",
        "org": "Suno",
-       "score": 1110.2,
+       "score": 1146.8,
        "ci95": [
-        1092.2,
-        1128.2
+        1128.81,
+        1164.81
        ],
-       "appearances": 3125,
+       "appearances": 3187,
        "release_date": "2026-09-09",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
-       "rank": 4,
-       "model": "Mureka V9.5",
+       "rank": 3,
+       "model": "Mureka V9.6",
        "org": "Mureka",
-       "score": 1082.4,
+       "score": 1141.3,
        "ci95": [
-        1064.38,
-        1100.38
+        1121.29,
+        1161.29
        ],
-       "appearances": 3116,
-       "release_date": "2026-08-31",
+       "appearances": 2437,
+       "release_date": null,
+       "license": "proprietary/closed (no open-weights link shown)"
+      },
+      {
+       "rank": 4,
+       "model": "Suno v6-mini",
+       "org": "Suno",
+       "score": 1107.6,
+       "ci95": [
+        1089.62,
+        1125.62
+       ],
+       "appearances": 3283,
+       "release_date": "2026-09-09",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 5,
-       "model": "Mureka V9",
-       "org": "Mureka",
-       "score": 1077.7,
+       "model": "Suno v6.1-wild",
+       "org": "Suno",
+       "score": 1091.9,
        "ci95": [
-        1059.7,
-        1095.7
+        1070.86,
+        1112.86
        ],
-       "appearances": 3144,
-       "release_date": "2026-03-27",
+       "appearances": 1821,
+       "release_date": null,
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 6,
-       "model": "Lyria 3 Pro",
-       "org": "Google",
-       "score": 1071.1,
+       "model": "Mureka V9.5",
+       "org": "Mureka",
+       "score": 1080.0,
        "ci95": [
-        1053.09,
-        1089.09
+        1062.05,
+        1098.05
        ],
-       "appearances": 3116,
-       "release_date": "2026-03-25",
+       "appearances": 3290,
+       "release_date": "2026-08-31",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 7,
-       "model": "Lyria 3.5",
-       "org": "Google",
-       "score": 1069.3,
+       "model": "Mureka V9",
+       "org": "Mureka",
+       "score": 1077.0,
        "ci95": [
-        1051.32,
-        1087.32
+        1058.95,
+        1094.95
        ],
-       "appearances": 3110,
-       "release_date": "2026-07-29",
+       "appearances": 3292,
+       "release_date": "2026-03-27",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 8,
-       "model": "Eleven Music",
-       "org": "ElevenLabs",
-       "score": 1017.5,
+       "model": "Lyria 3 Pro",
+       "org": "Google",
+       "score": 1073.9,
        "ci95": [
-        999.49,
-        1035.49
+        1055.91,
+        1091.91
        ],
-       "appearances": 3046,
-       "release_date": "2025-08-05",
+       "appearances": 3281,
+       "release_date": "2026-03-25",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 9,
-       "model": "Eleven Music v2",
-       "org": "ElevenLabs",
-       "score": 1009.4,
+       "model": "Lyria 3.5",
+       "org": "Google",
+       "score": 1070.6,
        "ci95": [
-        991.38,
-        1027.38
+        1052.59,
+        1088.59
        ],
-       "appearances": 3116,
-       "release_date": "2026-05-27",
+       "appearances": 3254,
+       "release_date": "2026-07-29",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 10,
-       "model": "Stable Audio 3 Large",
-       "org": "Stability.ai",
-       "score": 1006.6,
+       "model": "Lyria 4",
+       "org": "Google",
+       "score": 1070.2,
        "ci95": [
-        988.57,
-        1024.5700000000002
+        1048.21,
+        1092.21
        ],
-       "appearances": 3073,
-       "release_date": "2026-05-20",
+       "appearances": 1699,
+       "release_date": null,
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 11,
-       "model": "MiniMax Music 2.5+",
-       "org": "MiniMax",
-       "score": 1001.6,
+       "model": "Eleven Music",
+       "org": "ElevenLabs",
+       "score": 1016.6,
        "ci95": [
-        983.63,
-        1019.63
+        998.6,
+        1034.6
        ],
-       "appearances": 3033,
-       "release_date": "2026-03-04",
+       "appearances": 3197,
+       "release_date": "2025-08-05",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 12,
+       "model": "Eleven Music v2",
+       "org": "ElevenLabs",
+       "score": 1011.3,
+       "ci95": [
+        993.27,
+        1029.27
+       ],
+       "appearances": 3286,
+       "release_date": "2026-05-27",
+       "license": "proprietary/closed (no open-weights link shown)"
+      },
+      {
+       "rank": 13,
+       "model": "Stable Audio 3 Large",
+       "org": "Stability.ai",
+       "score": 1006.9,
+       "ci95": [
+        988.93,
+        1024.9299999999998
+       ],
+       "appearances": 3230,
+       "release_date": "2026-05-20",
+       "license": "proprietary/closed (no open-weights link shown)"
+      },
+      {
+       "rank": 14,
+       "model": "MiniMax Music 2.5+",
+       "org": "MiniMax",
+       "score": 1002.8,
+       "ci95": [
+        984.84,
+        1020.84
+       ],
+       "appearances": 3200,
+       "release_date": "2026-03-04",
+       "license": "proprietary/closed (no open-weights link shown)"
+      },
+      {
+       "rank": 15,
        "model": "MiniMax Music 3.0",
        "org": "MiniMax",
        "score": 1000,
@@ -2777,47 +2842,8 @@
         1000,
         1000
        ],
-       "appearances": 3037,
+       "appearances": 3199,
        "release_date": "2026-08-13",
-       "license": "proprietary/closed (no open-weights link shown)"
-      },
-      {
-       "rank": 13,
-       "model": "Eleven Music v2.5",
-       "org": "ElevenLabs",
-       "score": 999.8,
-       "ci95": [
-        981.8,
-        1017.8
-       ],
-       "appearances": 3042,
-       "release_date": "2026-09-11",
-       "license": "proprietary/closed (no open-weights link shown)"
-      },
-      {
-       "rank": 14,
-       "model": "MiniMax Music 2.6",
-       "org": "MiniMax",
-       "score": 998.7,
-       "ci95": [
-        980.71,
-        1016.71
-       ],
-       "appearances": 3022,
-       "release_date": "2026-04-10",
-       "license": "proprietary/closed (no open-weights link shown)"
-      },
-      {
-       "rank": 15,
-       "model": "Stable Audio 3 Medium",
-       "org": "Stability.ai",
-       "score": 988.6,
-       "ci95": [
-        970.65,
-        1006.65
-       ],
-       "appearances": 3056,
-       "release_date": "2026-05-20",
        "license": "proprietary/closed (no open-weights link shown)"
       }
      ]
@@ -2827,18 +2853,26 @@
      "url": "https://artificialanalysis.ai/speech-to-text/non-streaming",
      "metric": "AA-WER index (word error rate, %)",
      "higher_is_better": false,
-     "data_date": "2026-12-21 (page snapshot)",
+     "data_date": "2026-12-30 (page snapshot)",
      "entries": [
       {
        "rank": 1,
-       "model": "Fun-Realtime-ASR-preview",
-       "org": "Alibaba",
-       "score": 1.67,
-       "host": "Alibaba Cloud",
+       "model": "Seed ASR 2.5",
+       "org": "ByteDance Seed",
+       "score": 1.59,
+       "host": "BytePlus",
        "license": "proprietary"
       },
       {
        "rank": 2,
+       "model": "Fun-Realtime-ASR-preview",
+       "org": "Alibaba",
+       "score": 1.67,
+       "host": null,
+       "license": "proprietary"
+      },
+      {
+       "rank": 3,
        "model": "Scribe v3, ElevenLabs",
        "org": "ElevenLabs",
        "score": 1.87,
@@ -2846,7 +2880,7 @@
        "license": "proprietary"
       },
       {
-       "rank": 3,
+       "rank": 4,
        "model": "MAI-Transcribe-2.5",
        "org": "Microsoft AI",
        "score": 1.88,
@@ -2854,7 +2888,7 @@
        "license": "proprietary"
       },
       {
-       "rank": 4,
+       "rank": 5,
        "model": "Xing-Audio4.0-ASR-Preview",
        "org": "China Telecom AI",
        "score": 1.93,
@@ -2862,15 +2896,15 @@
        "license": "proprietary"
       },
       {
-       "rank": 5,
-       "model": "Voxtral Small Transcribe 3",
+       "rank": 6,
+       "model": "Mistral Voxtral Small Transcribe 3.1",
        "org": "Mistral",
-       "score": 1.93,
+       "score": 1.96,
        "host": "Mistral",
        "license": "proprietary"
       },
       {
-       "rank": 6,
+       "rank": 7,
        "model": "MAI-Transcribe-2",
        "org": "Microsoft AI",
        "score": 1.97,
@@ -2878,7 +2912,7 @@
        "license": "proprietary"
       },
       {
-       "rank": 7,
+       "rank": 8,
        "model": "Zoom Scribe V2.1 Pro",
        "org": "Zoom",
        "score": 1.98,
@@ -2886,15 +2920,15 @@
        "license": "proprietary"
       },
       {
-       "rank": 8,
-       "model": "Voxtral Mini Transcribe 3",
+       "rank": 9,
+       "model": "Mistral Voxtral Mini Transcribe 3.1",
        "org": "Mistral",
-       "score": 2.0,
+       "score": 1.98,
        "host": "Mistral",
        "license": "proprietary"
       },
       {
-       "rank": 9,
+       "rank": 10,
        "model": "Scribe v2, ElevenLabs",
        "org": "ElevenLabs",
        "score": 2.11,
@@ -2902,7 +2936,7 @@
        "license": "proprietary"
       },
       {
-       "rank": 10,
+       "rank": 11,
        "model": "Gemini Transcribe 1",
        "org": "Google",
        "score": 2.14,
@@ -2910,7 +2944,7 @@
        "license": "proprietary"
       },
       {
-       "rank": 11,
+       "rank": 12,
        "model": "SOV-Transcribe-1, Salesforce",
        "org": "Salesforce",
        "score": 2.17,
@@ -2918,7 +2952,7 @@
        "license": "open weights"
       },
       {
-       "rank": 12,
+       "rank": 13,
        "model": "Grok Voice Transcribe 2.0",
        "org": "SpaceXAI",
        "score": 2.23,
@@ -2926,27 +2960,19 @@
        "license": "proprietary"
       },
       {
-       "rank": 13,
+       "rank": 14,
+       "model": "Cohere Transcribe 2",
+       "org": "Cohere",
+       "score": 2.29,
+       "host": "OpenRouter",
+       "license": "open weights"
+      },
+      {
+       "rank": 15,
        "model": "MAI-Transcribe-1.5",
        "org": "Microsoft AI",
        "score": 2.29,
        "host": "Microsoft AI",
-       "license": "proprietary"
-      },
-      {
-       "rank": 14,
-       "model": "AssemblyAI-STT-3.7",
-       "org": "AssemblyAI",
-       "score": 2.44,
-       "host": "AssemblyAI",
-       "license": "proprietary"
-      },
-      {
-       "rank": 15,
-       "model": "StepAudio 3 ASR",
-       "org": "StepFun",
-       "score": 2.46,
-       "host": "StepFun",
        "license": "proprietary"
       }
      ]
@@ -3074,7 +3100,7 @@
    "categories": [
     {
      "category": "Speech-to-Text (English short-form)",
-     "metric": "Average WER (%) over 9 public sets + 2 private sets",
+     "metric": "Average WER (%) over 7 public sets + 2 private sets",
      "higher_is_better": false,
      "entries": [
       {
@@ -3135,6 +3161,14 @@
       },
       {
        "rank": 8,
+       "model": "milk-labs/one-percent_cohere-transcribe-2.0",
+       "org": "milk-labs",
+       "score": 4.98,
+       "license": "apache-2.0",
+       "hf_id": "milk-labs/one-percent_cohere-transcribe-2.0"
+      },
+      {
+       "rank": 9,
        "model": "ishiki-labs/ishiki-asr-1.0",
        "org": "ishiki-labs",
        "score": 5.02,
@@ -3142,7 +3176,7 @@
        "hf_id": "ishiki-labs/ishiki-asr-1.0"
       },
       {
-       "rank": 9,
+       "rank": 10,
        "model": "eesi-ai/nur-v1",
        "org": "eesi-ai",
        "score": 5.07,
@@ -3150,7 +3184,7 @@
        "hf_id": null
       },
       {
-       "rank": 10,
+       "rank": 11,
        "model": "OtterAI/speech-v3.1",
        "org": "OtterAI",
        "score": 5.21,
@@ -3158,7 +3192,7 @@
        "hf_id": null
       },
       {
-       "rank": 11,
+       "rank": 12,
        "model": "AISpeech/aispeech-ASR-1206-hf",
        "org": "AISpeech",
        "score": 5.3,
@@ -3166,7 +3200,7 @@
        "hf_id": "AISpeech/aispeech-ASR-1206-hf"
       },
       {
-       "rank": 12,
+       "rank": 13,
        "model": "p99lab/audrey-1",
        "org": "p99lab",
        "score": 5.37,
@@ -3174,7 +3208,7 @@
        "hf_id": null
       },
       {
-       "rank": 13,
+       "rank": 14,
        "model": "Sonaflow/bessel-consensus3-r1",
        "org": "Sonaflow",
        "score": 5.4,
@@ -3182,24 +3216,16 @@
        "hf_id": null
       },
       {
-       "rank": 14,
+       "rank": 15,
        "model": "assemblyai/assemblyai-stt-3-7",
        "org": "assemblyai",
        "score": 5.41,
        "license": "Proprietary",
        "hf_id": null
-      },
-      {
-       "rank": 15,
-       "model": "Banafo/KrokoMusci",
-       "org": "Banafo",
-       "score": 5.49,
-       "license": "other",
-       "hf_id": "Banafo/KrokoMusci"
       }
      ],
      "url": "https://huggingface.co/spaces/hf-audio/open_asr_leaderboard",
-     "data_date": "2026-12-21 (space updated 2026-12-18)"
+     "data_date": "2026-12-30 (space updated 2026-12-30)"
     },
     {
      "category": "Speech-to-Text (English short-form, open weights only)",
@@ -3232,6 +3258,14 @@
       },
       {
        "rank": 4,
+       "model": "milk-labs/one-percent_cohere-transcribe-2.0",
+       "org": "milk-labs",
+       "score": 4.98,
+       "license": "apache-2.0",
+       "hf_id": "milk-labs/one-percent_cohere-transcribe-2.0"
+      },
+      {
+       "rank": 5,
        "model": "ishiki-labs/ishiki-asr-1.0",
        "org": "ishiki-labs",
        "score": 5.02,
@@ -3239,7 +3273,7 @@
        "hf_id": "ishiki-labs/ishiki-asr-1.0"
       },
       {
-       "rank": 5,
+       "rank": 6,
        "model": "AISpeech/aispeech-ASR-1206-hf",
        "org": "AISpeech",
        "score": 5.3,
@@ -3247,7 +3281,7 @@
        "hf_id": "AISpeech/aispeech-ASR-1206-hf"
       },
       {
-       "rank": 6,
+       "rank": 7,
        "model": "Banafo/KrokoMusci",
        "org": "Banafo",
        "score": 5.49,
@@ -3255,7 +3289,7 @@
        "hf_id": "Banafo/KrokoMusci"
       },
       {
-       "rank": 7,
+       "rank": 8,
        "model": "oruk/oruk-fourier-2b",
        "org": "oruk",
        "score": 5.52,
@@ -3263,7 +3297,7 @@
        "hf_id": "oruk/oruk-fourier-2b"
       },
       {
-       "rank": 8,
+       "rank": 9,
        "model": "SperoAI/odesa-1-mini",
        "org": "SperoAI",
        "score": 5.53,
@@ -3271,7 +3305,7 @@
        "hf_id": "SperoAI/odesa-1-mini"
       },
       {
-       "rank": 9,
+       "rank": 10,
        "model": "TheStageAI/thewhisper-large-v3-turbo",
        "org": "TheStageAI",
        "score": 5.65,
@@ -3279,7 +3313,15 @@
        "hf_id": "TheStageAI/thewhisper-large-v3-turbo"
       },
       {
-       "rank": 10,
+       "rank": 11,
+       "model": "milk-labs/skim-0.5_cohere-transcribe-2.0-nano",
+       "org": "milk-labs",
+       "score": 5.67,
+       "license": "apache-2.0",
+       "hf_id": "milk-labs/skim-0.5_cohere-transcribe-2.0-nano"
+      },
+      {
+       "rank": 12,
        "model": "Musci-research/Musci-ASR-qwen-1019-hf",
        "org": "Musci-research",
        "score": 5.7,
@@ -3287,7 +3329,7 @@
        "hf_id": "Musci-research/Musci-ASR-qwen-1019-hf"
       },
       {
-       "rank": 11,
+       "rank": 13,
        "model": "CohereLabs/cohere-transcribe-2.0-nano",
        "org": "CohereLabs",
        "score": 5.77,
@@ -3295,7 +3337,7 @@
        "hf_id": "CohereLabs/cohere-transcribe-2.0-nano"
       },
       {
-       "rank": 12,
+       "rank": 14,
        "model": "SperoAI/odesa-1-fast",
        "org": "SperoAI",
        "score": 5.83,
@@ -3303,43 +3345,27 @@
        "hf_id": "SperoAI/odesa-1-fast"
       },
       {
-       "rank": 13,
-       "model": "OpenWhispr/ribbon-1",
-       "org": "OpenWhispr",
-       "score": 5.92,
-       "license": "agpl-3.0",
-       "hf_id": "OpenWhispr/ribbon-1"
-      },
-      {
-       "rank": 14,
-       "model": "salesforce-sovereign-intelligence/SOV-Transcribe-1",
-       "org": "salesforce-sovereign-intelligence",
-       "score": 5.96,
-       "license": "apache-2.0",
-       "hf_id": "salesforce-sovereign-intelligence/SOV-Transcribe-1"
-      },
-      {
        "rank": 15,
-       "model": "oruk/orukqwen-asr-1.7b",
-       "org": "oruk",
-       "score": 5.97,
+       "model": "qvac/TranscribePsy2-0.6B",
+       "org": "qvac",
+       "score": 5.88,
        "license": "apache-2.0",
-       "hf_id": "oruk/orukqwen-asr-1.7b"
+       "hf_id": "qvac/TranscribePsy2-0.6B"
       }
      ],
      "url": "https://huggingface.co/spaces/hf-audio/open_asr_leaderboard",
-     "data_date": "2026-12-21 (space updated 2026-12-18)"
+     "data_date": "2026-12-30 (space updated 2026-12-30)"
     },
     {
      "category": "Speech-to-Text (multilingual, 7 languages)",
-     "metric": "Average Rank across 11 languages (zh, de, fr, it, es, pt, hi, nl, hy, ur, vi), the board's ranking metric; lower is better",
+     "metric": "Average Rank across 15 languages (zh, de, fr, it, es, pt, hi, nl, hy, ur, vi, tr, pl, ne, ko), the board's ranking metric; lower is better",
      "higher_is_better": false,
      "entries": [
       {
        "rank": 1,
-       "model": "assemblyai/assemblyai-stt-3-7",
-       "org": "assemblyai",
-       "score": 6.82,
+       "model": "microsoft/azure-speech-09-2026",
+       "org": "microsoft",
+       "score": 5.0,
        "license": "Proprietary",
        "hf_id": null
       },
@@ -3347,117 +3373,117 @@
        "rank": 2,
        "model": "gemini/gemini-transcribe-1",
        "org": "gemini",
-       "score": 8.64,
+       "score": 7.2,
        "license": "Proprietary",
        "hf_id": null
       },
       {
        "rank": 3,
-       "model": "microsoft/azure-speech-09-2026",
-       "org": "microsoft",
-       "score": 11.55,
+       "model": "yoob/yoob-asr-pro-v1",
+       "org": "yoob",
+       "score": 8.2,
        "license": "Proprietary",
        "hf_id": null
       },
       {
        "rank": 4,
-       "model": "openai/gpt-transcribe",
-       "org": "openai",
-       "score": 13.36,
+       "model": "eesi-ai/nur-v1",
+       "org": "eesi-ai",
+       "score": 8.93,
        "license": "Proprietary",
        "hf_id": null
       },
       {
        "rank": 5,
-       "model": "eesi-ai/nur-v1",
-       "org": "eesi-ai",
-       "score": 13.91,
+       "model": "assemblyai/assemblyai-stt-3-7",
+       "org": "assemblyai",
+       "score": 9.4,
        "license": "Proprietary",
        "hf_id": null
       },
       {
        "rank": 6,
-       "model": "yoob/yoob-asr-pro-v1",
-       "org": "yoob",
-       "score": 15.0,
-       "license": "Proprietary",
-       "hf_id": null
+       "model": "CohereLabs/cohere-transcribe-2.0",
+       "org": "CohereLabs",
+       "score": 10.8,
+       "license": "apache-2.0",
+       "hf_id": "CohereLabs/cohere-transcribe-2.0"
       },
       {
        "rank": 7,
        "model": "speechmatics/melia-1",
        "org": "speechmatics",
-       "score": 18.55,
+       "score": 11.2,
        "license": "Proprietary",
        "hf_id": null
       },
       {
        "rank": 8,
-       "model": "modulate/multilingual",
-       "org": "modulate",
-       "score": 19.27,
+       "model": "openai/gpt-transcribe",
+       "org": "openai",
+       "score": 11.2,
        "license": "Proprietary",
        "hf_id": null
       },
       {
        "rank": 9,
-       "model": "soniox/stt-async-v5",
-       "org": "soniox",
-       "score": 21.45,
+       "model": "reson8/rumble-2",
+       "org": "reson8",
+       "score": 12.67,
        "license": "Proprietary",
        "hf_id": null
       },
       {
        "rank": 10,
-       "model": "SperoAI/odesa-1-pro",
-       "org": "SperoAI",
-       "score": 21.73,
-       "license": "cc-by-nc-4.0",
-       "hf_id": "SperoAI/odesa-1-pro"
+       "model": "TheStageAI/thewhisper-large-v3-turbo",
+       "org": "TheStageAI",
+       "score": 13.27,
+       "license": "cc-by-4.0",
+       "hf_id": "TheStageAI/thewhisper-large-v3-turbo"
       },
       {
        "rank": 11,
-       "model": "sprag/symphony",
-       "org": "sprag",
-       "score": 23.27,
+       "model": "soniox/stt-async-v5",
+       "org": "soniox",
+       "score": 13.6,
        "license": "Proprietary",
        "hf_id": null
       },
       {
        "rank": 12,
-       "model": "speechmatics/enhanced",
-       "org": "speechmatics",
-       "score": 23.82,
-       "license": "Proprietary",
-       "hf_id": null
+       "model": "SperoAI/odesa-1-pro",
+       "org": "SperoAI",
+       "score": 14.13,
+       "license": "cc-by-nc-4.0",
+       "hf_id": "SperoAI/odesa-1-pro"
       },
       {
        "rank": 13,
-       "model": "hf-audio/omniasr-llm-7b-v2",
-       "org": "hf-audio",
-       "score": 24.73,
-       "license": "apache-2.0",
-       "hf_id": "hf-audio/omniasr-llm-7b-v2"
+       "model": "speechmatics/enhanced",
+       "org": "speechmatics",
+       "score": 17.53,
+       "license": "Proprietary",
+       "hf_id": null
       },
       {
        "rank": 14,
-       "model": "CohereLabs/cohere-transcribe-2.0",
-       "org": "CohereLabs",
-       "score": 25.09,
-       "license": "apache-2.0",
-       "hf_id": "CohereLabs/cohere-transcribe-2.0"
+       "model": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+       "org": "nvidia",
+       "score": 17.8,
+       "license": "other",
+       "hf_id": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
       },
       {
        "rank": 15,
-       "model": "reson8/rumble-2",
-       "org": "reson8",
-       "score": 25.45,
-       "license": "Proprietary",
-       "hf_id": null
+       "model": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-FP8",
+       "org": "nvidia",
+       "score": 18.27,
+       "license": "other",
+       "hf_id": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-FP8"
       }
      ],
      "url": "https://huggingface.co/spaces/hf-audio/open_asr_leaderboard",
-     "data_date": "2026-12-21 (space updated 2026-12-18)"
+     "data_date": "2026-12-30 (space updated 2026-12-30)"
     },
     {
      "category": "Speech-to-Text (English long-form)",
@@ -3586,7 +3612,7 @@
       }
      ],
      "url": "https://huggingface.co/spaces/hf-audio/open_asr_leaderboard",
-     "data_date": "2026-12-21 (space updated 2026-12-18)"
+     "data_date": "2026-12-30 (space updated 2026-12-30)"
     }
    ]
   },
@@ -3599,7 +3625,7 @@
      "url": "https://tts-agi-tts-arena-v2.hf.space/api/leaderboard?type=tts",
      "metric": "Elo (blind pairwise votes); rank as shown on site (tiered, uncertainty-aware)",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (live API)",
+     "data_date": "2026-12-30 (live API)",
      "entries": [
       {
        "rank": 1,
@@ -3794,14 +3820,14 @@
      "url": "https://3d-arena-3d-arena.hf.space/api/leaderboard",
      "metric": "Elo (blind pairwise votes)",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (live API; space updated 2026-11-25)",
+     "data_date": "2026-12-30 (live API; space updated 2026-11-25)",
      "entries": [
       {
        "rank": 1,
        "model": "PicGen3D",
        "org": null,
        "score": 1419,
-       "votes": 4386,
+       "votes": 4388,
        "license": "proprietary",
        "hf_id": null
       },
@@ -3809,8 +3835,8 @@
        "rank": 2,
        "model": "TRELLIS-3DGS",
        "org": "Microsoft",
-       "score": 1402,
-       "votes": 4847,
+       "score": 1401,
+       "votes": 4849,
        "license": "open source",
        "hf_id": "microsoft/TRELLIS-image-large"
       },
@@ -3818,8 +3844,8 @@
        "rank": 3,
        "model": "Meshy-6",
        "org": "Meshy",
-       "score": 1347,
-       "votes": 1094,
+       "score": 1346,
+       "votes": 1108,
        "license": "proprietary",
        "hf_id": null
       },
@@ -3827,8 +3853,8 @@
        "rank": 4,
        "model": "404_GEN",
        "org": "404-GEN (Bittensor)",
-       "score": 1336,
-       "votes": 1511,
+       "score": 1337,
+       "votes": 1518,
        "license": "proprietary",
        "hf_id": null
       },
@@ -3836,8 +3862,8 @@
        "rank": 5,
        "model": "Meshy-7",
        "org": "Meshy",
-       "score": 1324,
-       "votes": 403,
+       "score": 1325,
+       "votes": 424,
        "license": "proprietary",
        "hf_id": null
       },
@@ -3845,7 +3871,7 @@
        "rank": 6,
        "model": "TRELLIS",
        "org": "Microsoft",
-       "score": 1307,
+       "score": 1306,
        "votes": 5794,
        "license": "open source",
        "hf_id": "microsoft/TRELLIS-image-large"
@@ -3855,7 +3881,7 @@
        "model": "Zaohaowu3D",
        "org": null,
        "score": 1299,
-       "votes": 3006,
+       "votes": 3012,
        "license": "proprietary",
        "hf_id": null
       },
@@ -3864,61 +3890,61 @@
        "model": "Hunyuan3D-2",
        "org": "Tencent",
        "score": 1288,
-       "votes": 5255,
+       "votes": 5261,
        "license": "open source",
        "hf_id": "tencent/Hunyuan3D-2"
       },
       {
        "rank": 9,
-       "model": "Hunyuan3D-2.1",
-       "org": "Tencent",
-       "score": 1275,
-       "votes": 2245,
-       "license": "open source",
-       "hf_id": "tencent/Hunyuan3D-2.1"
-      },
-      {
-       "rank": 10,
        "model": "BLIP-3D",
        "org": null,
-       "score": 1273,
-       "votes": 99,
+       "score": 1275,
+       "votes": 186,
        "license": "proprietary",
        "hf_id": null
       },
       {
-       "rank": 11,
-       "model": "SAM-3D-Objects-3DGS",
-       "org": "Meta",
-       "score": 1272,
-       "votes": 1446,
+       "rank": 10,
+       "model": "Hunyuan3D-2.1",
+       "org": "Tencent",
+       "score": 1275,
+       "votes": 2254,
        "license": "open source",
-       "hf_id": "facebook/sam-3d-objects"
+       "hf_id": "tencent/Hunyuan3D-2.1"
       },
       {
-       "rank": 12,
+       "rank": 11,
        "model": "InstantMesh",
        "org": "Tencent ARC",
        "score": 1271,
-       "votes": 11619,
+       "votes": 11620,
        "license": "open source",
        "hf_id": "TencentARC/InstantMesh"
       },
       {
+       "rank": 12,
+       "model": "SAM-3D-Objects-3DGS",
+       "org": "Meta",
+       "score": 1270,
+       "votes": 1456,
+       "license": "open source",
+       "hf_id": "facebook/sam-3d-objects"
+      },
+      {
        "rank": 13,
-       "model": "Pixal3D",
+       "model": "UniLat3D-3DGS",
        "org": null,
-       "score": 1255,
-       "votes": 474,
+       "score": 1249,
+       "votes": 503,
        "license": "open source",
        "hf_id": null
       },
       {
        "rank": 14,
-       "model": "UniLat3D-3DGS",
+       "model": "Pixal3D",
        "org": null,
-       "score": 1249,
-       "votes": 468,
+       "score": 1248,
+       "votes": 509,
        "license": "open source",
        "hf_id": null
       },
@@ -3927,7 +3953,7 @@
        "model": "Unique3D",
        "org": "Tsinghua/AVAR",
        "score": 1229,
-       "votes": 10100,
+       "votes": 10104,
        "license": "open source",
        "hf_id": "Wuvin/Unique3D"
       }
@@ -3944,7 +3970,7 @@
      "url": "https://huggingface.co/spaces/mteb/leaderboard (backend mteb-leaderboard-backend.hf.space/v1/benchmarks/MTEB(eng, v2)/scores)",
      "metric": "Mean (Task) score x100; rank is the leaderboard Borda rank",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (live API)",
+     "data_date": "2026-12-30 (live API)",
      "entries": [
       {
        "rank": 1,
@@ -3978,16 +4004,6 @@
       },
       {
        "rank": 4,
-       "model": "ByteDance-Seed/Seed1.5-Embedding",
-       "org": "ByteDance-Seed",
-       "score": 74.76,
-       "mean_task_type": 68.56,
-       "license": "proprietary/closed",
-       "params_total_b": null,
-       "hf_id": null
-      },
-      {
-       "rank": 5,
        "model": "Qwen/Qwen3-Embedding-8B",
        "org": "Qwen",
        "score": 75.22,
@@ -3995,6 +4011,16 @@
        "license": "apache-2.0",
        "params_total_b": 7.567,
        "hf_id": "Qwen/Qwen3-Embedding-8B"
+      },
+      {
+       "rank": 5,
+       "model": "ByteDance-Seed/Seed1.5-Embedding",
+       "org": "ByteDance-Seed",
+       "score": 74.76,
+       "mean_task_type": 68.56,
+       "license": "proprietary/closed",
+       "params_total_b": null,
+       "hf_id": null
       },
       {
        "rank": 6,
@@ -4103,7 +4129,7 @@
      "url": "https://huggingface.co/spaces/mteb/leaderboard (backend mteb-leaderboard-backend.hf.space/v1/benchmarks/MTEB(Multilingual, v2)/scores)",
      "metric": "Mean (Task) score x100; rank is the leaderboard Borda rank",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (live API)",
+     "data_date": "2026-12-30 (live API)",
      "entries": [
       {
        "rank": 1,
@@ -4247,13 +4273,13 @@
       },
       {
        "rank": 15,
-       "model": "jinaai/jina-embeddings-v5-omni-small",
+       "model": "jinaai/jina-embeddings-v5.1-omni-small",
        "org": "jinaai",
-       "score": 67.0,
-       "mean_task_type": 58.9,
+       "score": 67.13,
+       "mean_task_type": 58.72,
        "license": "cc-by-nc-4.0",
        "params_total_b": 1.626,
-       "hf_id": "jinaai/jina-embeddings-v5-omni-small"
+       "hf_id": "jinaai/jina-embeddings-v5.1-omni-small"
       }
      ]
     },
@@ -4262,7 +4288,7 @@
      "url": "https://huggingface.co/spaces/mteb/leaderboard (backend mteb-leaderboard-backend.hf.space/v1/benchmarks/MTEB(Code, v1)/scores)",
      "metric": "Mean (Task) score x100; rank is the leaderboard Borda rank",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (live API)",
+     "data_date": "2026-12-30 (live API)",
      "entries": [
       {
        "rank": 1,
@@ -4295,7 +4321,7 @@
        "hf_id": "codefuse-ai/C2LLM-7B"
       },
       {
-       "rank": 3,
+       "rank": 4,
        "model": "Bytedance/Seed1.6-embedding-1215",
        "org": "Bytedance",
        "score": 80.71,
@@ -4356,6 +4382,16 @@
       },
       {
        "rank": 10,
+       "model": "infly/inf-retriever-v1-1.5b-pro",
+       "org": "infly",
+       "score": 77.18,
+       "mean_task_type": 77.18,
+       "license": "apache-2.0",
+       "params_total_b": 1.543,
+       "hf_id": "infly/inf-retriever-v1-1.5b-pro"
+      },
+      {
+       "rank": 11,
        "model": "codefuse-ai/F2LLM-v2-1.7B",
        "org": "codefuse-ai",
        "score": 78.76,
@@ -4365,7 +4401,7 @@
        "hf_id": "codefuse-ai/F2LLM-v2-1.7B"
       },
       {
-       "rank": 11,
+       "rank": 12,
        "model": "ai-sage/Giga-Embeddings-instruct-10B-A1.8B-0826",
        "org": "ai-sage",
        "score": 78.43,
@@ -4375,7 +4411,7 @@
        "hf_id": "ai-sage/Giga-Embeddings-instruct-10B-A1.8B-0826"
       },
       {
-       "rank": 12,
+       "rank": 13,
        "model": "papr-ai/papr-embed-code-1-0.6b",
        "org": "papr-ai",
        "score": 77.43,
@@ -4385,7 +4421,7 @@
        "hf_id": "papr-ai/papr-embed-code-1-0.6b"
       },
       {
-       "rank": 13,
+       "rank": 14,
        "model": "perplexity-ai/pplx-embed-v1-4b",
        "org": "perplexity-ai",
        "score": 78.73,
@@ -4395,7 +4431,7 @@
        "hf_id": "perplexity-ai/pplx-embed-v1-4b"
       },
       {
-       "rank": 14,
+       "rank": 15,
        "model": "codefuse-ai/F2LLM-v2-0.6B",
        "org": "codefuse-ai",
        "score": 77.41,
@@ -4403,16 +4439,6 @@
        "license": "apache-2.0",
        "params_total_b": 0.596,
        "hf_id": "codefuse-ai/F2LLM-v2-0.6B"
-      },
-      {
-       "rank": 15,
-       "model": "ICT-TIME-and-Querit/ICT-TIME-and-Querit-embedding-v1",
-       "org": "ICT-TIME-and-Querit",
-       "score": 78.02,
-       "mean_task_type": 78.02,
-       "license": "apache-2.0",
-       "params_total_b": 4.022,
-       "hf_id": "ICT-TIME-and-Querit/ICT-TIME-and-Querit-embedding-v1"
       }
      ]
     },
@@ -4421,10 +4447,20 @@
      "url": "https://huggingface.co/spaces/mteb/leaderboard (backend mteb-leaderboard-backend.hf.space/v1/benchmarks/MIEB(Multilingual)/scores)",
      "metric": "Mean (Task) score x100; rank is the leaderboard Borda rank",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (live API)",
+     "data_date": "2026-12-30 (live API)",
      "entries": [
       {
        "rank": 1,
+       "model": "jinaai/jina-embeddings-v5.1-omni-small",
+       "org": "jinaai",
+       "score": 68.18,
+       "mean_task_type": 68.18,
+       "license": "cc-by-nc-4.0",
+       "params_total_b": 1.626,
+       "hf_id": "jinaai/jina-embeddings-v5.1-omni-small"
+      },
+      {
+       "rank": 2,
        "model": "dnotitia/DNA-VL-STEER-2B",
        "org": "dnotitia",
        "score": 67.53,
@@ -4434,7 +4470,7 @@
        "hf_id": "dnotitia/DNA-VL-STEER-2B"
       },
       {
-       "rank": 2,
+       "rank": 3,
        "model": "jinaai/jina-embeddings-v5-omni-small",
        "org": "jinaai",
        "score": 65.07,
@@ -4444,7 +4480,7 @@
        "hf_id": "jinaai/jina-embeddings-v5-omni-small"
       },
       {
-       "rank": 3,
+       "rank": 4,
        "model": "mongodb/voyage-multimodal-3",
        "org": "mongodb",
        "score": 63.79,
@@ -4454,7 +4490,17 @@
        "hf_id": null
       },
       {
-       "rank": 4,
+       "rank": 5,
+       "model": "jinaai/jina-embeddings-v5.1-omni-nano",
+       "org": "jinaai",
+       "score": 62.81,
+       "mean_task_type": 62.81,
+       "license": "cc-by-nc-4.0",
+       "params_total_b": 0.986,
+       "hf_id": "jinaai/jina-embeddings-v5.1-omni-nano"
+      },
+      {
+       "rank": 6,
        "model": "royokong/e5-v",
        "org": "royokong",
        "score": 58.16,
@@ -4464,7 +4510,7 @@
        "hf_id": "royokong/e5-v"
       },
       {
-       "rank": 5,
+       "rank": 7,
        "model": "mistralai/Mistral-Multimodal-Embed-1B",
        "org": "mistralai",
        "score": 57.34,
@@ -4474,7 +4520,7 @@
        "hf_id": "mistralai/Mistral-Multimodal-Embed-1B"
       },
       {
-       "rank": 6,
+       "rank": 8,
        "model": "google/siglip-so400m-patch14-384",
        "org": "google",
        "score": 57.09,
@@ -4484,7 +4530,7 @@
        "hf_id": "google/siglip-so400m-patch14-384"
       },
       {
-       "rank": 7,
+       "rank": 9,
        "model": "google/siglip-large-patch16-384",
        "org": "google",
        "score": 57.03,
@@ -4494,7 +4540,7 @@
        "hf_id": "google/siglip-large-patch16-384"
       },
       {
-       "rank": 8,
+       "rank": 10,
        "model": "google/siglip-large-patch16-256",
        "org": "google",
        "score": 55.15,
@@ -4504,7 +4550,7 @@
        "hf_id": "google/siglip-large-patch16-256"
       },
       {
-       "rank": 9,
+       "rank": 11,
        "model": "google/siglip-base-patch16-512",
        "org": "google",
        "score": 54.95,
@@ -4514,7 +4560,7 @@
        "hf_id": "google/siglip-base-patch16-512"
       },
       {
-       "rank": 10,
+       "rank": 12,
        "model": "jinaai/jina-embeddings-v5-omni-nano",
        "org": "jinaai",
        "score": 54.5,
@@ -4524,7 +4570,7 @@
        "hf_id": "jinaai/jina-embeddings-v5-omni-nano"
       },
       {
-       "rank": 11,
+       "rank": 13,
        "model": "laion/CLIP-ViT-bigG-14-laion2B-39B-b160k",
        "org": "laion",
        "score": 54.23,
@@ -4534,7 +4580,7 @@
        "hf_id": "laion/CLIP-ViT-bigG-14-laion2B-39B-b160k"
       },
       {
-       "rank": 12,
+       "rank": 14,
        "model": "google/siglip-base-patch16-384",
        "org": "google",
        "score": 54.21,
@@ -4544,7 +4590,7 @@
        "hf_id": "google/siglip-base-patch16-384"
       },
       {
-       "rank": 13,
+       "rank": 15,
        "model": "QuanSun/EVA02-CLIP-bigE-14-plus",
        "org": "QuanSun",
        "score": 53.47,
@@ -4552,26 +4598,6 @@
        "license": "mit",
        "params_total_b": 5.0,
        "hf_id": "QuanSun/EVA02-CLIP-bigE-14-plus"
-      },
-      {
-       "rank": 14,
-       "model": "laion/CLIP-ViT-L-14-DataComp.XL-s13B-b90K",
-       "org": "laion",
-       "score": 53.44,
-       "mean_task_type": 53.44,
-       "license": "mit",
-       "params_total_b": 0.428,
-       "hf_id": "laion/CLIP-ViT-L-14-DataComp.XL-s13B-b90K"
-      },
-      {
-       "rank": 15,
-       "model": "google/siglip-base-patch16-256-multilingual",
-       "org": "google",
-       "score": 53.09,
-       "mean_task_type": 53.09,
-       "license": "apache-2.0",
-       "params_total_b": 0.371,
-       "hf_id": "google/siglip-base-patch16-256-multilingual"
       }
      ]
     },
@@ -4580,7 +4606,7 @@
      "url": "https://huggingface.co/spaces/mteb/leaderboard (backend mteb-leaderboard-backend.hf.space/v1/benchmarks/ViDoRe(v3)/scores)",
      "metric": "Mean (Task) score x100; rank is the leaderboard Borda rank",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (live API)",
+     "data_date": "2026-12-30 (live API)",
      "entries": [
       {
        "rank": 1,
@@ -4745,7 +4771,7 @@
      "url": "https://huggingface.co/spaces/TIGER-Lab/MMEB-Leaderboard",
      "metric": "Overall score",
      "higher_is_better": true,
-     "data_date": "2026-12-21",
+     "data_date": "2026-12-30",
      "entries": [
       {
        "rank": 1,
@@ -5645,7 +5671,7 @@
      "url": "https://huggingface.co/spaces/Vchitect/VBench_Leaderboard",
      "metric": "VBench Total Score (%)",
      "higher_is_better": true,
-     "data_date": "newest entry 2026-12-02; read 2026-12-21; space updated 2026-11-19",
+     "data_date": "newest entry 2026-12-02; read 2026-12-30; space updated 2026-11-19",
      "entries": [
       {
        "rank": 1,
@@ -5795,7 +5821,7 @@
      "url": "https://huggingface.co/spaces/bgsys/background-removal-arena",
      "metric": "Elo",
      "higher_is_better": true,
-     "data_date": "2026-12-21 (live space; code updated 2026-04-22)",
+     "data_date": "2026-12-30 (live space; code updated 2026-04-22)",
      "entries": [
       {
        "rank": 1,

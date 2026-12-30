@@ -10,5 +10,6 @@
  "salesforce-sovereign-intelligence/SOV-Transcribe-1": "SOV-Transcribe-1",
  "kling-4.0-20261103": "Kling 4.0",
  "Gemini Nano Banana 3": "Nano Banana 3",
- "gpt-6.3-astra": "GPT-6.3 Astra"
+ "gpt-6.3-astra": "GPT-6.3 Astra",
+ "Cohere Transcribe 2": "CohereLabs/cohere-transcribe-2.0"
 }

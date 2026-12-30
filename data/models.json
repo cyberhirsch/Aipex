@@ -100,5 +100,11 @@
   "license": "Apache-2.0 / CC-BY-4.0 / MIT / NSCLv1 (non-commercial parts)",
   "vram_gb": null,
   "vram_note": "Ensemble of 8 models, 20.39B params total per the Open ASR board; no VRAM figure on the model card. AISpeech/aispeech-ASR-pro-1212-hf"
+ },
+ "jinaai/jina-embeddings-v5.1-omni-small": {
+  "open": true,
+  "license": "CC-BY-NC-4.0",
+  "vram_gb": 1.1,
+  "vram_note": "estimate: Q4 + 15% of 1.63B params (model card safetensors). jinaai/jina-embeddings-v5.1-omni-small"
  }
 }
