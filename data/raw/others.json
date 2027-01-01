@@ -2037,18 +2037,18 @@
      "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
      "metric": "Elo (blind arena votes)",
      "higher_is_better": true,
-     "data_date": "2026-12-30 (page snapshot)",
+     "data_date": "2027-01-01 (page snapshot)",
      "entries": [
       {
        "rank": 1,
        "model": "Qwen-Audio-4-TTS",
        "org": "Alibaba",
-       "score": 1369.9,
+       "score": 1370,
        "ci95": [
-        1351.92,
-        1387.92
+        1352,
+        1388
        ],
-       "appearances": 1684,
+       "appearances": 1692,
        "release_date": "2026-12-29",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -2056,12 +2056,12 @@
        "rank": 2,
        "model": "Qwen-Audio-3.1-TTS-Plus",
        "org": "Alibaba",
-       "score": 1364.8,
+       "score": 1366,
        "ci95": [
-        1347.81,
-        1381.81
+        1349,
+        1383
        ],
-       "appearances": 1784,
+       "appearances": 1793,
        "release_date": "2026-10-21",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -2069,12 +2069,12 @@
        "rank": 3,
        "model": "Mistral Voxtral 3.1 TTS",
        "org": "Mistral",
-       "score": 1347.7,
+       "score": 1346,
        "ci95": [
-        1330.68,
-        1364.68
+        1329,
+        1363
        ],
-       "appearances": 1976,
+       "appearances": 1980,
        "release_date": "2026-12-21",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -2082,12 +2082,12 @@
        "rank": 4,
        "model": "Fish Audio S3 Pro",
        "org": "Fish Audio",
-       "score": 1344.6,
+       "score": 1345,
        "ci95": [
-        1327.56,
-        1361.56
+        1328,
+        1362
        ],
-       "appearances": 1688,
+       "appearances": 1692,
        "release_date": "2026-12-02",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -2095,12 +2095,12 @@
        "rank": 5,
        "model": "Eleven v4 Turbo",
        "org": "ElevenLabs",
-       "score": 1344.2,
+       "score": 1344,
        "ci95": [
-        1331.15,
-        1357.15
+        1331,
+        1357
        ],
-       "appearances": 3608,
+       "appearances": 3617,
        "release_date": "2026-09-28",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -2108,12 +2108,12 @@
        "rank": 6,
        "model": "Eleven v4",
        "org": "ElevenLabs",
-       "score": 1343.3,
+       "score": 1343,
        "ci95": [
-        1330.35,
-        1356.35
+        1330,
+        1356
        ],
-       "appearances": 3922,
+       "appearances": 3928,
        "release_date": "2026-09-28",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -2121,12 +2121,12 @@
        "rank": 7,
        "model": "Gradium TTS",
        "org": "Gradium",
-       "score": 1323.7,
+       "score": 1324,
        "ci95": [
-        1302.74,
-        1344.74
+        1303,
+        1345
        ],
-       "appearances": 461,
+       "appearances": 470,
        "release_date": "2026-11-24",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -2134,12 +2134,12 @@
        "rank": 8,
        "model": "StepAudio 3 TTS",
        "org": "StepFun",
-       "score": 1310.7,
+       "score": 1309,
        "ci95": [
-        1296.68,
-        1324.68
+        1295,
+        1323
        ],
-       "appearances": 2934,
+       "appearances": 2937,
        "release_date": "2026-11-19",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -2147,51 +2147,51 @@
        "rank": 9,
        "model": "MOSS-TTS-2.0-Pro-Preview",
        "org": "MOSS AI",
-       "score": 1309.4,
+       "score": 1309,
        "ci95": [
-        1294.44,
-        1324.44
+        1294,
+        1324
        ],
-       "appearances": 2235,
+       "appearances": 2237,
        "release_date": "2026-12-15",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 10,
-       "model": "Simba 3.5",
-       "org": "SpeechifyAI",
-       "score": 1301.5,
+       "model": "Lightning V3.1 Pro (Oct 2026)",
+       "org": "Smallest.ai",
+       "score": 1300,
        "ci95": [
-        1287.5,
-        1315.5
+        1284,
+        1316
        ],
-       "appearances": 2955,
-       "release_date": "2026-11-03",
+       "appearances": 1705,
+       "release_date": "2026-10-29",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 11,
-       "model": "Lightning V3.1 Pro (Oct 2026)",
-       "org": "Smallest.ai",
-       "score": 1301.2,
+       "model": "Simba 3.5",
+       "org": "SpeechifyAI",
+       "score": 1300,
        "ci95": [
-        1285.23,
-        1317.23
+        1286,
+        1314
        ],
-       "appearances": 1701,
-       "release_date": "2026-10-29",
+       "appearances": 2959,
+       "release_date": "2026-11-03",
        "license": "proprietary/closed (no open-weights link shown)"
       },
       {
        "rank": 12,
        "model": "Sonic 3.6",
        "org": "Cartesia",
-       "score": 1299.4,
+       "score": 1299,
        "ci95": [
-        1288.4,
-        1310.4
+        1288,
+        1310
        ],
-       "appearances": 4643,
+       "appearances": 4648,
        "release_date": "2026-08-17",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -2199,12 +2199,12 @@
        "rank": 13,
        "model": "Gemini 3.8 Flash TTS",
        "org": "Google",
-       "score": 1288.1,
+       "score": 1287,
        "ci95": [
-        1277.12,
-        1299.12
+        1276,
+        1298
        ],
-       "appearances": 4874,
+       "appearances": 4878,
        "release_date": "2026-09-23",
        "license": "proprietary/closed (no open-weights link shown)"
       },
@@ -2212,12 +2212,12 @@
        "rank": 14,
        "model": "Fish Audio Drama 3",
        "org": "Fish Audio",
-       "score": 1285.1,
+       "score": 1286,
        "ci95": [
-        1271.14,
-        1299.14
+        1272,
+        1300
        ],
-       "appearances": 2894,
+       "appearances": 2903,
        "release_date": "2026-10-29",
        "license": "open weights: https://huggingface.co/fishaudio/drama-3/"
       },
@@ -2225,12 +2225,12 @@
        "rank": 15,
        "model": "Realtime TTS-2",
        "org": "Inworld",
-       "score": 1280.5,
+       "score": 1280,
        "ci95": [
-        1268.45,
-        1292.45
+        1268,
+        1292
        ],
-       "appearances": 3866,
+       "appearances": 3869,
        "release_date": "2026-08-31",
        "license": "proprietary/closed (no open-weights link shown)"
       }
@@ -3625,14 +3625,14 @@
      "url": "https://tts-agi-tts-arena-v2.hf.space/api/leaderboard?type=tts",
      "metric": "Elo (blind pairwise votes); rank as shown on site (tiered, uncertainty-aware)",
      "higher_is_better": true,
-     "data_date": "2026-12-30 (live API)",
+     "data_date": "2027-01-01 (live API)",
      "entries": [
       {
        "rank": 1,
        "model": "Aurora",
        "org": null,
        "score": 1694,
-       "uncertainty": 42,
+       "uncertainty": 45,
        "votes": 380,
        "active": true,
        "preliminary": false,
@@ -3643,9 +3643,9 @@
        "rank": 2,
        "model": "star-june-2026",
        "org": null,
-       "score": 1626,
-       "uncertainty": 37,
-       "votes": 417,
+       "score": 1627,
+       "uncertainty": 36,
+       "votes": 423,
        "active": true,
        "preliminary": false,
        "license": "proprietary",
@@ -3656,7 +3656,7 @@
        "model": "MiniMax Speech 02 HD",
        "org": "MiniMax",
        "score": 1584,
-       "uncertainty": 21,
+       "uncertainty": 20,
        "votes": 2049,
        "active": true,
        "preliminary": false,
@@ -3668,8 +3668,8 @@
        "model": "Inworld TTS 1.5 MAX",
        "org": "Inworld",
        "score": 1583,
-       "uncertainty": 30,
-       "votes": 709,
+       "uncertainty": 26,
+       "votes": 711,
        "active": true,
        "preliminary": false,
        "license": "proprietary",
@@ -3679,9 +3679,9 @@
        "rank": 5,
        "model": "Gradium TTS 2026.10",
        "org": "Gradium",
-       "score": 1602,
-       "uncertainty": 50,
-       "votes": 208,
+       "score": 1608,
+       "uncertainty": 49,
+       "votes": 215,
        "active": true,
        "preliminary": true,
        "license": "proprietary",
@@ -3689,11 +3689,11 @@
       },
       {
        "rank": 6,
-       "model": "MiniMax Speech 02 Turbo",
-       "org": "MiniMax",
+       "model": "Inworld TTS MAX",
+       "org": "Inworld",
        "score": 1564,
        "uncertainty": 19,
-       "votes": 2082,
+       "votes": 2098,
        "active": true,
        "preliminary": false,
        "license": "proprietary",
@@ -3701,11 +3701,11 @@
       },
       {
        "rank": 7,
-       "model": "Inworld TTS MAX",
-       "org": "Inworld",
+       "model": "MiniMax Speech 02 Turbo",
+       "org": "MiniMax",
        "score": 1564,
-       "uncertainty": 20,
-       "votes": 2096,
+       "uncertainty": 22,
+       "votes": 2082,
        "active": true,
        "preliminary": false,
        "license": "proprietary",
@@ -3716,8 +3716,8 @@
        "model": "OpenAudio S2",
        "org": "Fish Audio",
        "score": 1562,
-       "uncertainty": 36,
-       "votes": 435,
+       "uncertainty": 32,
+       "votes": 440,
        "active": true,
        "preliminary": false,
        "license": "proprietary",
@@ -3728,8 +3728,8 @@
        "model": "Inworld TTS",
        "org": "Inworld",
        "score": 1542,
-       "uncertainty": 19,
-       "votes": 2716,
+       "uncertainty": 18,
+       "votes": 2718,
        "active": true,
        "preliminary": false,
        "license": "proprietary",
@@ -3752,8 +3752,8 @@
        "model": "Eleven v3",
        "org": "ElevenLabs",
        "score": 1557,
-       "uncertainty": 34,
-       "votes": 428,
+       "uncertainty": 35,
+       "votes": 429,
        "active": true,
        "preliminary": false,
        "license": "proprietary",
@@ -3764,7 +3764,7 @@
        "model": "Papla P1",
        "org": "Papla",
        "score": 1540,
-       "uncertainty": 21,
+       "uncertainty": 22,
        "votes": 1817,
        "active": false,
        "preliminary": false,
@@ -3773,22 +3773,10 @@
       },
       {
        "rank": 13,
-       "model": "CastleFlow v1.0",
-       "org": "Async",
-       "score": 1529,
-       "uncertainty": 16,
-       "votes": 2440,
-       "active": false,
-       "preliminary": false,
-       "license": "proprietary",
-       "hf_id": null
-      },
-      {
-       "rank": 14,
        "model": "MiniMax Speech 2.8 HD",
        "org": "MiniMax",
        "score": 1552,
-       "uncertainty": 35,
+       "uncertainty": 38,
        "votes": 353,
        "active": true,
        "preliminary": false,
@@ -3796,12 +3784,24 @@
        "hf_id": null
       },
       {
+       "rank": 14,
+       "model": "CastleFlow v1.0",
+       "org": "Async",
+       "score": 1530,
+       "uncertainty": 18,
+       "votes": 2440,
+       "active": false,
+       "preliminary": false,
+       "license": "proprietary",
+       "hf_id": null
+      },
+      {
        "rank": 15,
-       "model": "Gradium TTS (pre-2026.08)",
-       "org": "Gradium",
-       "score": 1555,
-       "uncertainty": 42,
-       "votes": 301,
+       "model": "Eleven Turbo v2.5",
+       "org": null,
+       "score": 1532,
+       "uncertainty": 20,
+       "votes": 1936,
        "active": true,
        "preliminary": false,
        "license": "proprietary",

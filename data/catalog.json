@@ -233,6 +233,34 @@
    "link": "https://github.com/Zyphra/Zonos"
   },
   {
+   "name": "ZONOS3-Mini",
+   "category": "tts",
+   "license": "Apache-2.0",
+   "open": true,
+   "link": "https://huggingface.co/Zyphra/ZONOS3-Mini"
+  },
+  {
+   "name": "Ming-3.0 TTS 0.5B",
+   "category": "tts",
+   "license": "MIT",
+   "open": true,
+   "link": "https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B"
+  },
+  {
+   "name": "NeuTTS Mini-1",
+   "category": "tts",
+   "license": "NeuTTS Open License",
+   "open": true,
+   "link": "https://huggingface.co/neuphonic/neutts-mini-1"
+  },
+  {
+   "name": "Irodori-TTS v5 Small",
+   "category": "tts",
+   "license": "MIT",
+   "open": true,
+   "link": "https://huggingface.co/Aratako/Irodori-TTS-v5-Small"
+  },
+  {
    "name": "RelayVSR",
    "category": "vedit",
    "license": "Open Source",
